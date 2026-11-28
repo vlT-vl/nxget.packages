@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-27T23:29:00.701Z",
+  "generated_at": "2026-11-28T17:35:40.105Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -101,19 +101,25 @@
       ]
     },
     "atoll": {
-      "tag": "v2.3.3",
-      "published_at": "2026-07-24T11:05:45Z",
+      "tag": "v3.0.0",
+      "published_at": "2026-11-28T10:56:36Z",
       "downloads": {
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/Ebullioscopic/Atoll/releases/download/v2.3.3/Atoll-2.3.3.dmg",
+              "url": "https://github.com/Ebullioscopic/Atoll/releases/download/v3.0.0/Atoll-3.0.0.dmg",
               "format": "DMG"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v3.0.0",
+          "name": "Atoll v3.0.0 — Santorini",
+          "published_at": "2026-11-28T10:56:36Z",
+          "url": "https://github.com/Ebullioscopic/Atoll/releases/tag/v3.0.0"
+        },
         {
           "tag": "v2.3.3-beta.3",
           "name": "Atoll 2.3.3-beta.3",
@@ -167,12 +173,6 @@
           "name": "Atoll 2.3.2",
           "published_at": "2026-07-20T10:03:06Z",
           "url": "https://github.com/Ebullioscopic/Atoll/releases/tag/v2.3.2"
-        },
-        {
-          "tag": "v2.3.1",
-          "name": "Atoll 2.3.1",
-          "published_at": "2026-07-20T09:19:47Z",
-          "url": "https://github.com/Ebullioscopic/Atoll/releases/tag/v2.3.1"
         }
       ]
     },
@@ -3416,19 +3416,19 @@
       ]
     },
     "prism": {
-      "tag": "v1.2.8",
-      "published_at": "2026-11-27T15:52:02Z",
+      "tag": "v1.2.9",
+      "published_at": "2026-11-28T10:12:28Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.8/Prism_1.2.8_aarch64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.9/Prism_1.2.9_aarch64.dmg",
               "format": "DMG"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.8/Prism_1.2.8_x64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.9/Prism_1.2.9_x64.dmg",
               "format": "DMG"
             }
           }
@@ -3436,7 +3436,7 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.8/Prism_1.2.8_amd64.AppImage",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.9/Prism_1.2.9_amd64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -3444,13 +3444,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.8/Prism_1.2.8_x64-setup.exe",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.9/Prism_1.2.9_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v1.2.9",
+          "name": "v1.2.9",
+          "published_at": "2026-11-28T10:12:28Z",
+          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.9"
+        },
         {
           "tag": "v1.2.8",
           "name": "v1.2.8",
@@ -3504,12 +3510,6 @@
           "name": "v1.2.0",
           "published_at": "2026-10-30T18:36:38Z",
           "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.0"
-        },
-        {
-          "tag": "v1.1.8",
-          "name": "v1.1.8",
-          "published_at": "2026-10-30T16:48:45Z",
-          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.1.8"
         }
       ]
     },
@@ -4270,6 +4270,12 @@
       },
       "history": [
         {
+          "tag": "3.0.0-alpha.16",
+          "name": "3.0.0-alpha.16",
+          "published_at": "2026-11-28T13:18:27Z",
+          "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.0-alpha.16"
+        },
+        {
           "tag": "3.0.0-alpha.15",
           "name": "3.0.0-alpha.15",
           "published_at": "2026-11-23T01:20:52Z",
@@ -4322,12 +4328,6 @@
           "name": "3.0.0-alpha.12",
           "published_at": "2026-10-30T22:13:59Z",
           "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.0-alpha.12"
-        },
-        {
-          "tag": "3.0.0-alpha.11",
-          "name": "3.0.0-alpha.11",
-          "published_at": "2026-10-29T04:11:54Z",
-          "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.0-alpha.11"
         }
       ]
     },
