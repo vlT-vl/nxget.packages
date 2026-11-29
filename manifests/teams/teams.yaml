@@ -25,14 +25,14 @@ assets:
     arch: x64
     format: MSIX
     url: https://statics.teams.cdn.office.net/production-windows-x64/enterprise/webview2/lkg/MSTeams-x64.msix
-    version: '26288.2004.5269.3420'
+    version: '26304.1207.5384.858'
   - platform: windows
     arch: arm64
     format: MSIX
     url: https://statics.teams.cdn.office.net/production-windows-arm64/enterprise/webview2/lkg/MSTeams-arm64.msix
-    version: '26288.2004.5269.3420'
+    version: '26304.1207.5384.858'
   - platform: macos
     arch: universal
     format: PKG
     url: https://statics.teams.cdn.office.net/production-osx/enterprise/webview2/lkg/MicrosoftTeams.pkg
-    version: '26289.204.5281.6363'
+    version: '26304.1206.5384.1209'
