@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T10:02:42.059Z",
+  "generated_at": "2026-11-29T17:54:27.928Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -3212,18 +3212,6 @@
           "url": "https://github.com/storytold/photocraft/releases/tag/v0.23.1-nightly.20261128.46202953213.1.g81fe7ba5962a"
         },
         {
-          "tag": "v0.24.0-rc.2",
-          "name": "PhotoCraft v0.24.0-rc.2",
-          "published_at": "2026-11-25T19:17:12Z",
-          "url": "https://github.com/storytold/photocraft/releases/tag/v0.24.0-rc.2"
-        },
-        {
-          "tag": "v0.24.0-rc.1",
-          "name": "PhotoCraft v0.24.0-rc.1",
-          "published_at": "2026-11-23T21:48:45Z",
-          "url": "https://github.com/storytold/photocraft/releases/tag/v0.24.0-rc.1"
-        },
-        {
           "tag": "v0.23.1",
           "name": "PhotoCraft v0.23.1",
           "published_at": "2026-11-12T05:07:51Z",
@@ -3258,6 +3246,18 @@
           "name": "PhotoCraft v0.20.1",
           "published_at": "2026-11-03T01:24:40Z",
           "url": "https://github.com/storytold/photocraft/releases/tag/v0.20.1"
+        },
+        {
+          "tag": "v0.19.0",
+          "name": "PhotoCraft v0.19.0",
+          "published_at": "2026-11-01T19:36:04Z",
+          "url": "https://github.com/storytold/photocraft/releases/tag/v0.19.0"
+        },
+        {
+          "tag": "v0.18.0",
+          "name": "PhotoCraft v0.18.0",
+          "published_at": "2026-10-31T04:02:59Z",
+          "url": "https://github.com/storytold/photocraft/releases/tag/v0.18.0"
         }
       ]
     },
@@ -3416,19 +3416,19 @@
       ]
     },
     "prism": {
-      "tag": "v1.2.10",
-      "published_at": "2026-11-28T21:06:02Z",
+      "tag": "v1.2.11",
+      "published_at": "2026-11-29T10:19:47Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.10/Prism_1.2.10_aarch64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.11/Prism_1.2.11_aarch64.dmg",
               "format": "DMG"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.10/Prism_1.2.10_x64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.11/Prism_1.2.11_x64.dmg",
               "format": "DMG"
             }
           }
@@ -3436,7 +3436,7 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.10/Prism_1.2.10_amd64.AppImage",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.11/Prism_1.2.11_amd64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -3444,13 +3444,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.10/Prism_1.2.10_x64-setup.exe",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.11/Prism_1.2.11_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v1.2.11",
+          "name": "v1.2.11",
+          "published_at": "2026-11-29T10:19:47Z",
+          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.11"
+        },
         {
           "tag": "v1.2.10",
           "name": "v1.2.10",
@@ -3504,12 +3510,6 @@
           "name": "v1.2.2",
           "published_at": "2026-10-30T21:25:42Z",
           "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.2"
-        },
-        {
-          "tag": "v1.2.1",
-          "name": "v1.2.1",
-          "published_at": "2026-10-30T19:51:59Z",
-          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.1"
         }
       ]
     },
