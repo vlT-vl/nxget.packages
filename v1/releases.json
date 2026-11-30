@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T00:21:07.831Z",
+  "generated_at": "2026-11-30T13:46:44.692Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -648,6 +648,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.0-nightly.20261130.46331275667.1.gcb12bc798478",
+          "name": "cadcraft Nightly v0.21.0-nightly.20261130.46331275667.1.gcb12bc798478",
+          "published_at": "2026-11-30T01:34:02Z",
+          "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0-nightly.20261130.46331275667.1.gcb12bc798478"
+        },
+        {
           "tag": "v0.21.0-nightly.20261129.46221593489.1.g32ad922df5ad",
           "name": "cadcraft Nightly v0.21.0-nightly.20261129.46221593489.1.g32ad922df5ad",
           "published_at": "2026-11-29T04:26:55Z",
@@ -700,12 +706,6 @@
           "name": "CADCraft v0.18.0",
           "published_at": "2026-11-06T20:21:13Z",
           "url": "https://github.com/storytold/cadcraft/releases/tag/v0.18.0"
-        },
-        {
-          "tag": "v0.17.1",
-          "name": "CADCraft v0.17.1",
-          "published_at": "2026-11-05T01:24:49Z",
-          "url": "https://github.com/storytold/cadcraft/releases/tag/v0.17.1"
         }
       ]
     },
@@ -1132,6 +1132,12 @@
       },
       "history": [
         {
+          "tag": "v0.20.0-nightly.20261130.46332624394.1.g03365c2d7f5b",
+          "name": "deckcraft Nightly v0.20.0-nightly.20261130.46332624394.1.g03365c2d7f5b",
+          "published_at": "2026-11-30T01:43:17Z",
+          "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261130.46332624394.1.g03365c2d7f5b"
+        },
+        {
           "tag": "v0.20.0-nightly.20261129.46219243817.1.g39ab63b86bb9",
           "name": "deckcraft Nightly v0.20.0-nightly.20261129.46219243817.1.g39ab63b86bb9",
           "published_at": "2026-11-29T04:07:16Z",
@@ -1184,12 +1190,6 @@
           "name": "DeckCraft v0.15.1",
           "published_at": "2026-11-05T01:24:47Z",
           "url": "https://github.com/storytold/deckcraft/releases/tag/v0.15.1"
-        },
-        {
-          "tag": "v0.15.0",
-          "name": "DeckCraft v0.15.0",
-          "published_at": "2026-11-03T00:51:03Z",
-          "url": "https://github.com/storytold/deckcraft/releases/tag/v0.15.0"
         }
       ]
     },
@@ -1235,6 +1235,12 @@
         }
       },
       "history": [
+        {
+          "tag": "v0.22.0-nightly.20261130.46336193885.1.g83317aa5ae66",
+          "name": "designcraft Nightly v0.22.0-nightly.20261130.46336193885.1.g83317aa5ae66",
+          "published_at": "2026-11-30T02:27:20Z",
+          "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261130.46336193885.1.g83317aa5ae66"
+        },
         {
           "tag": "v0.22.0-nightly.20261129.46221595809.1.g336b66837751",
           "name": "designcraft Nightly v0.22.0-nightly.20261129.46221595809.1.g336b66837751",
@@ -1288,12 +1294,6 @@
           "name": "DesignCraft v0.18.0",
           "published_at": "2026-11-06T20:21:31Z",
           "url": "https://github.com/storytold/designcraft/releases/tag/v0.18.0"
-        },
-        {
-          "tag": "v0.17.2",
-          "name": "DesignCraft v0.17.2",
-          "published_at": "2026-11-05T01:47:37Z",
-          "url": "https://github.com/storytold/designcraft/releases/tag/v0.17.2"
         }
       ]
     },
@@ -1444,6 +1444,12 @@
           "url": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0"
         },
         {
+          "tag": "v0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86",
+          "name": "effectcraft Nightly v0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86",
+          "published_at": "2026-11-30T02:59:32Z",
+          "url": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86"
+        },
+        {
           "tag": "v0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee",
           "name": "effectcraft Nightly v0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee",
           "published_at": "2026-11-29T04:09:34Z",
@@ -1490,29 +1496,23 @@
           "name": "EffectCraft v0.22.0",
           "published_at": "2026-11-06T20:26:02Z",
           "url": "https://github.com/storytold/effectcraft/releases/tag/v0.22.0"
-        },
-        {
-          "tag": "v0.21.1",
-          "name": "EffectCraft v0.21.1",
-          "published_at": "2026-11-05T01:47:58Z",
-          "url": "https://github.com/storytold/effectcraft/releases/tag/v0.21.1"
         }
       ]
     },
     "figcraft": {
-      "tag": "v0.18.1",
-      "published_at": "2026-11-12T01:20:50Z",
+      "tag": "v0.19.0",
+      "published_at": "2026-11-30T04:08:44Z",
       "downloads": {
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-aarch64.AppImage",
+              "url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-aarch64.AppImage",
               "format": "APPIMAGE"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-linux-x86_64.AppImage",
+              "url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-linux-x86_64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -1520,7 +1520,7 @@
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-macos-universal.dmg",
+              "url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-macos-universal.dmg",
               "format": "DMG"
             }
           }
@@ -1528,19 +1528,31 @@
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-windows-arm64.msi",
+              "url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-windows-arm64.msi",
               "format": "MSI"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-windows-x64.msi",
+              "url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-windows-x64.msi",
               "format": "MSI"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.19.0",
+          "name": "FigCraft v0.19.0",
+          "published_at": "2026-11-30T04:08:44Z",
+          "url": "https://github.com/storytold/figcraft/releases/tag/v0.19.0"
+        },
+        {
+          "tag": "v0.18.1-nightly.20261130.46342081301.1.gd73600f01fb1",
+          "name": "figcraft Nightly v0.18.1-nightly.20261130.46342081301.1.gd73600f01fb1",
+          "published_at": "2026-11-30T03:20:14Z",
+          "url": "https://github.com/storytold/figcraft/releases/tag/v0.18.1-nightly.20261130.46342081301.1.gd73600f01fb1"
+        },
         {
           "tag": "v0.18.1-nightly.20261129.46221598680.1.g1a7c79e73651",
           "name": "figcraft Nightly v0.18.1-nightly.20261129.46221598680.1.g1a7c79e73651",
@@ -1588,18 +1600,6 @@
           "name": "FigCraft v0.15.1",
           "published_at": "2026-11-05T01:48:05Z",
           "url": "https://github.com/storytold/figcraft/releases/tag/v0.15.1"
-        },
-        {
-          "tag": "v0.15.0",
-          "name": "FigCraft v0.15.0",
-          "published_at": "2026-11-03T00:56:47Z",
-          "url": "https://github.com/storytold/figcraft/releases/tag/v0.15.0"
-        },
-        {
-          "tag": "v0.14.0",
-          "name": "FigCraft v0.14.0",
-          "published_at": "2026-11-01T19:26:38Z",
-          "url": "https://github.com/storytold/figcraft/releases/tag/v0.14.0"
         }
       ]
     },
@@ -1750,6 +1750,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.0-nightly.20261130.46345066642.1.g431d5df1b1d0",
+          "name": "filmcraft Nightly v0.21.0-nightly.20261130.46345066642.1.g431d5df1b1d0",
+          "published_at": "2026-11-30T03:49:10Z",
+          "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0-nightly.20261130.46345066642.1.g431d5df1b1d0"
+        },
+        {
           "tag": "v0.21.0",
           "name": "FilmCraft v0.21.0",
           "published_at": "2026-11-28T22:33:36Z",
@@ -1802,12 +1808,6 @@
           "name": "FilmCraft v0.17.0",
           "published_at": "2026-11-03T00:53:23Z",
           "url": "https://github.com/storytold/filmcraft/releases/tag/v0.17.0"
-        },
-        {
-          "tag": "v0.16.0",
-          "name": "FilmCraft v0.16.0",
-          "published_at": "2026-11-01T19:26:06Z",
-          "url": "https://github.com/storytold/filmcraft/releases/tag/v0.16.0"
         }
       ]
     },
@@ -2978,19 +2978,19 @@
       ]
     },
     "pdfcraft": {
-      "tag": "v0.22.0",
-      "published_at": "2026-11-23T03:45:29Z",
+      "tag": "v0.23.0",
+      "published_at": "2026-11-30T09:17:23Z",
       "downloads": {
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-linux-aarch64.AppImage",
+              "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-aarch64.AppImage",
               "format": "APPIMAGE"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-linux-x86_64.AppImage",
+              "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-x86_64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -2998,7 +2998,7 @@
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-macos-universal.dmg",
+              "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-macos-universal.dmg",
               "format": "DMG"
             }
           }
@@ -3006,19 +3006,25 @@
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-windows-arm64.msi",
+              "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-windows-arm64.msi",
               "format": "MSI"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-windows-x64.msi",
+              "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-windows-x64.msi",
               "format": "MSI"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.23.0",
+          "name": "PdfCraft v0.23.0",
+          "published_at": "2026-11-30T09:17:23Z",
+          "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.0"
+        },
         {
           "tag": "v0.22.0-nightly.20261129.46309458214.1.g4ef8250943f1",
           "name": "pdfcraft Nightly v0.22.0-nightly.20261129.46309458214.1.g4ef8250943f1",
@@ -3072,12 +3078,6 @@
           "name": "PdfCraft v0.18.0",
           "published_at": "2026-11-03T00:59:28Z",
           "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.18.0"
-        },
-        {
-          "tag": "v0.17.0",
-          "name": "PdfCraft v0.17.0",
-          "published_at": "2026-11-01T19:33:10Z",
-          "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.17.0"
         }
       ]
     },
@@ -4034,6 +4034,12 @@
           "url": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0"
         },
         {
+          "tag": "v0.21.0-nightly.20261130.46360436934.1.gbb486228cd02",
+          "name": "soundcraft Nightly v0.21.0-nightly.20261130.46360436934.1.gbb486228cd02",
+          "published_at": "2026-11-30T06:01:22Z",
+          "url": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0-nightly.20261130.46360436934.1.gbb486228cd02"
+        },
+        {
           "tag": "v0.20.1-nightly.20261129.46233047927.1.g896de3014688",
           "name": "soundcraft Nightly v0.20.1-nightly.20261129.46233047927.1.g896de3014688",
           "published_at": "2026-11-29T06:49:37Z",
@@ -4080,12 +4086,6 @@
           "name": "SoundCraft v0.17.0",
           "published_at": "2026-11-03T00:44:42Z",
           "url": "https://github.com/storytold/soundcraft/releases/tag/v0.17.0"
-        },
-        {
-          "tag": "v0.16.0",
-          "name": "SoundCraft v0.16.0",
-          "published_at": "2026-11-01T19:12:40Z",
-          "url": "https://github.com/storytold/soundcraft/releases/tag/v0.16.0"
         }
       ]
     },
@@ -4442,19 +4442,19 @@
       ]
     },
     "vectorcraft": {
-      "tag": "v0.24.1",
-      "published_at": "2026-11-12T05:07:34Z",
+      "tag": "v0.25.0",
+      "published_at": "2026-11-30T07:43:17Z",
       "downloads": {
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-linux-aarch64.AppImage",
+              "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-aarch64.AppImage",
               "format": "APPIMAGE"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-linux-x86_64.AppImage",
+              "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-x86_64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -4462,7 +4462,7 @@
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-macos-universal.dmg",
+              "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-macos-universal.dmg",
               "format": "DMG"
             }
           }
@@ -4470,19 +4470,31 @@
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-windows-arm64.msi",
+              "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-windows-arm64.msi",
               "format": "MSI"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-windows-x64.msi",
+              "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-windows-x64.msi",
               "format": "MSI"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.25.0",
+          "name": "VectorCraft v0.25.0",
+          "published_at": "2026-11-30T07:43:17Z",
+          "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.0"
+        },
+        {
+          "tag": "v0.24.1-nightly.20261129.46324597378.1.gf4d422e4709b",
+          "name": "vectorcraft Nightly v0.24.1-nightly.20261129.46324597378.1.gf4d422e4709b",
+          "published_at": "2026-11-30T02:32:38Z",
+          "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.24.1-nightly.20261129.46324597378.1.gf4d422e4709b"
+        },
         {
           "tag": "v0.24.1",
           "name": "VectorCraft v0.24.1",
@@ -4530,18 +4542,6 @@
           "name": "VectorCraft v0.19.0",
           "published_at": "2026-10-31T04:08:53Z",
           "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.19.0"
-        },
-        {
-          "tag": "v0.18.0",
-          "name": "VectorCraft v0.18.0",
-          "published_at": "2026-10-28T17:38:39Z",
-          "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.18.0"
-        },
-        {
-          "tag": "v0.17.0",
-          "name": "VectorCraft v0.17.0",
-          "published_at": "2026-10-25T14:01:11Z",
-          "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.17.0"
         }
       ]
     },
