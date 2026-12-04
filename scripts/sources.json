@@ -164,6 +164,24 @@
         }
       ]
     },
+    "docker-desktop": {
+      "rules": [
+        {
+          "target": "app",
+          "source": {
+            "type": "regex",
+            "url": "https://formulae.brew.sh/api/cask/docker-desktop.json",
+            "regex": "\"version\":\\s*\"(?<version>\\d+\\.\\d+\\.\\d+),(?<build>\\d+)\""
+          },
+          "urls": [
+            {
+              "from": "^(https://desktop\\.docker\\.com/(?:win|mac|linux)/main/(?:amd64|arm64)/)\\d+(/.+)$",
+              "to": "{1}{build}{2}"
+            }
+          ]
+        }
+      ]
+    },
     "teams": {
       "rules": [
         {

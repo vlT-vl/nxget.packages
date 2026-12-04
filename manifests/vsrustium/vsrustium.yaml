@@ -1,0 +1,49 @@
+id: vsrustium
+name: VSRustium
+publisher: Artur Rok
+category: Development
+description: VS Code rebuilt as a native app in Rust, running existing extensions without Electron, AI features or telemetry.
+about:
+  it: >-
+    VSRustium ricostruisce VS Code come applicazione nativa in Rust sul
+    framework GPUI, senza Electron. Interfaccia, editor e servizi sono in
+    Rust, mentre le estensioni girano invariate nell'extension host originale
+    di VS Code, eseguito con Bun. Mantiene aspetto, scorciatoie, impostazioni
+    e API delle estensioni, usa la galleria Open VSX e importa le impostazioni
+    da VS Code. Funzioni AI, servizi Microsoft, telemetria e sviluppo remoto
+    sono esclusi di proposito. È un progetto giovane distribuito come build
+    Insiders. Disponibile per macOS 13 o successivo e per Linux; la versione
+    Windows è ancora in lavorazione.
+  en: >-
+    VSRustium rebuilds VS Code as a native Rust application on the GPUI
+    framework, without Electron. The workbench, editor and services are
+    written in Rust, while extensions run unchanged in the original VS Code
+    extension host on Bun. It keeps the look, keybindings, settings and
+    extension API, uses the Open VSX gallery and imports your VS Code
+    settings. AI features, Microsoft services, telemetry and remote
+    development are left out on purpose. It is a young project shipped as
+    Insiders builds. Available for macOS 13 or later and Linux; the Windows
+    version is still in progress.
+url: https://github.com/rokartur/vsrustium
+repo: https://github.com/rokartur/vsrustium
+logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vsrustium/vsrustium.png
+license:
+  name: Apache License 2.0
+  url: https://raw.githubusercontent.com/rokartur/vsrustium/HEAD/LICENSE.txt
+assets:
+  - platform: macos
+    arch: arm64
+    format: ZIP
+    match: '^VSRustium-[\w.\-]+-darwin-arm64\.zip$'
+  - platform: macos
+    arch: x64
+    format: ZIP
+    match: '^VSRustium-[\w.\-]+-darwin-x64\.zip$'
+  - platform: linux
+    arch: x64
+    format: APPIMAGE
+    match: '^VSRustium-[\w.\-]+-linux-x64\.AppImage$'
+  - platform: linux
+    arch: arm64
+    format: APPIMAGE
+    match: '^VSRustium-[\w.\-]+-linux-arm64\.AppImage$'

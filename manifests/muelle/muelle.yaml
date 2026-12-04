@@ -1,0 +1,36 @@
+id: muelle
+name: Muelle
+publisher: Crafter Station
+category: Utility
+description: A lightweight macOS-style dock for Windows with glass visuals, smooth magnification and a Genie minimize effect.
+about:
+  it: >-
+    Muelle sostituisce la barra delle applicazioni di Windows con un dock
+    personalizzabile in stile macOS e una barra dei menu opzionale. Il dock
+    può stare in basso, a sinistra o a destra, ingrandisce le icone al
+    passaggio del cursore, mostra le anteprime delle finestre, raggruppa le
+    app fissate e riduce le finestre con l'effetto Genie. Include temi chiari,
+    scuri e a vetro, sfondi, monitor di sistema, un'isola con i limiti di
+    utilizzo di vari assistenti di programmazione e nessuna telemetria. Si
+    installa per il solo utente, senza privilegi di amministratore. Richiede
+    Windows 10 1903 o successivo oppure Windows 11, a 64 bit.
+  en: >-
+    Muelle replaces the Windows taskbar with a customizable macOS-style dock
+    and an optional menu bar. The dock can sit at the bottom, left or right,
+    magnifies icons under the cursor, shows live window previews, groups
+    pinned apps and minimizes windows with the Genie effect. It includes
+    light, dark and glass appearances, wallpapers, a system monitor, an island
+    showing usage limits for several coding assistants and no telemetry. It
+    installs for the current user only, without administrator rights. Requires
+    64-bit Windows 10 1903 or later, or Windows 11.
+url: https://muellee.vercel.app/
+repo: https://github.com/crafter-station/Muelle
+logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/muelle/muelle.png
+license:
+  name: MIT License
+  url: https://raw.githubusercontent.com/crafter-station/Muelle/HEAD/LICENSE
+assets:
+  - platform: windows
+    arch: x64
+    format: EXE
+    match: '^Muelle_[\d.]+_x64-setup\.exe$'

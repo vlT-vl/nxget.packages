@@ -1,0 +1,34 @@
+id: dockside
+name: DockSide
+publisher: Box
+category: Utility
+description: A fast, open-source macOS-style desktop shell for Windows 11, with menu bar, dock, file manager and launcher.
+about:
+  it: >-
+    DockSide è un desktop in stile macOS per Windows 11, scritto in Rust, che
+    funziona sopra Explorer senza sostituire nulla (la barra delle
+    applicazioni è nascosta mentre è in esecuzione e viene ripristinata
+    all'uscita). Offre barra dei menu, dock con ingrandimento e anteprime
+    delle finestre, un file manager in stile Finder, un'isola dinamica con
+    attività in tempo reale, ricerca in stile Spotlight e widget. È un
+    progetto giovane, realizzato anche con l'aiuto dell'AI. Distribuito come
+    archivio ZIP con il solo eseguibile, senza installazione.
+  en: >-
+    DockSide is a macOS-style desktop shell for Windows 11, written in Rust,
+    that runs on top of Explorer without replacing anything (the taskbar is
+    hidden while it runs and restored on exit). It offers a menu bar, a dock
+    with magnification and window previews, a Finder-style file manager, a
+    dynamic island with live activities, Spotlight-style search and widgets.
+    It is a young, AI-assisted project. Shipped as a ZIP archive containing
+    the executable, with no installer.
+url: https://www.dockside.cc/
+repo: https://github.com/BoxDevelopment/DockSide
+logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/dockside/dockside.png
+license:
+  name: GNU General Public License v3.0
+  url: https://raw.githubusercontent.com/BoxDevelopment/DockSide/HEAD/LICENSE
+assets:
+  - platform: windows
+    arch: x64
+    format: ZIP
+    match: '^DockSide-v[\w.\-]+-windows-x64\.zip$'

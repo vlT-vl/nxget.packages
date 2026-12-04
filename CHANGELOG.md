@@ -2,6 +2,31 @@
 
 Le funzionalità principali del registro, in ordine cronologico inverso.
 
+## 2026-12-04
+
+- Aggiunto il manifest di Kiri, runtime per container alternativo a Docker
+  Desktop (MSI Windows x64/arm64, DMG macOS arm64/x64, deb Linux x64/arm64,
+  licenza Apache 2.0).
+- Aggiunto il manifest di BananaV, editor video open source (installer Windows
+  x64/arm64, DMG macOS universale, AppImage Linux x64/arm64, licenza GPL-3.0).
+- Aggiunto il manifest di ShadeTube, lettore musicale per la libreria Spotify
+  (installer Windows x64, AppImage Linux x64, licenza BSD 4-Clause).
+- Aggiunto il manifest di VSRustium, VS Code ricostruito in Rust (ZIP macOS
+  arm64/x64, AppImage Linux x64/arm64, build Insiders, licenza Apache 2.0).
+- Aggiunto il manifest di Arke, esplora file per Windows x64/arm64
+  (licenza AGPL-3.0).
+- Aggiunto il manifest di Muelle, dock in stile macOS per Windows x64
+  (licenza MIT).
+- Aggiunto il manifest di DockSide, desktop in stile macOS per Windows 11 x64
+  (archivio ZIP, licenza GPL-3.0).
+- Aggiunto il manifest di Docker Desktop (installer Windows x64/arm64, DMG
+  macOS arm64/x64, deb Linux x64/arm64, link fissi versionati ufficiali,
+  aggiornamento automatico).
+- Aggiornate le versioni statiche di 1Password, ChatGPT, Chrome, Chromium,
+  Claude, Claudete, Firefox, Helium, Microsoft 365, OhMyGame, OnyX, Spotify e
+  VS Code.
+- Catalogo a 87 app, 63 in `releases.json`.
+
 ## 2026-11-25
 
 - Aggiunto il manifest di Prism, download manager gratuito e open source

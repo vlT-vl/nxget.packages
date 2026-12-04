@@ -1,0 +1,53 @@
+id: docker-desktop
+name: Docker Desktop
+publisher: Docker, Inc.
+category: Development
+description: The official desktop application to build, run and share containers, with Docker Engine, the docker CLI, Compose and Kubernetes included.
+about:
+  it: >-
+    Docker Desktop è l'applicazione ufficiale di Docker per creare, eseguire e
+    condividere container su Windows, macOS e Linux. Include Docker Engine, la
+    CLI docker, Docker Compose, Buildx, un cluster Kubernetes locale,
+    estensioni e un'interfaccia grafica per gestire container, immagini e
+    volumi. Richiede macOS 14 o successivo oppure Windows 10 22H2 (build
+    19045) o successivo; per Linux sono pubblicati i pacchetti deb. È gratuito
+    per uso personale, formazione, progetti open source e piccole imprese,
+    mentre l'uso nelle organizzazioni più grandi richiede un abbonamento a
+    pagamento.
+  en: >-
+    Docker Desktop is Docker's official application to build, run and share
+    containers on Windows, macOS and Linux. It bundles Docker Engine, the
+    docker CLI, Docker Compose, Buildx, a local Kubernetes cluster, extensions
+    and a graphical interface to manage containers, images and volumes.
+    Requires macOS 14 or later, or Windows 10 22H2 (build 19045) or later; on
+    Linux the deb packages are published. It is free for personal use,
+    education, open-source projects and small businesses, while larger
+    organizations need a paid subscription.
+url: https://www.docker.com/products/docker-desktop/
+logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/docker-desktop/docker-desktop.png
+version: '4.101.0'
+assets:
+  - platform: windows
+    arch: x64
+    format: EXE
+    url: https://desktop.docker.com/win/main/amd64/247714/Docker%20Desktop%20Installer.exe
+  - platform: windows
+    arch: arm64
+    format: EXE
+    url: https://desktop.docker.com/win/main/arm64/247714/Docker%20Desktop%20Installer.exe
+  - platform: macos
+    arch: arm64
+    format: DMG
+    url: https://desktop.docker.com/mac/main/arm64/247714/Docker.dmg
+  - platform: macos
+    arch: x64
+    format: DMG
+    url: https://desktop.docker.com/mac/main/amd64/247714/Docker.dmg
+  - platform: linux
+    arch: x64
+    format: DEB
+    url: https://desktop.docker.com/linux/main/amd64/247714/docker-desktop-amd64.deb
+  - platform: linux
+    arch: arm64
+    format: DEB
+    url: https://desktop.docker.com/linux/main/arm64/247714/docker-desktop-arm64.deb

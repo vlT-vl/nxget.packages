@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T04:22:17.429Z",
+  "generated_at": "2026-12-04T10:15:25.836Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -97,6 +97,88 @@
           "name": "anySCP v0.8.1",
           "published_at": "2026-05-31T12:16:16Z",
           "url": "https://github.com/macnev2013/anySCP/releases/tag/v0.8.1"
+        }
+      ]
+    },
+    "arke": {
+      "tag": "v0.11.1",
+      "published_at": "2026-12-03T06:56:38Z",
+      "downloads": {
+        "windows": {
+          "arm64": {
+            "default": {
+              "url": "https://github.com/Koimsurai/Arke/releases/download/v0.11.1/arke-0.11.1-arm64-setup.exe",
+              "format": "EXE"
+            }
+          },
+          "x64": {
+            "default": {
+              "url": "https://github.com/Koimsurai/Arke/releases/download/v0.11.1/arke-0.11.1-setup.exe",
+              "format": "EXE"
+            }
+          }
+        }
+      },
+      "history": [
+        {
+          "tag": "v0.11.2-rc.1",
+          "name": "Arke 0.11.2-rc.1",
+          "published_at": "2026-12-04T07:38:20Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.11.2-rc.1"
+        },
+        {
+          "tag": "v0.11.1",
+          "name": "Arke 0.11.1",
+          "published_at": "2026-12-03T06:56:38Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.11.1"
+        },
+        {
+          "tag": "v0.11.1-rc.1",
+          "name": "Arke 0.11.1-rc.1",
+          "published_at": "2026-12-03T05:34:03Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.11.1-rc.1"
+        },
+        {
+          "tag": "v0.11.0",
+          "name": "Arke 0.11.0",
+          "published_at": "2026-12-01T15:31:15Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.11.0"
+        },
+        {
+          "tag": "v0.11.0-rc.1",
+          "name": "Arke 0.11.0-rc.1",
+          "published_at": "2026-12-01T13:48:39Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.11.0-rc.1"
+        },
+        {
+          "tag": "v0.10.3",
+          "name": "Arke 0.10.3",
+          "published_at": "2026-11-29T02:18:35Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.10.3"
+        },
+        {
+          "tag": "v0.10.2",
+          "name": "Arke 0.10.2",
+          "published_at": "2026-11-28T11:46:16Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.10.2"
+        },
+        {
+          "tag": "v0.10.1",
+          "name": "Arke 0.10.1",
+          "published_at": "2026-11-27T19:39:24Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.10.1"
+        },
+        {
+          "tag": "v0.10.0",
+          "name": "Arke 0.10.0",
+          "published_at": "2026-11-27T16:11:31Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.10.0"
+        },
+        {
+          "tag": "v0.10.0-rc.3",
+          "name": "Arke 0.10.0-rc.3",
+          "published_at": "2026-11-27T15:05:44Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.10.0-rc.3"
         }
       ]
     },
@@ -378,6 +460,80 @@
         }
       ]
     },
+    "bananav": {
+      "tag": "v0.4.0",
+      "published_at": "2026-11-26T06:30:15Z",
+      "downloads": {
+        "linux": {
+          "arm64": {
+            "default": {
+              "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-linux-arm64.AppImage",
+              "format": "APPIMAGE"
+            }
+          },
+          "x64": {
+            "default": {
+              "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-linux-x64.AppImage",
+              "format": "APPIMAGE"
+            }
+          }
+        },
+        "macos": {
+          "universal": {
+            "default": {
+              "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-macos-universal.dmg",
+              "format": "DMG"
+            }
+          }
+        },
+        "windows": {
+          "arm64": {
+            "default": {
+              "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-windows-arm64-setup.exe",
+              "format": "EXE"
+            }
+          },
+          "x64": {
+            "default": {
+              "url": "https://github.com/acasoq-web/BananaV/releases/download/v0.4.0/BananaV-0.4.0-windows-x64-setup.exe",
+              "format": "EXE"
+            }
+          }
+        }
+      },
+      "history": [
+        {
+          "tag": "v0.4.0",
+          "name": "BananaV 0.4.0",
+          "published_at": "2026-11-26T06:30:15Z",
+          "url": "https://github.com/acasoq-web/BananaV/releases/tag/v0.4.0"
+        },
+        {
+          "tag": "v0.3.0",
+          "name": "BananaV 0.3.0",
+          "published_at": "2026-11-10T21:36:06Z",
+          "url": "https://github.com/acasoq-web/BananaV/releases/tag/v0.3.0"
+        },
+        {
+          "tag": "v0.2.0",
+          "name": "BananaV 0.2.0",
+          "published_at": "2026-11-04T14:32:19Z",
+          "url": "https://github.com/acasoq-web/BananaV/releases/tag/v0.2.0"
+        },
+        {
+          "tag": "v0.1.0-ultra-alpha.2",
+          "name": "BananaV 0.1.0 Ultra Alpha 2",
+          "published_at": "2026-11-02T13:11:03Z",
+          "url": "https://github.com/acasoq-web/BananaV/releases/tag/v0.1.0-ultra-alpha.2"
+        },
+        {
+          "tag": "v0.1.0-ultra-alpha.1",
+          "name": "BananaV 0.1.0 Ultra Alpha 1",
+          "published_at": "2026-10-23T07:27:00Z",
+          "url": "https://github.com/acasoq-web/BananaV/releases/tag/v0.1.0-ultra-alpha.1"
+        }
+      ]
+    },
     "bazaar": {
       "tag": "v0.9.4",
       "published_at": "2026-08-15T07:13:08Z",
@@ -648,6 +804,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.0-nightly.20261204.47284584254.1.ge3feeacabbe6",
+          "name": "cadcraft Nightly v0.21.0-nightly.20261204.47284584254.1.ge3feeacabbe6",
+          "published_at": "2026-12-04T10:00:43Z",
+          "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0-nightly.20261204.47284584254.1.ge3feeacabbe6"
+        },
+        {
           "tag": "v0.21.0-nightly.20261202.46783602376.1.g5f751ee30d04",
           "name": "cadcraft Nightly v0.21.0-nightly.20261202.46783602376.1.g5f751ee30d04",
           "published_at": "2026-12-02T01:42:39Z",
@@ -700,12 +862,6 @@
           "name": "CADCraft v0.20.1",
           "published_at": "2026-11-12T00:23:37Z",
           "url": "https://github.com/storytold/cadcraft/releases/tag/v0.20.1"
-        },
-        {
-          "tag": "v0.20.0",
-          "name": "CADCraft v0.20.0",
-          "published_at": "2026-11-11T16:31:01Z",
-          "url": "https://github.com/storytold/cadcraft/releases/tag/v0.20.0"
         }
       ]
     },
@@ -1014,19 +1170,25 @@
       ]
     },
     "coucou": {
-      "tag": "v0.9.1",
-      "published_at": "2026-12-01T16:26:54Z",
+      "tag": "v0.10.0",
+      "published_at": "2026-12-04T05:46:55Z",
       "downloads": {
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/Louis-CFM/coucou/releases/download/v0.9.1/Coucou.zip",
+              "url": "https://github.com/Louis-CFM/coucou/releases/download/v0.10.0/Coucou.zip",
               "format": "ZIP"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.10.0",
+          "name": "Coucou 0.10.0",
+          "published_at": "2026-12-04T05:46:55Z",
+          "url": "https://github.com/Louis-CFM/coucou/releases/tag/v0.10.0"
+        },
         {
           "tag": "v0.9.1",
           "name": "Coucou 0.9.1",
@@ -1080,12 +1242,6 @@
           "name": "Coucou 0.5.7",
           "published_at": "2026-10-31T01:17:44Z",
           "url": "https://github.com/Louis-CFM/coucou/releases/tag/v0.5.7"
-        },
-        {
-          "tag": "v0.5.6",
-          "name": "Coucou 0.5.6",
-          "published_at": "2026-10-29T23:44:15Z",
-          "url": "https://github.com/Louis-CFM/coucou/releases/tag/v0.5.6"
         }
       ]
     },
@@ -1294,6 +1450,82 @@
           "name": "DesignCraft v0.19.0",
           "published_at": "2026-11-09T12:02:13Z",
           "url": "https://github.com/storytold/designcraft/releases/tag/v0.19.0"
+        }
+      ]
+    },
+    "dockside": {
+      "tag": "v0.3.2-build.104",
+      "published_at": "2026-11-16T20:58:47Z",
+      "downloads": {
+        "windows": {
+          "x64": {
+            "default": {
+              "url": "https://github.com/BoxDevelopment/DockSide/releases/download/v0.3.2-build.104/DockSide-v0.3.2-build.104-windows-x64.zip",
+              "format": "ZIP"
+            }
+          }
+        }
+      },
+      "history": [
+        {
+          "tag": "v0.3.2-build.104",
+          "name": "DockSide v0.3.2-build.104",
+          "published_at": "2026-11-16T20:58:47Z",
+          "url": "https://github.com/BoxDevelopment/DockSide/releases/tag/v0.3.2-build.104"
+        },
+        {
+          "tag": "v0.3.1-build.68",
+          "name": "DockSide v0.3.1-build.68",
+          "published_at": "2026-11-04T22:45:40Z",
+          "url": "https://github.com/BoxDevelopment/DockSide/releases/tag/v0.3.1-build.68"
+        },
+        {
+          "tag": "v0.3.0-build.48",
+          "name": "DockSide v0.3.0-build.48",
+          "published_at": "2026-10-29T00:49:15Z",
+          "url": "https://github.com/BoxDevelopment/DockSide/releases/tag/v0.3.0-build.48"
+        },
+        {
+          "tag": "v0.3.0-build.47",
+          "name": "DockSide v0.3.0-build.47",
+          "published_at": "2026-10-29T00:00:43Z",
+          "url": "https://github.com/BoxDevelopment/DockSide/releases/tag/v0.3.0-build.47"
+        },
+        {
+          "tag": "v0.2.4-build.29",
+          "name": "DockSide v0.2.4-build.29",
+          "published_at": "2026-10-22T18:18:54Z",
+          "url": "https://github.com/BoxDevelopment/DockSide/releases/tag/v0.2.4-build.29"
+        },
+        {
+          "tag": "v0.2.3-build.28",
+          "name": "DockSide v0.2.3-build.28",
+          "published_at": "2026-10-21T23:57:49Z",
+          "url": "https://github.com/BoxDevelopment/DockSide/releases/tag/v0.2.3-build.28"
+        },
+        {
+          "tag": "v0.2.2-build.27",
+          "name": "DockSide v0.2.2-build.27",
+          "published_at": "2026-10-21T23:42:14Z",
+          "url": "https://github.com/BoxDevelopment/DockSide/releases/tag/v0.2.2-build.27"
+        },
+        {
+          "tag": "v0.2.2-build.26",
+          "name": "DockSide v0.2.2-build.26",
+          "published_at": "2026-10-21T23:39:19Z",
+          "url": "https://github.com/BoxDevelopment/DockSide/releases/tag/v0.2.2-build.26"
+        },
+        {
+          "tag": "v0.2.2-build.25",
+          "name": "DockSide v0.2.2-build.25",
+          "published_at": "2026-10-21T19:01:03Z",
+          "url": "https://github.com/BoxDevelopment/DockSide/releases/tag/v0.2.2-build.25"
+        },
+        {
+          "tag": "v0.2.2-build.24",
+          "name": "DockSide v0.2.2-build.24",
+          "published_at": "2026-10-21T18:04:56Z",
+          "url": "https://github.com/BoxDevelopment/DockSide/releases/tag/v0.2.2-build.24"
         }
       ]
     },
@@ -2321,6 +2553,104 @@
         }
       ]
     },
+    "kiri": {
+      "tag": "v0.3.0",
+      "published_at": "2026-11-30T01:32:17Z",
+      "downloads": {
+        "macos": {
+          "arm64": {
+            "default": {
+              "url": "https://github.com/libracoder/kiri/releases/download/v0.3.0/Kiri-0.3.0-arm64.dmg",
+              "format": "DMG"
+            }
+          },
+          "x64": {
+            "default": {
+              "url": "https://github.com/libracoder/kiri/releases/download/v0.3.0/Kiri-0.3.0-x86_64.dmg",
+              "format": "DMG"
+            }
+          }
+        },
+        "windows": {
+          "arm64": {
+            "default": {
+              "url": "https://github.com/libracoder/kiri/releases/download/v0.3.0/Kiri-0.3.0-arm64.msi",
+              "format": "MSI"
+            }
+          },
+          "x64": {
+            "default": {
+              "url": "https://github.com/libracoder/kiri/releases/download/v0.3.0/Kiri-0.3.0-x86_64.msi",
+              "format": "MSI"
+            }
+          }
+        },
+        "linux": {
+          "x64": {
+            "default": {
+              "url": "https://github.com/libracoder/kiri/releases/download/v0.3.0/kiri_0.3.0_amd64.deb",
+              "format": "DEB"
+            }
+          },
+          "arm64": {
+            "default": {
+              "url": "https://github.com/libracoder/kiri/releases/download/v0.3.0/kiri_0.3.0_arm64.deb",
+              "format": "DEB"
+            }
+          }
+        }
+      },
+      "history": [
+        {
+          "tag": "v0.3.0",
+          "name": "Kiri 0.3.0",
+          "published_at": "2026-11-30T01:32:17Z",
+          "url": "https://github.com/libracoder/kiri/releases/tag/v0.3.0"
+        },
+        {
+          "tag": "v0.2.2",
+          "name": "Kiri 0.2.2",
+          "published_at": "2026-11-19T10:38:54Z",
+          "url": "https://github.com/libracoder/kiri/releases/tag/v0.2.2"
+        },
+        {
+          "tag": "v0.2.1",
+          "name": "Kiri 0.2.1",
+          "published_at": "2026-11-15T08:32:02Z",
+          "url": "https://github.com/libracoder/kiri/releases/tag/v0.2.1"
+        },
+        {
+          "tag": "v0.2.0",
+          "name": "Kiri 0.2.0",
+          "published_at": "2026-11-10T18:09:39Z",
+          "url": "https://github.com/libracoder/kiri/releases/tag/v0.2.0"
+        },
+        {
+          "tag": "v0.1.18",
+          "name": "Kiri 0.1.18",
+          "published_at": "2026-11-06T16:26:29Z",
+          "url": "https://github.com/libracoder/kiri/releases/tag/v0.1.18"
+        },
+        {
+          "tag": "v0.1.17",
+          "name": "Kiri 0.1.17",
+          "published_at": "2026-11-03T22:18:47Z",
+          "url": "https://github.com/libracoder/kiri/releases/tag/v0.1.17"
+        },
+        {
+          "tag": "v0.1.15",
+          "name": "Kiri 0.1.15",
+          "published_at": "2026-11-03T13:15:33Z",
+          "url": "https://github.com/libracoder/kiri/releases/tag/v0.1.15"
+        },
+        {
+          "tag": "v0.1.14",
+          "name": "Kiri 0.1.14",
+          "published_at": "2026-11-02T16:12:19Z",
+          "url": "https://github.com/libracoder/kiri/releases/tag/v0.1.14"
+        }
+      ]
+    },
     "lightcraft": {
       "tag": "v0.22.0",
       "published_at": "2026-11-28T21:39:38Z",
@@ -2363,6 +2693,12 @@
         }
       },
       "history": [
+        {
+          "tag": "v0.22.0-nightly.20261204.47264821922.1.g4a05b54c16b1",
+          "name": "lightcraft Nightly v0.22.0-nightly.20261204.47264821922.1.g4a05b54c16b1",
+          "published_at": "2026-12-04T05:11:52Z",
+          "url": "https://github.com/storytold/lightcraft/releases/tag/v0.22.0-nightly.20261204.47264821922.1.g4a05b54c16b1"
+        },
         {
           "tag": "v0.22.0-nightly.20261129.46222277850.1.ge4b673581877",
           "name": "lightcraft Nightly v0.22.0-nightly.20261129.46222277850.1.ge4b673581877",
@@ -2416,12 +2752,6 @@
           "name": "LightCraft v0.17.0",
           "published_at": "2026-11-01T19:27:20Z",
           "url": "https://github.com/storytold/lightcraft/releases/tag/v0.17.0"
-        },
-        {
-          "tag": "v0.16.0",
-          "name": "LightCraft v0.16.0",
-          "published_at": "2026-10-31T03:53:25Z",
-          "url": "https://github.com/storytold/lightcraft/releases/tag/v0.16.0"
         }
       ]
     },
@@ -2616,6 +2946,82 @@
           "name": "0.7.1",
           "published_at": "2023-06-09T15:48:47Z",
           "url": "https://github.com/ninxsoft/Mist/releases/tag/v0.7.1"
+        }
+      ]
+    },
+    "muelle": {
+      "tag": "v0.1.30",
+      "published_at": "2026-12-04T04:34:06Z",
+      "downloads": {
+        "windows": {
+          "x64": {
+            "default": {
+              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.30/Muelle_0.1.30_x64-setup.exe",
+              "format": "EXE"
+            }
+          }
+        }
+      },
+      "history": [
+        {
+          "tag": "v0.1.30",
+          "name": "Muelle v0.1.30",
+          "published_at": "2026-12-04T04:34:06Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.30"
+        },
+        {
+          "tag": "v0.1.29",
+          "name": "Muelle v0.1.29",
+          "published_at": "2026-12-02T04:06:46Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.29"
+        },
+        {
+          "tag": "v0.1.28",
+          "name": "Muelle v0.1.28",
+          "published_at": "2026-11-29T01:06:31Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.28"
+        },
+        {
+          "tag": "v0.1.27",
+          "name": "Muelle v0.1.27",
+          "published_at": "2026-11-28T18:23:52Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.27"
+        },
+        {
+          "tag": "v0.1.26",
+          "name": "Muelle v0.1.26",
+          "published_at": "2026-11-26T11:34:27Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.26"
+        },
+        {
+          "tag": "v0.1.25",
+          "name": "Muelle v0.1.25",
+          "published_at": "2026-11-25T04:33:01Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.25"
+        },
+        {
+          "tag": "v0.1.23",
+          "name": "Muelle v0.1.23",
+          "published_at": "2026-11-25T01:43:43Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.23"
+        },
+        {
+          "tag": "v0.1.22",
+          "name": "Muelle v0.1.22",
+          "published_at": "2026-11-24T04:35:56Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.22"
+        },
+        {
+          "tag": "v0.1.21",
+          "name": "Muelle v0.1.21",
+          "published_at": "2026-11-23T03:28:26Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.21"
+        },
+        {
+          "tag": "v0.1.20",
+          "name": "Muelle v0.1.20",
+          "published_at": "2026-11-22T23:11:40Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.20"
         }
       ]
     },
@@ -3020,6 +3426,12 @@
       },
       "history": [
         {
+          "tag": "v0.23.2-nightly.20261204.47294886849.1.gd5bdac7b2151",
+          "name": "pdfcraft Nightly v0.23.2-nightly.20261204.47294886849.1.gd5bdac7b2151",
+          "published_at": "2026-12-04T09:32:25Z",
+          "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.2-nightly.20261204.47294886849.1.gd5bdac7b2151"
+        },
+        {
           "tag": "v0.23.2-nightly.20261203.47064274612.1.g54d1d5ef4743",
           "name": "pdfcraft Nightly v0.23.2-nightly.20261203.47064274612.1.g54d1d5ef4743",
           "published_at": "2026-12-03T11:06:43Z",
@@ -3072,12 +3484,6 @@
           "name": "PdfCraft v0.20.0",
           "published_at": "2026-11-09T12:10:51Z",
           "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.20.0"
-        },
-        {
-          "tag": "v0.19.0",
-          "name": "PdfCraft v0.19.0",
-          "published_at": "2026-11-06T20:21:58Z",
-          "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.19.0"
         }
       ]
     },
@@ -3985,6 +4391,90 @@
         }
       ]
     },
+    "shadetube": {
+      "tag": "v0.14.5",
+      "published_at": "2026-12-03T19:45:21Z",
+      "downloads": {
+        "windows": {
+          "x64": {
+            "default": {
+              "url": "https://github.com/shadesofdeath/ShadeTube/releases/download/v0.14.5/ShadeTube-0.14.5-setup.exe",
+              "format": "EXE"
+            }
+          }
+        },
+        "linux": {
+          "x64": {
+            "default": {
+              "url": "https://github.com/shadesofdeath/ShadeTube/releases/download/v0.14.5/ShadeTube-0.14.5-x86_64.AppImage",
+              "format": "APPIMAGE"
+            }
+          }
+        }
+      },
+      "history": [
+        {
+          "tag": "v0.14.5",
+          "name": "ShadeTube 0.14.5",
+          "published_at": "2026-12-03T19:45:21Z",
+          "url": "https://github.com/shadesofdeath/ShadeTube/releases/tag/v0.14.5"
+        },
+        {
+          "tag": "v0.14.4",
+          "name": "ShadeTube 0.14.4",
+          "published_at": "2026-12-03T18:48:40Z",
+          "url": "https://github.com/shadesofdeath/ShadeTube/releases/tag/v0.14.4"
+        },
+        {
+          "tag": "v0.14.3",
+          "name": "ShadeTube 0.14.3",
+          "published_at": "2026-12-03T11:59:57Z",
+          "url": "https://github.com/shadesofdeath/ShadeTube/releases/tag/v0.14.3"
+        },
+        {
+          "tag": "v0.14.2",
+          "name": "ShadeTube 0.14.2",
+          "published_at": "2026-12-03T08:55:31Z",
+          "url": "https://github.com/shadesofdeath/ShadeTube/releases/tag/v0.14.2"
+        },
+        {
+          "tag": "v0.14.1",
+          "name": "ShadeTube 0.14.1",
+          "published_at": "2026-12-03T06:51:30Z",
+          "url": "https://github.com/shadesofdeath/ShadeTube/releases/tag/v0.14.1"
+        },
+        {
+          "tag": "v0.14.0",
+          "name": "ShadeTube 0.14.0",
+          "published_at": "2026-12-03T05:56:24Z",
+          "url": "https://github.com/shadesofdeath/ShadeTube/releases/tag/v0.14.0"
+        },
+        {
+          "tag": "v0.13.0",
+          "name": "ShadeTube 0.13.0",
+          "published_at": "2026-12-02T21:29:01Z",
+          "url": "https://github.com/shadesofdeath/ShadeTube/releases/tag/v0.13.0"
+        },
+        {
+          "tag": "v0.12.0",
+          "name": "ShadeTube 0.12.0",
+          "published_at": "2026-11-27T17:27:04Z",
+          "url": "https://github.com/shadesofdeath/ShadeTube/releases/tag/v0.12.0"
+        },
+        {
+          "tag": "v0.11.0",
+          "name": "ShadeTube 0.11.0",
+          "published_at": "2026-11-27T11:41:56Z",
+          "url": "https://github.com/shadesofdeath/ShadeTube/releases/tag/v0.11.0"
+        },
+        {
+          "tag": "v0.10.0",
+          "name": "ShadeTube 0.10.0",
+          "published_at": "2026-11-23T19:30:40Z",
+          "url": "https://github.com/shadesofdeath/ShadeTube/releases/tag/v0.10.0"
+        }
+      ]
+    },
     "soundcraft": {
       "tag": "v0.21.0",
       "published_at": "2026-11-29T07:39:09Z",
@@ -4256,19 +4746,22 @@
       ]
     },
     "thaw": {
-      "tag": "2.1.0",
-      "published_at": "2026-10-14T23:26:11Z",
-      "downloads": {
-        "macos": {
-          "universal": {
-            "default": {
-              "url": "https://github.com/thaw-app/Thaw/releases/download/2.1.0/Thaw.dmg",
-              "format": "DMG"
-            }
-          }
-        }
-      },
+      "tag": "punkto-0.1.0",
+      "published_at": "2026-12-04T08:28:39Z",
+      "downloads": {},
       "history": [
+        {
+          "tag": "3.0.0-rc.1",
+          "name": "3.0.0-rc.1",
+          "published_at": "2026-12-04T07:03:26Z",
+          "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.0-rc.1"
+        },
+        {
+          "tag": "punkto-0.1.0",
+          "name": "punkto-0.1.0",
+          "published_at": "2026-12-04T08:28:39Z",
+          "url": "https://github.com/thaw-app/Thaw/releases/tag/punkto-0.1.0"
+        },
         {
           "tag": "3.0.0-alpha.17",
           "name": "3.0.0-alpha.17",
@@ -4316,18 +4809,6 @@
           "name": "3.0.0-beta.6",
           "published_at": "2026-11-04T07:30:28Z",
           "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.0-beta.6"
-        },
-        {
-          "tag": "3.0.0-beta.5",
-          "name": "3.0.0-beta.5",
-          "published_at": "2026-11-02T03:20:28Z",
-          "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.0-beta.5"
-        },
-        {
-          "tag": "3.0.0-alpha.12.1",
-          "name": "3.0.0-alpha.12.1",
-          "published_at": "2026-10-31T06:21:28Z",
-          "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.0-alpha.12.1"
         }
       ]
     },
@@ -4731,6 +5212,72 @@
         }
       ]
     },
+    "vsrustium": {
+      "tag": "v1.148.0.2-insider",
+      "published_at": "2026-12-03T08:53:50Z",
+      "downloads": {
+        "macos": {
+          "arm64": {
+            "default": {
+              "url": "https://github.com/rokartur/vsrustium/releases/download/v1.148.0.2-insider/VSRustium-1.148.0.2-insider-darwin-arm64.zip",
+              "format": "ZIP"
+            }
+          },
+          "x64": {
+            "default": {
+              "url": "https://github.com/rokartur/vsrustium/releases/download/v1.148.0.2-insider/VSRustium-1.148.0.2-insider-darwin-x64.zip",
+              "format": "ZIP"
+            }
+          }
+        },
+        "linux": {
+          "arm64": {
+            "default": {
+              "url": "https://github.com/rokartur/vsrustium/releases/download/v1.148.0.2-insider/VSRustium-1.148.0.2-insider-linux-arm64.AppImage",
+              "format": "APPIMAGE"
+            }
+          },
+          "x64": {
+            "default": {
+              "url": "https://github.com/rokartur/vsrustium/releases/download/v1.148.0.2-insider/VSRustium-1.148.0.2-insider-linux-x64.AppImage",
+              "format": "APPIMAGE"
+            }
+          }
+        }
+      },
+      "history": [
+        {
+          "tag": "v1.148.0.2-insider",
+          "name": "VSRustium 1.148.0.2-insider",
+          "published_at": "2026-12-03T08:53:50Z",
+          "url": "https://github.com/rokartur/vsrustium/releases/tag/v1.148.0.2-insider"
+        },
+        {
+          "tag": "v1.148.0.1-insider",
+          "name": "VSRustium 1.148.0.1-insider",
+          "published_at": "2026-12-02T11:34:26Z",
+          "url": "https://github.com/rokartur/vsrustium/releases/tag/v1.148.0.1-insider"
+        },
+        {
+          "tag": "v1.148.0-insider",
+          "name": "VSRustium 1.148.0-insider",
+          "published_at": "2026-12-01T14:51:23Z",
+          "url": "https://github.com/rokartur/vsrustium/releases/tag/v1.148.0-insider"
+        },
+        {
+          "tag": "v1.147.0-insider",
+          "name": "VSRustium 1.147.0-insider",
+          "published_at": "2026-12-01T10:41:37Z",
+          "url": "https://github.com/rokartur/vsrustium/releases/tag/v1.147.0-insider"
+        },
+        {
+          "tag": "pre-release",
+          "name": "Pre-release update feed",
+          "published_at": "2026-11-29T01:03:38Z",
+          "url": "https://github.com/rokartur/vsrustium/releases/tag/pre-release"
+        }
+      ]
+    },
     "wisp": {
       "tag": "v1.0.3",
       "published_at": "2026-10-13T08:58:54Z",
@@ -4772,19 +5319,19 @@
       ]
     },
     "wordcraft": {
-      "tag": "v0.19.1",
-      "published_at": "2026-11-25T19:29:33Z",
+      "tag": "v0.20.0",
+      "published_at": "2026-12-04T09:30:20Z",
       "downloads": {
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/storytold/wordcraft/releases/download/v0.19.1/wordcraft-0.19.1-linux-aarch64.AppImage",
+              "url": "https://github.com/storytold/wordcraft/releases/download/v0.20.0/wordcraft-0.20.0-linux-aarch64.AppImage",
               "format": "APPIMAGE"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/storytold/wordcraft/releases/download/v0.19.1/wordcraft-0.19.1-linux-x86_64.AppImage",
+              "url": "https://github.com/storytold/wordcraft/releases/download/v0.20.0/wordcraft-0.20.0-linux-x86_64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -4792,7 +5339,7 @@
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/storytold/wordcraft/releases/download/v0.19.1/wordcraft-0.19.1-macos-universal.dmg",
+              "url": "https://github.com/storytold/wordcraft/releases/download/v0.20.0/wordcraft-0.20.0-macos-universal.dmg",
               "format": "DMG"
             }
           }
@@ -4800,19 +5347,31 @@
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/storytold/wordcraft/releases/download/v0.19.1/wordcraft-0.19.1-windows-arm64.msi",
+              "url": "https://github.com/storytold/wordcraft/releases/download/v0.20.0/wordcraft-0.20.0-windows-arm64.msi",
               "format": "MSI"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/storytold/wordcraft/releases/download/v0.19.1/wordcraft-0.19.1-windows-x64.msi",
+              "url": "https://github.com/storytold/wordcraft/releases/download/v0.20.0/wordcraft-0.20.0-windows-x64.msi",
               "format": "MSI"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.20.0",
+          "name": "WordCraft v0.20.0",
+          "published_at": "2026-12-04T09:30:20Z",
+          "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.0"
+        },
+        {
+          "tag": "v0.19.1-nightly.20261204.47285989651.1.g2d9790c3743b",
+          "name": "wordcraft Nightly v0.19.1-nightly.20261204.47285989651.1.g2d9790c3743b",
+          "published_at": "2026-12-04T08:10:58Z",
+          "url": "https://github.com/storytold/wordcraft/releases/tag/v0.19.1-nightly.20261204.47285989651.1.g2d9790c3743b"
+        },
         {
           "tag": "v0.19.1-nightly.20261201.46596124955.1.g14112e713779",
           "name": "wordcraft Nightly v0.19.1-nightly.20261201.46596124955.1.g14112e713779",
@@ -4860,18 +5419,6 @@
           "name": "WordCraft v0.16.0",
           "published_at": "2026-11-06T20:22:22Z",
           "url": "https://github.com/storytold/wordcraft/releases/tag/v0.16.0"
-        },
-        {
-          "tag": "v0.15.2",
-          "name": "WordCraft v0.15.2",
-          "published_at": "2026-11-05T01:34:30Z",
-          "url": "https://github.com/storytold/wordcraft/releases/tag/v0.15.2"
-        },
-        {
-          "tag": "v0.15.1",
-          "name": "WordCraft v0.15.1",
-          "published_at": "2026-11-04T03:51:07Z",
-          "url": "https://github.com/storytold/wordcraft/releases/tag/v0.15.1"
         }
       ]
     },

@@ -31,25 +31,25 @@ assets:
   - platform: windows
     arch: x64
     format: ZIP
-    url: https://storage.googleapis.com/chromium-browser-snapshots/Win_x64/1757186/chrome-win.zip
-    version: '1757186'
+    url: https://storage.googleapis.com/chromium-browser-snapshots/Win_x64/1762562/chrome-win.zip
+    version: '1762562'
   - platform: windows
     arch: arm64
     format: ZIP
-    url: https://storage.googleapis.com/chromium-browser-snapshots/Win_Arm64/1757185/chrome-win.zip
-    version: '1757185'
+    url: https://storage.googleapis.com/chromium-browser-snapshots/Win_Arm64/1762558/chrome-win.zip
+    version: '1762558'
   - platform: macos
     arch: x64
     format: ZIP
-    url: https://storage.googleapis.com/chromium-browser-snapshots/Mac/1757195/chrome-mac.zip
-    version: '1757195'
+    url: https://storage.googleapis.com/chromium-browser-snapshots/Mac/1762589/chrome-mac.zip
+    version: '1762589'
   - platform: macos
     arch: arm64
     format: ZIP
-    url: https://storage.googleapis.com/chromium-browser-snapshots/Mac_Arm/1757196/chrome-mac.zip
-    version: '1757196'
+    url: https://storage.googleapis.com/chromium-browser-snapshots/Mac_Arm/1762589/chrome-mac.zip
+    version: '1762589'
   - platform: linux
     arch: x64
     format: ZIP
-    url: https://storage.googleapis.com/chromium-browser-snapshots/Linux_x64/1757189/chrome-linux.zip
-    version: '1757189'
+    url: https://storage.googleapis.com/chromium-browser-snapshots/Linux_x64/1762575/chrome-linux.zip
+    version: '1762575'

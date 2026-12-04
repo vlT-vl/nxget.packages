@@ -1,0 +1,40 @@
+id: arke
+name: Arke
+publisher: Koimsurai
+category: Utility
+description: A fast file explorer for Windows built with Rust, with instant search, split panes and file operations that never freeze the window.
+about:
+  it: >-
+    Arke è un esplora file per Windows 10 e 11, scritto in Rust e renderizzato
+    sulla GPU. Elenco, ordinamento, miniature, dimensioni delle cartelle,
+    ricerca e operazioni sui file girano fuori dal thread dell'interfaccia,
+    quindi la finestra non si blocca nemmeno con cartelle enormi o percorsi di
+    rete irraggiungibili. Mantiene un indice dei nomi dei file per ricerche
+    istantanee, offre schede verticali, doppio pannello, anteprima rapida,
+    copie in coda che si possono mettere in pausa e annullare e nessuna
+    telemetria. Le build non sono ancora firmate, quindi SmartScreen può
+    chiedere conferma al primo avvio.
+  en: >-
+    Arke is a file explorer for Windows 10 and 11, written in Rust and
+    rendered on the GPU. Listing, sorting, thumbnails, folder sizes, search
+    and file operations run off the UI thread, so the window never freezes,
+    even with huge folders or unreachable network shares. It keeps a file name
+    index for instant search and offers vertical tabs, split panes, quick
+    preview, queued copies you can pause and undo and no telemetry. Builds are
+    not code-signed yet, so SmartScreen may ask for confirmation on first
+    launch.
+url: https://github.com/Koimsurai/Arke
+repo: https://github.com/Koimsurai/Arke
+logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/arke/arke.png
+license:
+  name: GNU Affero General Public License v3.0
+  url: https://raw.githubusercontent.com/Koimsurai/Arke/HEAD/LICENSE
+assets:
+  - platform: windows
+    arch: x64
+    format: EXE
+    match: '^arke-[\d.]+-setup\.exe$'
+  - platform: windows
+    arch: arm64
+    format: EXE
+    match: '^arke-[\d.]+-arm64-setup\.exe$'

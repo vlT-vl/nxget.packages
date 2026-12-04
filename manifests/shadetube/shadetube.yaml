@@ -1,0 +1,43 @@
+id: shadetube
+name: ShadeTube
+publisher: Berkay AY
+category: Multimedia
+description: A native music player that plays your Spotify library from YouTube, without ads and without Premium.
+about:
+  it: >-
+    ShadeTube è un lettore musicale nativo per Windows e Linux, scritto in
+    C++, che mostra la tua libreria Spotify (playlist, brani preferiti, album
+    e artisti) e riproduce ogni brano dalla corrispondente registrazione su
+    YouTube, senza pubblicità e senza Premium. Funziona anche senza account
+    Spotify esplorando il catalogo di YouTube Music. Offre ascolto di gruppo,
+    controllo remoto dal telefono, trasmissione a Chromecast, DLNA e Sonos,
+    testi, ricerca completa e più account. Richiede Windows 10 1809 o
+    successivo (per l'accesso a Spotify serve WebView2). La build Linux è un
+    AppImage x86_64 che richiede GTK 4.14 o successivo e WebKitGTK 6.0.
+    L'eseguibile Windows non è firmato.
+  en: >-
+    ShadeTube is a native music player for Windows and Linux, written in C++,
+    that shows your Spotify library (playlists, liked songs, albums and
+    artists) and plays every song from its matching YouTube recording, with no
+    ads and no Premium. It also works without a Spotify account by browsing
+    the YouTube Music catalog. It offers listening together, a phone remote,
+    casting to Chromecast, DLNA and Sonos devices, lyrics, full search and
+    multiple accounts. Requires Windows 10 1809 or later (signing in to
+    Spotify needs WebView2). The Linux build is an x86_64 AppImage that needs
+    GTK 4.14 or newer and WebKitGTK 6.0. The Windows executable is not
+    code-signed.
+url: https://shadesofdeath.github.io/ShadeTube/
+repo: https://github.com/shadesofdeath/ShadeTube
+logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/shadetube/shadetube.png
+license:
+  name: BSD 4-Clause License
+  url: https://raw.githubusercontent.com/shadesofdeath/ShadeTube/HEAD/LICENSE
+assets:
+  - platform: windows
+    arch: x64
+    format: EXE
+    match: '^ShadeTube-[\d.]+-setup\.exe$'
+  - platform: linux
+    arch: x64
+    format: APPIMAGE
+    match: '^ShadeTube-[\d.]+-x86_64\.AppImage$'

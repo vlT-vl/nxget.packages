@@ -1,0 +1,54 @@
+id: bananav
+name: BananaV
+publisher: acasoq-web
+category: Multimedia
+description: A free and open-source track-based video editor written in Rust, with effects, OpenFX and VST 3 hosts, studio audio and color tools.
+about:
+  it: >-
+    BananaV è un editor video non lineare gratuito e open source, scritto in
+    Rust, basato su una timeline a tracce. Permette di spostare, tagliare,
+    dividere e sfumare gli eventi video e audio, applicare effetti a livello
+    di media, evento, traccia e uscita, animare con inviluppi e keyframe e
+    lavorare da tastiera. Include centinaia di effetti, generatori e
+    transizioni su scheda grafica, supporto a plugin OpenFX e VST 3, mixer
+    audio e gestione del colore. Il progetto non è ancora alla versione 1.0,
+    quindi conviene salvare spesso. Le build non sono firmate e quella per
+    macOS è considerata sperimentale. Serve una scheda grafica con Direct3D
+    12, Vulkan o OpenGL.
+  en: >-
+    BananaV is a free, open-source non-linear video editor written in Rust and
+    built around a track-based timeline. You can move, trim, split and
+    crossfade video and audio events, apply effects at media, event, track and
+    output level, animate them with envelopes and keyframes and drive the
+    workflow from the keyboard. It ships hundreds of GPU effects, generators
+    and transitions, hosts OpenFX and VST 3 plugins and includes audio mixing
+    and color management. It has not reached 1.0, so save often. Builds are
+    unsigned and the macOS one is considered experimental. A graphics card
+    with Direct3D 12, Vulkan or OpenGL is required.
+url: https://bananav-editor.github.io/
+repo: https://github.com/acasoq-web/BananaV
+logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bananav/bananav.png
+license:
+  name: GNU General Public License v3.0
+  url: https://raw.githubusercontent.com/acasoq-web/BananaV/HEAD/LICENSE
+assets:
+  - platform: windows
+    arch: x64
+    format: EXE
+    match: '^BananaV-[\d.]+-windows-x64-setup\.exe$'
+  - platform: windows
+    arch: arm64
+    format: EXE
+    match: '^BananaV-[\d.]+-windows-arm64-setup\.exe$'
+  - platform: macos
+    arch: universal
+    format: DMG
+    match: '^BananaV-[\d.]+-macos-universal\.dmg$'
+  - platform: linux
+    arch: x64
+    format: APPIMAGE
+    match: '^BananaV-[\d.]+-linux-x64\.AppImage$'
+  - platform: linux
+    arch: arm64
+    format: APPIMAGE
+    match: '^BananaV-[\d.]+-linux-arm64\.AppImage$'

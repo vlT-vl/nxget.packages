@@ -1,0 +1,58 @@
+id: kiri
+name: Kiri
+publisher: Precious Okwu
+category: Development
+description: A small, fast container runtime for macOS, Windows and Linux that works with the docker CLI, Compose and buildx.
+about:
+  it: >-
+    Kiri è un runtime per container leggero e open source, scritto in Rust,
+    pensato come alternativa a Docker Desktop. Espone le API di Docker Engine,
+    quindi la CLI docker, Compose e buildx continuano a funzionare con le
+    immagini che usi già. La VM Linux va in pausa quando è inattiva e
+    restituisce la memoria non usata. Offre una finestra per container,
+    immagini, volumi e reti con log e terminale, domini locali con HTTPS,
+    Kubernetes k3s a nodo singolo, macchine Linux, condivisione di porte
+    tramite link pubblici e importazione da OrbStack o Docker Desktop.
+    Richiede macOS 14 o successivo, oppure Windows 10 o 11 con WSL 2. Su Linux
+    sono pubblicati i pacchetti deb.
+  en: >-
+    Kiri is a lightweight, open-source container runtime written in Rust,
+    built as a replacement for Docker Desktop. It speaks the Docker Engine
+    API, so the docker CLI, Compose and buildx keep working with the images
+    you already use. Its Linux VM sleeps when idle and hands unused memory
+    back. It offers a window for containers, images, volumes and networks with
+    logs and a command line, local domains with HTTPS, a single-node k3s
+    Kubernetes cluster, Linux machines, public links to share ports and import
+    from OrbStack or Docker Desktop. Requires macOS 14 or later, or Windows 10
+    or 11 with WSL 2. On Linux the deb packages are published.
+url: https://runkiri.com
+repo: https://github.com/libracoder/kiri
+logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/kiri/kiri.png
+license:
+  name: Apache License 2.0
+  url: https://raw.githubusercontent.com/libracoder/kiri/HEAD/LICENSE
+assets:
+  - platform: windows
+    arch: x64
+    format: MSI
+    match: '^Kiri-[\d.]+-x86_64\.msi$'
+  - platform: windows
+    arch: arm64
+    format: MSI
+    match: '^Kiri-[\d.]+-arm64\.msi$'
+  - platform: macos
+    arch: arm64
+    format: DMG
+    match: '^Kiri-[\d.]+-arm64\.dmg$'
+  - platform: macos
+    arch: x64
+    format: DMG
+    match: '^Kiri-[\d.]+-x86_64\.dmg$'
+  - platform: linux
+    arch: x64
+    format: DEB
+    match: '^kiri_[\d.]+_amd64\.deb$'
+  - platform: linux
+    arch: arm64
+    format: DEB
+    match: '^kiri_[\d.]+_arm64\.deb$'

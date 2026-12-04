@@ -1,7 +1,7 @@
 {
   "api": "nxget-packages-v1",
   "schema_version": "1.0",
-  "generated_at": "2026-11-25T15:35:52.269Z",
+  "generated_at": "2026-12-04T10:27:36.193Z",
   "base_url": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api",
   "apps": [
     {
@@ -40,6 +40,13 @@
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/appcleaner/appcleaner.yaml"
     },
     {
+      "id": "arke",
+      "name": "Arke",
+      "publisher": "Koimsurai",
+      "category": "Utility",
+      "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/arke/arke.yaml"
+    },
+    {
       "id": "atoll",
       "name": "Atoll",
       "publisher": "Hariharan Mudaliar",
@@ -59,6 +66,13 @@
       "publisher": "Bambu Lab",
       "category": "Multimedia",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bambu-studio/bambu-studio.yaml"
+    },
+    {
+      "id": "bananav",
+      "name": "BananaV",
+      "publisher": "acasoq-web",
+      "category": "Multimedia",
+      "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bananav/bananav.yaml"
     },
     {
       "id": "bazaar",
@@ -173,6 +187,20 @@
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/designcraft/designcraft.yaml"
     },
     {
+      "id": "docker-desktop",
+      "name": "Docker Desktop",
+      "publisher": "Docker, Inc.",
+      "category": "Development",
+      "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/docker-desktop/docker-desktop.yaml"
+    },
+    {
+      "id": "dockside",
+      "name": "DockSide",
+      "publisher": "Box",
+      "category": "Utility",
+      "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/dockside/dockside.yaml"
+    },
+    {
       "id": "dyad",
       "name": "Dyad",
       "publisher": "Will Chen",
@@ -278,6 +306,13 @@
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/keepassxc/keepassxc.yaml"
     },
     {
+      "id": "kiri",
+      "name": "Kiri",
+      "publisher": "Precious Okwu",
+      "category": "Development",
+      "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/kiri/kiri.yaml"
+    },
+    {
       "id": "krita",
       "name": "Krita",
       "publisher": "Krita Foundation",
@@ -332,6 +367,13 @@
       "publisher": "Mobatek",
       "category": "Development",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/mobaxterm/mobaxterm.yaml"
+    },
+    {
+      "id": "muelle",
+      "name": "Muelle",
+      "publisher": "Crafter Station",
+      "category": "Utility",
+      "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/muelle/muelle.yaml"
     },
     {
       "id": "obs",
@@ -467,6 +509,13 @@
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rvtools/rvtools.yaml"
     },
     {
+      "id": "shadetube",
+      "name": "ShadeTube",
+      "publisher": "Berkay AY",
+      "category": "Multimedia",
+      "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/shadetube/shadetube.yaml"
+    },
+    {
       "id": "soundcraft",
       "name": "SoundCraft",
       "publisher": "ArtCraft",
@@ -535,6 +584,13 @@
       "publisher": "VSCodium (community)",
       "category": "Development",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vscodium/vscodium.yaml"
+    },
+    {
+      "id": "vsrustium",
+      "name": "VSRustium",
+      "publisher": "Artur Rok",
+      "category": "Development",
+      "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vsrustium/vsrustium.yaml"
     },
     {
       "id": "wisp",
