@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T10:59:32.765Z",
+  "generated_at": "2026-12-04T14:54:51.416Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -101,25 +101,31 @@
       ]
     },
     "arke": {
-      "tag": "v0.11.1",
-      "published_at": "2026-12-03T06:56:38Z",
+      "tag": "v0.11.2",
+      "published_at": "2026-12-04T14:33:36Z",
       "downloads": {
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/Koimsurai/Arke/releases/download/v0.11.1/arke-0.11.1-arm64-setup.exe",
+              "url": "https://github.com/Koimsurai/Arke/releases/download/v0.11.2/arke-0.11.2-arm64-setup.exe",
               "format": "EXE"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/Koimsurai/Arke/releases/download/v0.11.1/arke-0.11.1-setup.exe",
+              "url": "https://github.com/Koimsurai/Arke/releases/download/v0.11.2/arke-0.11.2-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.11.2",
+          "name": "Arke 0.11.2",
+          "published_at": "2026-12-04T14:33:36Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.11.2"
+        },
         {
           "tag": "v0.11.2-rc.2",
           "name": "Arke 0.11.2-rc.2",
@@ -173,12 +179,6 @@
           "name": "Arke 0.10.1",
           "published_at": "2026-11-27T19:39:24Z",
           "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.10.1"
-        },
-        {
-          "tag": "v0.10.0",
-          "name": "Arke 0.10.0",
-          "published_at": "2026-11-27T16:11:31Z",
-          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.10.0"
         }
       ]
     },
@@ -3850,19 +3850,19 @@
       ]
     },
     "prism": {
-      "tag": "v1.3.0",
-      "published_at": "2026-12-03T12:32:54Z",
+      "tag": "v1.3.1",
+      "published_at": "2026-12-04T14:51:37Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.0/Prism_1.3.0_aarch64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.1/Prism_1.3.1_aarch64.dmg",
               "format": "DMG"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.0/Prism_1.3.0_x64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.1/Prism_1.3.1_x64.dmg",
               "format": "DMG"
             }
           }
@@ -3870,7 +3870,7 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.0/Prism_1.3.0_amd64.AppImage",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.1/Prism_1.3.1_amd64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -3878,13 +3878,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.0/Prism_1.3.0_x64-setup.exe",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.1/Prism_1.3.1_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v1.3.1",
+          "name": "v1.3.1",
+          "published_at": "2026-12-04T14:51:37Z",
+          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.3.1"
+        },
         {
           "tag": "v1.3.0",
           "name": "v1.3.0",
@@ -3938,12 +3944,6 @@
           "name": "v1.2.10",
           "published_at": "2026-11-28T21:06:02Z",
           "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.10"
-        },
-        {
-          "tag": "v1.2.9",
-          "name": "v1.2.9",
-          "published_at": "2026-11-28T10:12:28Z",
-          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.9"
         }
       ]
     },
@@ -4356,19 +4356,25 @@
       ]
     },
     "roomy": {
-      "tag": "v0.1.7",
-      "published_at": "2026-11-27T09:25:11Z",
+      "tag": "v0.1.8",
+      "published_at": "2026-12-04T13:31:38Z",
       "downloads": {
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/krezio/roomy/releases/download/v0.1.7/Roomy-Setup.exe",
+              "url": "https://github.com/krezio/roomy/releases/download/v0.1.8/Roomy-Setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.1.8",
+          "name": "Roomy v0.1.8",
+          "published_at": "2026-12-04T13:31:38Z",
+          "url": "https://github.com/krezio/roomy/releases/tag/v0.1.8"
+        },
         {
           "tag": "v0.1.7",
           "name": "Roomy v0.1.7",
