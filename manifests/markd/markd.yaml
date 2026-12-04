@@ -19,6 +19,9 @@ about:
 url: https://usemarkd.app
 repo: https://github.com/starc007/markd
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/markd/markd.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/markd/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/markd/screenshots/2.webp
 assets:
   - platform: macos
     arch: arm64

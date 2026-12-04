@@ -46,6 +46,7 @@ Consumer ──► https://raw.githubusercontent.com/<owner>/nxget.packages/api
 | `/v1/releases.json` | Latest stable release, resolved download links and recent history, for every app with a public GitHub `repo` |
 | `/manifests/<id>/<id>.yaml` | Full manifest for a single app |
 | `/manifests/<id>/<id>.png` | The app's icon, 512×512 PNG with transparent background |
+| `/manifests/<id>/screenshots/<n>.webp` | The app's screenshots, when it has any |
 
 ---
 
@@ -69,6 +70,9 @@ about:
 url: https://example.com/
 repo: https://github.com/example/example-app
 logo: https://raw.githubusercontent.com/<owner>/nxget.packages/api/manifests/example-app/example-app.png
+screenshots:
+  - https://raw.githubusercontent.com/<owner>/nxget.packages/api/manifests/example-app/screenshots/1.webp
+  - https://raw.githubusercontent.com/<owner>/nxget.packages/api/manifests/example-app/screenshots/2.webp
 license:
   name: MIT License
   url: https://raw.githubusercontent.com/example/example-app/HEAD/LICENSE
@@ -176,6 +180,7 @@ assets:
 | `url` | yes* | The official site. *Omitted only for voucher-gated apps |
 | `repo` | no | GitHub repository whose Releases provide the latest version, the release history and the `match` rules (resolved in `v1/releases.json`). Omit it for apps not published on GitHub Releases |
 | `logo` | yes | Raw URL of `manifests/<id>/<id>.png` |
+| `screenshots` | no | Up to 5 raw `https` URLs of `manifests/<id>/screenshots/<n>.webp`, shown in this order |
 | `version` | only without `repo` | The current version of the published files, as a quoted string. Present only on apps with no `repo`, since there is no other way for a consumer to know it; an app with a `repo` must never carry it, whatever its assets are |
 | `license` | no | `{name, url}`, the license text a consumer can show in a modal. Always present for first-party apps |
 | `releasePrefix` | no | Tag prefix identifying this app's releases inside a multi-product repo |
@@ -200,6 +205,8 @@ assets:
 ### Details
 
 **Logo (`logo`)**: every manifest ships its own icon as a **512×512 PNG with transparent background and the app's true brand colors**, stored next to the manifest as `manifests/<id>/<id>.png`. Icons are taken from the app's own current release or repository (never a mono-color icon-pack glyph, a favicon or a third-party mirror), so they match what the app looks like today. Vector sources are rasterized at 512×512; macOS icons are exported from the released app bundle.
+
+**Screenshots (`screenshots`)**: whenever a manifest is created or updated, its screenshots are looked for too. Every new manifest ships at least 3 of them (5 at most), stored as `manifests/<id>/screenshots/1.webp`, `2.webp`, …: WebP, still images only (no GIF), at most 1600 px wide (never upscaled), around 200 KB each. They are real screens of the app's interface, preferably of the current version, taken only from material the project publishes itself (official site, repository, documentation, Flathub page); banners, promotional graphics, logos, badges and marketing mockups are not used. For closed-source apps the terms of use are checked first, and the app is skipped when they are unclear. Only absolute `https` URLs are read by consumers, duplicates are dropped, and an absent or empty list means no screenshots are shown. The field is left out only for the few apps where no suitable image exists.
 
 **`releasePrefix`**: for a `repo` that is a monorepo publishing releases for several products with interleaved tags (e.g. `bitwarden/clients`, tagged `desktop-v*`/`browser-v*`/`cli-v*`/`web-v*`), it tells a consumer which tag prefix identifies *this* app's releases, instead of just picking the newest non-prerelease release of the whole repo (which could belong to an unrelated product). Omit it for single-product repos.
 
@@ -244,7 +251,8 @@ nxget.packages/                          (branch: api)
 ├── manifests/                  # hand-written source of truth, one folder per app
 │   └── <id>/                   # e.g. manifests/keepassxc/ — see v1/index.json for the actual catalog
 │       ├── <id>.yaml           # the manifest
-│       └── <id>.png            # 512×512 transparent PNG icon, true brand colors
+│       ├── <id>.png            # 512×512 transparent PNG icon, true brand colors
+│       └── screenshots/        # optional, 1.webp … 5.webp
 │
 ├── scripts/
 │   ├── build-index.js          # reads manifests/*/*.yaml, writes v1/index.json — no network calls

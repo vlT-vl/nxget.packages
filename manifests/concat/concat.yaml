@@ -32,6 +32,10 @@ about:
 url: https://concatenate.pages.dev/
 repo: https://github.com/jub0t/concat
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/concat/concat.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/concat/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/concat/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/concat/screenshots/3.webp
 license:
   name: GNU Affero General Public License v3.0
   url: https://raw.githubusercontent.com/jub0t/concat/HEAD/LICENSE

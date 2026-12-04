@@ -23,6 +23,11 @@ about:
     available yet.
 url: https://www.ohmygame.ai/
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/ohmygame/ohmygame.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/ohmygame/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/ohmygame/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/ohmygame/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/ohmygame/screenshots/4.webp
 license:
   name: Apache License 2.0
   url: https://raw.githubusercontent.com/WhiteTowerAI/ohmygame/HEAD/LICENSE

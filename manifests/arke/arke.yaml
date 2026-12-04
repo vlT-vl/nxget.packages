@@ -26,6 +26,12 @@ about:
 url: https://github.com/Koimsurai/Arke
 repo: https://github.com/Koimsurai/Arke
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/arke/arke.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/arke/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/arke/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/arke/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/arke/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/arke/screenshots/5.webp
 license:
   name: GNU Affero General Public License v3.0
   url: https://raw.githubusercontent.com/Koimsurai/Arke/HEAD/LICENSE

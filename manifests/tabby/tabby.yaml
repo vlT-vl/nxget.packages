@@ -25,6 +25,12 @@ about:
 url: https://tabby.sh/
 repo: https://github.com/eugeny/tabby
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/tabby/tabby.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/tabby/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/tabby/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/tabby/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/tabby/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/tabby/screenshots/5.webp
 assets:
   - platform: windows
     arch: x64

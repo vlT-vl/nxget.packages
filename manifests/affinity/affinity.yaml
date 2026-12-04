@@ -26,6 +26,11 @@ about:
     it is a plain installer that fits this schema. Not available for Linux.
 url: https://www.affinity.studio/
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/affinity/affinity.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/affinity/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/affinity/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/affinity/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/affinity/screenshots/4.webp
 version: '3.3.3.5004'
 assets:
   - platform: windows

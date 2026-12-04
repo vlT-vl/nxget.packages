@@ -25,6 +25,11 @@ about:
     file lists its own version instead of a single app-wide number.
 url: https://www.google.com/chrome/
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/chrome/chrome.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/chrome/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/chrome/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/chrome/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/chrome/screenshots/4.webp
 assets:
   - platform: windows
     arch: x64

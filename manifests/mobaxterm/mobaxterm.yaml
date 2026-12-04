@@ -25,6 +25,11 @@ about:
     sessions) compared to the paid Professional edition. Windows only.
 url: https://mobaxterm.mobatek.net/
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/mobaxterm/mobaxterm.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/mobaxterm/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/mobaxterm/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/mobaxterm/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/mobaxterm/screenshots/4.webp
 version: '26.6'
 assets:
   - platform: windows

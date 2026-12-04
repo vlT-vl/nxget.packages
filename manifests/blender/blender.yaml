@@ -31,6 +31,11 @@ about:
     does not publish a Linux build for this app.
 url: https://www.blender.org/
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/blender/blender.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/blender/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/blender/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/blender/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/blender/screenshots/4.webp
 version: '5.3.0'
 assets:
   - platform: windows

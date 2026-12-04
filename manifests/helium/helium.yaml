@@ -23,6 +23,8 @@ about:
     license.
 url: https://helium.computer
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/helium/helium.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/helium/screenshots/1.webp
 license:
   name: GNU General Public License v3.0
   url: https://raw.githubusercontent.com/imputnet/helium/HEAD/LICENSE

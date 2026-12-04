@@ -23,6 +23,12 @@ about:
 url: https://revpdf.com/
 repo: https://github.com/Pawandeep-prog/revpdf-release
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/revpdf/revpdf.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/revpdf/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/revpdf/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/revpdf/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/revpdf/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/revpdf/screenshots/5.webp
 license:
   name: RevPDF Editor End User License Agreement
   url: https://raw.githubusercontent.com/Pawandeep-prog/revpdf-release/HEAD/LICENSE

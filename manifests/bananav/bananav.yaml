@@ -28,6 +28,12 @@ about:
 url: https://bananav-editor.github.io/
 repo: https://github.com/acasoq-web/BananaV
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bananav/bananav.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bananav/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bananav/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bananav/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bananav/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bananav/screenshots/5.webp
 license:
   name: GNU General Public License v3.0
   url: https://raw.githubusercontent.com/acasoq-web/BananaV/HEAD/LICENSE

@@ -24,6 +24,12 @@ about:
     so keeping backups of important files is advised.
 url: https://cogito.md/
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/cogito/cogito.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/cogito/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/cogito/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/cogito/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/cogito/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/cogito/screenshots/5.webp
 version: '0.12.3'
 assets:
   - platform: macos

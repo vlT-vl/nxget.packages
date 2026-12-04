@@ -22,6 +22,11 @@ about:
     published here.
 url: https://www.anycubic.com/slicerNextDownload
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/anycubic-slicer-next/anycubic-slicer-next.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/anycubic-slicer-next/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/anycubic-slicer-next/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/anycubic-slicer-next/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/anycubic-slicer-next/screenshots/4.webp
 license:
   name: GNU Affero General Public License v3.0
   url: https://raw.githubusercontent.com/ANYCUBIC-3D/AnycubicSlicerNext/HEAD/LICENSE.txt

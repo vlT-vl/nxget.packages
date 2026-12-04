@@ -25,6 +25,11 @@ about:
     Linux, the official Flatpak reference on Flathub.
 url: https://www.gimp.org/
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/gimp/gimp.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/gimp/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/gimp/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/gimp/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/gimp/screenshots/4.webp
 version: '3.2.8'
 assets:
   - platform: windows

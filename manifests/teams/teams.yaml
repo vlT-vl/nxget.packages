@@ -20,6 +20,11 @@ about:
     does not publish a Linux installer.
 url: https://www.microsoft.com/microsoft-teams/
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/teams/teams.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/teams/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/teams/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/teams/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/teams/screenshots/4.webp
 assets:
   - platform: windows
     arch: x64

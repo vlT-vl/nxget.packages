@@ -29,6 +29,12 @@ about:
 url: https://www.onlyoffice.com
 repo: https://github.com/ONLYOFFICE/DesktopEditors
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/onlyoffice/onlyoffice.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/onlyoffice/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/onlyoffice/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/onlyoffice/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/onlyoffice/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/onlyoffice/screenshots/5.webp
 assets:
   - platform: windows
     arch: x64

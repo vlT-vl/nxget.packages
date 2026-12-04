@@ -25,6 +25,11 @@ about:
 url: https://github.com/macnev2013/anySCP
 repo: https://github.com/macnev2013/anySCP
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/anyscp/anyscp.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/anyscp/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/anyscp/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/anyscp/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/anyscp/screenshots/4.webp
 assets:
   - platform: windows
     arch: x64

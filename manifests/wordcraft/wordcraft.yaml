@@ -18,6 +18,11 @@ about:
 url: https://getartcraft.com/apps/wordcraft
 repo: https://github.com/storytold/wordcraft
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/wordcraft/wordcraft.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/wordcraft/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/wordcraft/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/wordcraft/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/wordcraft/screenshots/4.webp
 license:
   name: Apache License 2.0 or MIT License
   url: https://raw.githubusercontent.com/storytold/wordcraft/HEAD/LICENSE-APACHE

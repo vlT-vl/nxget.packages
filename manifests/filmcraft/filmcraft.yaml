@@ -17,6 +17,12 @@ about:
 url: https://getartcraft.com/apps/filmcraft
 repo: https://github.com/storytold/filmcraft
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/filmcraft/filmcraft.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/filmcraft/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/filmcraft/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/filmcraft/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/filmcraft/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/filmcraft/screenshots/5.webp
 license:
   name: Apache License 2.0 or MIT License
   url: https://raw.githubusercontent.com/storytold/filmcraft/HEAD/LICENSE-APACHE

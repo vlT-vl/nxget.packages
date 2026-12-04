@@ -25,6 +25,12 @@ about:
     and is available for macOS, Windows and Linux.
 repo: https://github.com/vlT-vl/SVG-Desiger-Studio
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/svg-designer-studio/svg-designer-studio.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/svg-designer-studio/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/svg-designer-studio/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/svg-designer-studio/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/svg-designer-studio/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/svg-designer-studio/screenshots/5.webp
 license:
   name: Proprietary Source-Available License
   url: https://raw.githubusercontent.com/vlT-vl/SVG-Desiger-Studio/HEAD/LICENSE

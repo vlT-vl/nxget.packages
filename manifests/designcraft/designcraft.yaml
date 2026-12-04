@@ -18,6 +18,12 @@ about:
 url: https://getartcraft.com/apps/designcraft
 repo: https://github.com/storytold/designcraft
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/designcraft/designcraft.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/designcraft/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/designcraft/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/designcraft/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/designcraft/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/designcraft/screenshots/5.webp
 license:
   name: Apache License 2.0 or MIT License
   url: https://raw.githubusercontent.com/storytold/designcraft/HEAD/LICENSE-APACHE

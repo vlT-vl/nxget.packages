@@ -19,6 +19,12 @@ about:
 url: https://getartcraft.com/apps/soundcraft
 repo: https://github.com/storytold/soundcraft
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/soundcraft/soundcraft.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/soundcraft/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/soundcraft/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/soundcraft/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/soundcraft/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/soundcraft/screenshots/5.webp
 license:
   name: Apache License 2.0 or MIT License
   url: https://raw.githubusercontent.com/storytold/soundcraft/HEAD/LICENSE-APACHE

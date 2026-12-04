@@ -26,6 +26,10 @@ about:
     only the macOS and Windows builds are published here.
 url: https://claude.ai/
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claude/claude.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claude/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claude/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claude/screenshots/3.webp
 version: '18.35363.0'
 assets:
   - platform: windows

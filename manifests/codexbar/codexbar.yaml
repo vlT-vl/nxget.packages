@@ -33,6 +33,11 @@ about:
 url: https://codexbar.app/
 repo: https://github.com/steipete/CodexBar
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/codexbar/codexbar.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/codexbar/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/codexbar/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/codexbar/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/codexbar/screenshots/4.webp
 assets:
   - platform: macos
     arch: universal

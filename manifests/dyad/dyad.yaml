@@ -21,6 +21,8 @@ about:
 url: https://dyad.sh
 repo: https://github.com/dyad-sh/dyad
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/dyad/dyad.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/dyad/screenshots/1.webp
 assets:
   - platform: windows
     arch: x64

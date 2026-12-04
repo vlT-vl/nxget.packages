@@ -27,6 +27,11 @@ about:
 url: https://zen-browser.app
 repo: https://github.com/zen-browser/desktop
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/zen-browser/zen-browser.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/zen-browser/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/zen-browser/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/zen-browser/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/zen-browser/screenshots/4.webp
 assets:
   - platform: windows
     arch: x64

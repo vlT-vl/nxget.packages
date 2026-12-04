@@ -25,6 +25,10 @@ about:
     organizations need a paid subscription.
 url: https://www.docker.com/products/docker-desktop/
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/docker-desktop/docker-desktop.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/docker-desktop/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/docker-desktop/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/docker-desktop/screenshots/3.webp
 version: '4.101.0'
 assets:
   - platform: windows

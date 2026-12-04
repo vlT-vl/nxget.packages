@@ -23,6 +23,12 @@ about:
 url: https://open-design.ai/
 repo: https://github.com/nexu-io/open-design
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/open-design/open-design.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/open-design/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/open-design/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/open-design/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/open-design/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/open-design/screenshots/5.webp
 assets:
   - platform: windows
     arch: x64

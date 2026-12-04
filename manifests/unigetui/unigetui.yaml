@@ -30,6 +30,11 @@ about:
 url: https://devolutions.net/unigetui/
 repo: https://github.com/Devolutions/UniGetUI
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/unigetui/unigetui.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/unigetui/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/unigetui/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/unigetui/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/unigetui/screenshots/4.webp
 assets:
   - platform: windows
     arch: x64

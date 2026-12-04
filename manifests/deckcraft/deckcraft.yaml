@@ -19,6 +19,12 @@ about:
 url: https://getartcraft.com/apps/deckcraft
 repo: https://github.com/storytold/deckcraft
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/deckcraft/deckcraft.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/deckcraft/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/deckcraft/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/deckcraft/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/deckcraft/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/deckcraft/screenshots/5.webp
 license:
   name: Apache License 2.0 or MIT License
   url: https://raw.githubusercontent.com/storytold/deckcraft/HEAD/LICENSE-APACHE

@@ -27,6 +27,11 @@ about:
 url: https://pmxtools.it/
 repo: https://github.com/vlT-vl/pmxtools-release
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pmxtools/pmxtools.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pmxtools/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pmxtools/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pmxtools/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pmxtools/screenshots/4.webp
 license:
   name: Proprietary Source-Available License
   url: https://raw.githubusercontent.com/vlT-vl/pmxtools-release/HEAD/LICENSE

@@ -27,6 +27,12 @@ about:
 url: https://dortania.github.io/OpenCore-Legacy-Patcher/
 repo: https://github.com/dortania/OpenCore-Legacy-Patcher
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/opencore-legacy-patcher/opencore-legacy-patcher.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/opencore-legacy-patcher/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/opencore-legacy-patcher/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/opencore-legacy-patcher/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/opencore-legacy-patcher/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/opencore-legacy-patcher/screenshots/5.webp
 assets:
   - platform: macos
     arch: universal

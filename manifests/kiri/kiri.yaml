@@ -28,6 +28,10 @@ about:
 url: https://runkiri.com
 repo: https://github.com/libracoder/kiri
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/kiri/kiri.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/kiri/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/kiri/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/kiri/screenshots/3.webp
 license:
   name: Apache License 2.0
   url: https://raw.githubusercontent.com/libracoder/kiri/HEAD/LICENSE

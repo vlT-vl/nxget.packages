@@ -24,6 +24,12 @@ about:
 url: https://www.dockside.cc/
 repo: https://github.com/BoxDevelopment/DockSide
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/dockside/dockside.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/dockside/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/dockside/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/dockside/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/dockside/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/dockside/screenshots/5.webp
 license:
   name: GNU General Public License v3.0
   url: https://raw.githubusercontent.com/BoxDevelopment/DockSide/HEAD/LICENSE

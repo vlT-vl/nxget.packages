@@ -18,6 +18,8 @@ about:
 url: https://github.com/iharshitmaurya/HeyMac
 repo: https://github.com/iharshitmaurya/HeyMac
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/heymac/heymac.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/heymac/screenshots/1.webp
 assets:
   - platform: macos
     arch: arm64

@@ -25,6 +25,11 @@ about:
 url: https://www.audacityteam.org/
 repo: https://github.com/audacity/audacity
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/audacity/audacity.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/audacity/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/audacity/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/audacity/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/audacity/screenshots/4.webp
 assets:
   - platform: windows
     arch: x64

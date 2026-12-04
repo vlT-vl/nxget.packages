@@ -20,6 +20,12 @@ about:
 url: https://getartcraft.com/apps/figcraft
 repo: https://github.com/storytold/figcraft
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/figcraft/figcraft.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/figcraft/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/figcraft/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/figcraft/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/figcraft/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/figcraft/screenshots/5.webp
 license:
   name: Apache License 2.0 or MIT License
   url: https://raw.githubusercontent.com/storytold/figcraft/HEAD/LICENSE-APACHE

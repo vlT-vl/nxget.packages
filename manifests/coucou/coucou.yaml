@@ -31,6 +31,12 @@ url: https://louis-cfm.github.io/coucou/
 repo: https://github.com/Louis-CFM/coucou
 releasePrefix: v
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/coucou/coucou.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/coucou/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/coucou/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/coucou/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/coucou/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/coucou/screenshots/5.webp
 assets:
   - platform: macos
     arch: universal

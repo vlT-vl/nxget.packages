@@ -29,6 +29,12 @@ about:
 url: https://shadesofdeath.github.io/ShadeTube/
 repo: https://github.com/shadesofdeath/ShadeTube
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/shadetube/shadetube.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/shadetube/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/shadetube/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/shadetube/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/shadetube/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/shadetube/screenshots/5.webp
 license:
   name: BSD 4-Clause License
   url: https://raw.githubusercontent.com/shadesofdeath/ShadeTube/HEAD/LICENSE

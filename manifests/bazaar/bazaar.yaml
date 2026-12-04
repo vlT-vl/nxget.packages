@@ -26,6 +26,12 @@ about:
 url: https://usebazaar.org/
 repo: https://github.com/bazaar-org/bazaar
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bazaar/bazaar.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bazaar/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bazaar/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bazaar/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bazaar/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bazaar/screenshots/5.webp
 assets:
   - platform: linux
     arch: universal

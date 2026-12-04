@@ -26,6 +26,11 @@ about:
     image and the 64-bit Linux AppImage.
 url: https://krita.org/
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/krita/krita.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/krita/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/krita/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/krita/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/krita/screenshots/4.webp
 version: '5.3.5'
 assets:
   - platform: windows

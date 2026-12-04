@@ -25,6 +25,11 @@ about:
 url: https://genex.games
 repo: https://github.com/genex-games/genex-desktop
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/genex/genex.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/genex/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/genex/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/genex/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/genex/screenshots/4.webp
 assets:
   - platform: macos
     arch: arm64

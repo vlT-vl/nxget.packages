@@ -15,6 +15,12 @@ about:
 url: https://getartcraft.com/apps/photocraft
 repo: https://github.com/storytold/photocraft
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/photocraft/photocraft.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/photocraft/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/photocraft/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/photocraft/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/photocraft/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/photocraft/screenshots/5.webp
 license:
   name: Apache License 2.0 or MIT License
   url: https://raw.githubusercontent.com/storytold/photocraft/HEAD/LICENSE-APACHE

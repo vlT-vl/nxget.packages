@@ -22,6 +22,12 @@ about:
 url: https://vorssaint.com
 repo: https://github.com/vorssaint/vorssaint-utils
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vorssaint/vorssaint.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vorssaint/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vorssaint/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vorssaint/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vorssaint/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vorssaint/screenshots/5.webp
 assets:
   - platform: macos
     arch: arm64

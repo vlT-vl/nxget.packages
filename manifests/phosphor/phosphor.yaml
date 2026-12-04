@@ -23,6 +23,10 @@ about:
 url: https://www.moamenbasel.com/Phosphor/
 repo: https://github.com/momenbasel/Phosphor
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/phosphor/phosphor.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/phosphor/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/phosphor/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/phosphor/screenshots/3.webp
 license:
   name: MIT License
   url: https://raw.githubusercontent.com/momenbasel/Phosphor/HEAD/LICENSE

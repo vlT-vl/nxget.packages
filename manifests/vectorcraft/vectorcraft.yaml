@@ -17,6 +17,12 @@ about:
 url: https://getartcraft.com/apps/vectorcraft
 repo: https://github.com/storytold/vectorcraft
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vectorcraft/vectorcraft.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vectorcraft/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vectorcraft/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vectorcraft/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vectorcraft/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vectorcraft/screenshots/5.webp
 license:
   name: Apache License 2.0 or MIT License
   url: https://raw.githubusercontent.com/storytold/vectorcraft/HEAD/LICENSE-APACHE

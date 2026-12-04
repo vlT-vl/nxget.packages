@@ -26,6 +26,9 @@ about:
 url: https://brew.sh/
 repo: https://github.com/Homebrew/BrewUI
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/brewui/brewui.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/brewui/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/brewui/screenshots/2.webp
 assets:
   - platform: macos
     arch: universal

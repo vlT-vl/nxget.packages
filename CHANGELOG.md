@@ -4,6 +4,9 @@ Le funzionalità principali del registro, in ordine cronologico inverso.
 
 ## 2026-12-04
 
+- Nuovo campo `screenshots` nei manifest: le app possono mostrare fino a 5
+  schermate.
+- Aggiunte le schermate di 83 app del catalogo.
 - `v1/index.json` riporta per ogni app `added_at`, la data di inserimento nel
   catalogo.
 - Aggiunto il manifest di Kiri, runtime per container alternativo a Docker

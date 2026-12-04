@@ -30,6 +30,11 @@ url: https://github.com/thaw-app/Thaw
 repo: https://github.com/thaw-app/Thaw
 tagMatch: '^\d'
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/thaw/thaw.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/thaw/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/thaw/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/thaw/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/thaw/screenshots/4.webp
 assets:
   - platform: macos
     arch: universal

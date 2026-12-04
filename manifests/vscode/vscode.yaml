@@ -27,6 +27,12 @@ about:
     releases carry no installers.
 url: https://code.visualstudio.com
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vscode/vscode.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vscode/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vscode/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vscode/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vscode/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vscode/screenshots/5.webp
 version: '1.149.0'
 assets:
   - platform: windows

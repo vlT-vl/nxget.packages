@@ -23,6 +23,11 @@ about:
 url: https://pulsar-edit.dev/
 repo: https://github.com/pulsar-edit/pulsar
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pulsar/pulsar.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pulsar/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pulsar/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pulsar/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pulsar/screenshots/4.webp
 assets:
   - platform: windows
     arch: x64

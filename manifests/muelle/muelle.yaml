@@ -26,6 +26,11 @@ about:
 url: https://muellee.vercel.app/
 repo: https://github.com/crafter-station/Muelle
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/muelle/muelle.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/muelle/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/muelle/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/muelle/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/muelle/screenshots/4.webp
 license:
   name: MIT License
   url: https://raw.githubusercontent.com/crafter-station/Muelle/HEAD/LICENSE

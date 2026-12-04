@@ -35,13 +35,19 @@ about:
     package, which is why only the macOS builds are published here.
 url: https://claudete.co/
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claudete/claudete.png
-version: '1.1.115'
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claudete/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claudete/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claudete/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claudete/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claudete/screenshots/5.webp
+version: '1.1.116'
 assets:
   - platform: macos
     arch: arm64
     format: DMG
-    url: https://updates.claudete.co/claudete-1.1.115-arm64.dmg
+    url: https://updates.claudete.co/claudete-1.1.116-arm64.dmg
   - platform: macos
     arch: x64
     format: DMG
-    url: https://updates.claudete.co/claudete-1.1.115-x64.dmg
+    url: https://updates.claudete.co/claudete-1.1.116-x64.dmg

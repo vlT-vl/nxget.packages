@@ -28,6 +28,12 @@ about:
 url: https://getatoll.app/
 repo: https://github.com/Ebullioscopic/Atoll
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/atoll/atoll.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/atoll/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/atoll/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/atoll/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/atoll/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/atoll/screenshots/5.webp
 assets:
   - platform: macos
     arch: universal

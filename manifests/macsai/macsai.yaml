@@ -25,6 +25,12 @@ about:
 url: https://github.com/iliyami/MacSai
 repo: https://github.com/iliyami/MacSai
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/macsai/macsai.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/macsai/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/macsai/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/macsai/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/macsai/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/macsai/screenshots/5.webp
 assets:
   - platform: macos
     arch: universal

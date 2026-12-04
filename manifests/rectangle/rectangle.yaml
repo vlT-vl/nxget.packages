@@ -24,6 +24,10 @@ about:
 url: https://rectangleapp.com
 repo: https://github.com/rxhanson/Rectangle
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rectangle/rectangle.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rectangle/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rectangle/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rectangle/screenshots/3.webp
 assets:
   - platform: macos
     arch: universal

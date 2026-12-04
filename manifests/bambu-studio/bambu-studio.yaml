@@ -24,6 +24,12 @@ about:
 url: https://bambulab.com/en/download/studio
 repo: https://github.com/bambulab/BambuStudio
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bambu-studio/bambu-studio.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bambu-studio/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bambu-studio/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bambu-studio/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bambu-studio/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bambu-studio/screenshots/5.webp
 license:
   name: GNU Affero General Public License v3.0
   url: https://raw.githubusercontent.com/bambulab/BambuStudio/HEAD/LICENSE

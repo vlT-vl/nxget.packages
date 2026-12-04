@@ -20,6 +20,11 @@ about:
 url: https://pi-docs.aiuo.net
 repo: https://github.com/vastsa/PI-Desktop
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pi-desktop/pi-desktop.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pi-desktop/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pi-desktop/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pi-desktop/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pi-desktop/screenshots/4.webp
 assets:
   - platform: windows
     arch: x64

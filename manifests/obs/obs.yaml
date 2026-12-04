@@ -28,6 +28,11 @@ about:
 url: https://obsproject.com/
 repo: https://github.com/obsproject/obs-studio
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/obs/obs.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/obs/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/obs/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/obs/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/obs/screenshots/4.webp
 assets:
   - platform: windows
     arch: x64

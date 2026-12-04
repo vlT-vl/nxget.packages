@@ -29,6 +29,11 @@ about:
 url: https://www.qbittorrent.org/
 repo: https://github.com/qbittorrent/qBittorrent
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/qbittorrent/qbittorrent.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/qbittorrent/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/qbittorrent/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/qbittorrent/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/qbittorrent/screenshots/4.webp
 assets:
   - platform: windows
     arch: x64

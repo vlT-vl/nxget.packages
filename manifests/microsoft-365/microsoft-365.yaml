@@ -29,6 +29,12 @@ about:
     only in the browser.
 url: https://www.microsoft.com/microsoft-365
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/microsoft-365/microsoft-365.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/microsoft-365/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/microsoft-365/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/microsoft-365/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/microsoft-365/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/microsoft-365/screenshots/5.webp
 assets:
   - platform: windows
     arch: universal

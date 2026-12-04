@@ -27,6 +27,9 @@ about:
 url: https://github.com/rokartur/vsrustium
 repo: https://github.com/rokartur/vsrustium
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vsrustium/vsrustium.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vsrustium/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vsrustium/screenshots/2.webp
 license:
   name: Apache License 2.0
   url: https://raw.githubusercontent.com/rokartur/vsrustium/HEAD/LICENSE.txt

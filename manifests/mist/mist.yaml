@@ -28,6 +28,9 @@ about:
 url: https://github.com/ninxsoft/Mist
 repo: https://github.com/ninxsoft/Mist
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/mist/mist.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/mist/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/mist/screenshots/2.webp
 assets:
   - platform: macos
     arch: universal

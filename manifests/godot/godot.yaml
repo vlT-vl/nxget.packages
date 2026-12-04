@@ -24,6 +24,12 @@ about:
 url: https://godotengine.org/
 repo: https://github.com/godotengine/godot
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/godot/godot.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/godot/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/godot/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/godot/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/godot/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/godot/screenshots/5.webp
 releasePrefix: '4.'
 assets:
   - platform: windows

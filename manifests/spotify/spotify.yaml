@@ -26,6 +26,11 @@ about:
     the software center or with flatpak install.
 url: https://www.spotify.com/download/
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/spotify/spotify.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/spotify/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/spotify/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/spotify/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/spotify/screenshots/4.webp
 version: '1.3.12.2781'
 assets:
   - platform: windows

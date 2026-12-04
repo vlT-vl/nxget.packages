@@ -27,6 +27,11 @@ about:
     is now distributed by Dell.
 url: https://www.dell.com/en-us/shop/vmware/sl/rvtools
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rvtools/rvtools.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rvtools/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rvtools/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rvtools/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rvtools/screenshots/4.webp
 version: '4.8.2'
 assets:
   - platform: windows

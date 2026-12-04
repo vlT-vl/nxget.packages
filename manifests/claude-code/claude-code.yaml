@@ -26,6 +26,12 @@ about:
 url: https://claude.com/claude-code
 repo: https://github.com/anthropics/claude-code
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claude-code/claude-code.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claude-code/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claude-code/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claude-code/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claude-code/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claude-code/screenshots/5.webp
 assets:
   - platform: windows
     arch: x64

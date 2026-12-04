@@ -26,6 +26,11 @@ about:
     flatpak install.
 url: https://www.mozilla.org/firefox/
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/firefox/firefox.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/firefox/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/firefox/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/firefox/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/firefox/screenshots/4.webp
 version: '161.0.1'
 assets:
   - platform: windows

@@ -24,6 +24,12 @@ about:
 url: https://filee.sh
 repo: https://github.com/KnifeLemon/Filee
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/filee/filee.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/filee/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/filee/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/filee/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/filee/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/filee/screenshots/5.webp
 license:
   name: MIT License
   url: https://raw.githubusercontent.com/KnifeLemon/Filee/HEAD/LICENSE
