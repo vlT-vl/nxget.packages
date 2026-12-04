@@ -42,12 +42,12 @@ assets:
   - platform: windows
     arch: x64
     format: EXE
-    match: '^Bitwarden-Installer-[\d.]+\.exe$'
+    match: '^bit-Bitwarden-Installer-[\d.]+\.exe$'
   - platform: macos
     arch: universal
     format: DMG
-    match: '-universal\.dmg$'
+    match: '^bit-Bitwarden-[\d.]+-universal\.dmg$'
   - platform: linux
     arch: x64
     format: APPIMAGE
-    match: 'x86_64\.AppImage$'
+    match: '^bit-Bitwarden-[\d.]+-x86_64\.AppImage$'

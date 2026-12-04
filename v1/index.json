@@ -1,7 +1,7 @@
 {
   "api": "nxget-packages-v1",
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T10:27:36.193Z",
+  "generated_at": "2026-12-04T10:59:13.941Z",
   "base_url": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api",
   "apps": [
     {
@@ -9,6 +9,7 @@
       "name": "1Password",
       "publisher": "1Password",
       "category": "Security",
+      "added_at": "2026-09-21T09:01:11.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/1password/1password.yaml"
     },
     {
@@ -16,6 +17,7 @@
       "name": "Affinity",
       "publisher": "Canva",
       "category": "Multimedia",
+      "added_at": "2026-10-06T14:53:15.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/affinity/affinity.yaml"
     },
     {
@@ -23,6 +25,7 @@
       "name": "Anycubic Slicer Next",
       "publisher": "Anycubic",
       "category": "Multimedia",
+      "added_at": "2026-11-25T15:59:15.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/anycubic-slicer-next/anycubic-slicer-next.yaml"
     },
     {
@@ -30,6 +33,7 @@
       "name": "anySCP",
       "publisher": "Macwan Nevil",
       "category": "Development",
+      "added_at": "2026-09-21T08:52:32.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/anyscp/anyscp.yaml"
     },
     {
@@ -37,6 +41,7 @@
       "name": "AppCleaner",
       "publisher": "FreeMacSoft",
       "category": "Utility",
+      "added_at": "2026-09-21T14:21:58.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/appcleaner/appcleaner.yaml"
     },
     {
@@ -44,6 +49,7 @@
       "name": "Arke",
       "publisher": "Koimsurai",
       "category": "Utility",
+      "added_at": "2026-12-04T10:29:36.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/arke/arke.yaml"
     },
     {
@@ -51,6 +57,7 @@
       "name": "Atoll",
       "publisher": "Hariharan Mudaliar",
       "category": "Utility",
+      "added_at": "2026-09-17T15:52:25.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/atoll/atoll.yaml"
     },
     {
@@ -58,6 +65,7 @@
       "name": "Audacity",
       "publisher": "Audacity Team",
       "category": "Multimedia",
+      "added_at": "2026-09-16T16:44:57.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/audacity/audacity.yaml"
     },
     {
@@ -65,6 +73,7 @@
       "name": "Bambu Studio",
       "publisher": "Bambu Lab",
       "category": "Multimedia",
+      "added_at": "2026-11-25T15:59:15.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bambu-studio/bambu-studio.yaml"
     },
     {
@@ -72,6 +81,7 @@
       "name": "BananaV",
       "publisher": "acasoq-web",
       "category": "Multimedia",
+      "added_at": "2026-12-04T10:29:36.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bananav/bananav.yaml"
     },
     {
@@ -79,6 +89,7 @@
       "name": "Bazaar",
       "publisher": "The Bazaar Contributors",
       "category": "Utility",
+      "added_at": "2026-09-21T15:34:13.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bazaar/bazaar.yaml"
     },
     {
@@ -86,6 +97,7 @@
       "name": "Bitwarden",
       "publisher": "Bitwarden Inc.",
       "category": "Security",
+      "added_at": "2026-09-16T16:44:57.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/bitwarden/bitwarden.yaml"
     },
     {
@@ -93,6 +105,7 @@
       "name": "Blender",
       "publisher": "Blender Foundation",
       "category": "Multimedia",
+      "added_at": "2026-10-06T14:53:15.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/blender/blender.yaml"
     },
     {
@@ -100,6 +113,7 @@
       "name": "BrewUI",
       "publisher": "Homebrew",
       "category": "Utility",
+      "added_at": "2026-09-21T11:52:26.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/brewui/brewui.yaml"
     },
     {
@@ -107,6 +121,7 @@
       "name": "CADCraft",
       "publisher": "ArtCraft",
       "category": "Multimedia",
+      "added_at": "2026-10-13T08:34:11.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/cadcraft/cadcraft.yaml"
     },
     {
@@ -114,6 +129,7 @@
       "name": "ChatGPT",
       "publisher": "OpenAI",
       "category": "Development",
+      "added_at": "2026-09-18T16:00:06.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/chatgpt/chatgpt.yaml"
     },
     {
@@ -121,6 +137,7 @@
       "name": "Chromium",
       "publisher": "The Chromium Authors",
       "category": "Utility",
+      "added_at": "2026-10-16T14:41:13.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/chromium/chromium.yaml"
     },
     {
@@ -128,6 +145,7 @@
       "name": "Claude",
       "publisher": "Anthropic",
       "category": "Development",
+      "added_at": "2026-09-18T16:00:06.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claude/claude.yaml"
     },
     {
@@ -135,6 +153,7 @@
       "name": "Claude Code",
       "publisher": "Anthropic",
       "category": "Development",
+      "added_at": "2026-09-18T16:00:06.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claude-code/claude-code.yaml"
     },
     {
@@ -142,6 +161,7 @@
       "name": "Claudete",
       "publisher": "Claudete",
       "category": "Development",
+      "added_at": "2026-09-21T13:31:41.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claudete/claudete.yaml"
     },
     {
@@ -149,6 +169,7 @@
       "name": "CodexBar",
       "publisher": "Peter Steinberger",
       "category": "Development",
+      "added_at": "2026-09-17T15:52:25.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/codexbar/codexbar.yaml"
     },
     {
@@ -156,6 +177,7 @@
       "name": "Cogito",
       "publisher": "Fabrizio Rinaldi",
       "category": "Productivity",
+      "added_at": "2026-09-21T08:52:32.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/cogito/cogito.yaml"
     },
     {
@@ -163,6 +185,7 @@
       "name": "Concat",
       "publisher": "Jareer A.",
       "category": "Multimedia",
+      "added_at": "2026-10-13T08:34:10.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/concat/concat.yaml"
     },
     {
@@ -170,6 +193,7 @@
       "name": "Coucou",
       "publisher": "Louis Raille",
       "category": "Development",
+      "added_at": "2026-10-05T16:12:52.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/coucou/coucou.yaml"
     },
     {
@@ -177,6 +201,7 @@
       "name": "DeckCraft",
       "publisher": "ArtCraft",
       "category": "Productivity",
+      "added_at": "2026-10-13T08:34:11.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/deckcraft/deckcraft.yaml"
     },
     {
@@ -184,6 +209,7 @@
       "name": "DesignCraft",
       "publisher": "ArtCraft",
       "category": "Multimedia",
+      "added_at": "2026-10-13T08:34:11.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/designcraft/designcraft.yaml"
     },
     {
@@ -191,6 +217,7 @@
       "name": "Docker Desktop",
       "publisher": "Docker, Inc.",
       "category": "Development",
+      "added_at": "2026-12-04T10:29:36.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/docker-desktop/docker-desktop.yaml"
     },
     {
@@ -198,6 +225,7 @@
       "name": "DockSide",
       "publisher": "Box",
       "category": "Utility",
+      "added_at": "2026-12-04T10:29:36.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/dockside/dockside.yaml"
     },
     {
@@ -205,6 +233,7 @@
       "name": "Dyad",
       "publisher": "Will Chen",
       "category": "Development",
+      "added_at": "2026-10-05T16:12:52.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/dyad/dyad.yaml"
     },
     {
@@ -212,6 +241,7 @@
       "name": "EffectCraft",
       "publisher": "ArtCraft",
       "category": "Multimedia",
+      "added_at": "2026-10-13T08:34:11.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/effectcraft/effectcraft.yaml"
     },
     {
@@ -219,6 +249,7 @@
       "name": "FigCraft",
       "publisher": "ArtCraft",
       "category": "Multimedia",
+      "added_at": "2026-10-13T08:34:11.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/figcraft/figcraft.yaml"
     },
     {
@@ -226,6 +257,7 @@
       "name": "Filee",
       "publisher": "Myeonggu Kim",
       "category": "Productivity",
+      "added_at": "2026-11-14T20:17:00.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/filee/filee.yaml"
     },
     {
@@ -233,6 +265,7 @@
       "name": "FilmCraft",
       "publisher": "ArtCraft",
       "category": "Multimedia",
+      "added_at": "2026-10-13T08:34:11.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/filmcraft/filmcraft.yaml"
     },
     {
@@ -240,6 +273,7 @@
       "name": "Firefox",
       "publisher": "Mozilla Corporation",
       "category": "Utility",
+      "added_at": "2026-10-05T13:44:58.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/firefox/firefox.yaml"
     },
     {
@@ -247,6 +281,7 @@
       "name": "FreeFlow",
       "publisher": "Zach Latta",
       "category": "Productivity",
+      "added_at": "2026-10-05T16:12:52.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/freeflow/freeflow.yaml"
     },
     {
@@ -254,6 +289,7 @@
       "name": "Genex",
       "publisher": "Genex Games",
       "category": "Development",
+      "added_at": "2026-10-06T14:53:15.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/genex/genex.yaml"
     },
     {
@@ -261,6 +297,7 @@
       "name": "GIMP",
       "publisher": "The GIMP team",
       "category": "Multimedia",
+      "added_at": "2026-10-06T14:53:15.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/gimp/gimp.yaml"
     },
     {
@@ -268,6 +305,7 @@
       "name": "Godot",
       "publisher": "Godot Engine Community",
       "category": "Development",
+      "added_at": "2026-10-06T14:53:15.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/godot/godot.yaml"
     },
     {
@@ -275,6 +313,7 @@
       "name": "Google Chrome",
       "publisher": "Google LLC",
       "category": "Utility",
+      "added_at": "2026-10-05T13:44:58.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/chrome/chrome.yaml"
     },
     {
@@ -282,6 +321,7 @@
       "name": "GridCraft",
       "publisher": "ArtCraft",
       "category": "Productivity",
+      "added_at": "2026-10-13T08:34:11.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/gridcraft/gridcraft.yaml"
     },
     {
@@ -289,6 +329,7 @@
       "name": "Helium",
       "publisher": "imput",
       "category": "Utility",
+      "added_at": "2026-11-14T20:17:00.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/helium/helium.yaml"
     },
     {
@@ -296,6 +337,7 @@
       "name": "Hey Mac",
       "publisher": "Harshit Maurya",
       "category": "Security",
+      "added_at": "2026-10-06T14:53:15.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/heymac/heymac.yaml"
     },
     {
@@ -303,6 +345,7 @@
       "name": "KeePassXC",
       "publisher": "KeePassXC Team",
       "category": "Security",
+      "added_at": "2026-09-16T16:44:57.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/keepassxc/keepassxc.yaml"
     },
     {
@@ -310,6 +353,7 @@
       "name": "Kiri",
       "publisher": "Precious Okwu",
       "category": "Development",
+      "added_at": "2026-12-04T10:29:36.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/kiri/kiri.yaml"
     },
     {
@@ -317,6 +361,7 @@
       "name": "Krita",
       "publisher": "Krita Foundation",
       "category": "Multimedia",
+      "added_at": "2026-09-21T14:21:58.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/krita/krita.yaml"
     },
     {
@@ -324,6 +369,7 @@
       "name": "LightCraft",
       "publisher": "ArtCraft",
       "category": "Multimedia",
+      "added_at": "2026-10-13T08:34:11.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/lightcraft/lightcraft.yaml"
     },
     {
@@ -331,6 +377,7 @@
       "name": "Mac Sai",
       "publisher": "Iliya Mirzaei",
       "category": "Utility",
+      "added_at": "2026-10-06T14:53:15.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/macsai/macsai.yaml"
     },
     {
@@ -338,6 +385,7 @@
       "name": "Markd",
       "publisher": "Saurabh",
       "category": "Productivity",
+      "added_at": "2026-10-05T16:12:52.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/markd/markd.yaml"
     },
     {
@@ -345,6 +393,7 @@
       "name": "Microsoft 365",
       "publisher": "Microsoft Corporation",
       "category": "Productivity",
+      "added_at": "2026-09-21T08:52:32.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/microsoft-365/microsoft-365.yaml"
     },
     {
@@ -352,6 +401,7 @@
       "name": "Microsoft Teams",
       "publisher": "Microsoft Corporation",
       "category": "Productivity",
+      "added_at": "2026-10-16T14:41:13.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/teams/teams.yaml"
     },
     {
@@ -359,6 +409,7 @@
       "name": "Mist",
       "publisher": "Nindi Gill",
       "category": "Utility",
+      "added_at": "2026-09-21T14:21:58.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/mist/mist.yaml"
     },
     {
@@ -366,6 +417,7 @@
       "name": "MobaXterm",
       "publisher": "Mobatek",
       "category": "Development",
+      "added_at": "2026-10-05T16:12:52.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/mobaxterm/mobaxterm.yaml"
     },
     {
@@ -373,6 +425,7 @@
       "name": "Muelle",
       "publisher": "Crafter Station",
       "category": "Utility",
+      "added_at": "2026-12-04T10:29:36.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/muelle/muelle.yaml"
     },
     {
@@ -380,6 +433,7 @@
       "name": "OBS Studio",
       "publisher": "OBS Project",
       "category": "Multimedia",
+      "added_at": "2026-09-16T16:44:57.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/obs/obs.yaml"
     },
     {
@@ -387,6 +441,7 @@
       "name": "OhMyGame",
       "publisher": "White Tower",
       "category": "Multimedia",
+      "added_at": "2026-11-25T15:59:15.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/ohmygame/ohmygame.yaml"
     },
     {
@@ -394,6 +449,7 @@
       "name": "ONLYOFFICE",
       "publisher": "ONLYOFFICE",
       "category": "Productivity",
+      "added_at": "2026-10-05T13:44:58.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/onlyoffice/onlyoffice.yaml"
     },
     {
@@ -401,6 +457,7 @@
       "name": "OnyX",
       "publisher": "Titanium Software",
       "category": "Utility",
+      "added_at": "2026-09-18T16:00:06.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/onyx/onyx.yaml"
     },
     {
@@ -408,6 +465,7 @@
       "name": "OpenCore",
       "publisher": "Dortania",
       "category": "Utility",
+      "added_at": "2026-10-06T15:01:15.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/opencore-legacy-patcher/opencore-legacy-patcher.yaml"
     },
     {
@@ -415,6 +473,7 @@
       "name": "OpenDesign",
       "publisher": "OpenDesign",
       "category": "Development",
+      "added_at": "2026-10-06T14:53:15.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/open-design/open-design.yaml"
     },
     {
@@ -422,6 +481,7 @@
       "name": "PdfCraft",
       "publisher": "ArtCraft",
       "category": "Productivity",
+      "added_at": "2026-10-13T08:34:11.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pdfcraft/pdfcraft.yaml"
     },
     {
@@ -429,6 +489,7 @@
       "name": "Phosphor",
       "publisher": "Moamen Basel",
       "category": "Utility",
+      "added_at": "2026-11-14T20:17:00.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/phosphor/phosphor.yaml"
     },
     {
@@ -436,6 +497,7 @@
       "name": "PhotoCraft",
       "publisher": "ArtCraft",
       "category": "Multimedia",
+      "added_at": "2026-10-13T08:34:11.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/photocraft/photocraft.yaml"
     },
     {
@@ -443,6 +505,7 @@
       "name": "PI Desktop",
       "publisher": "Lan",
       "category": "Development",
+      "added_at": "2026-10-05T16:12:52.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pi-desktop/pi-desktop.yaml"
     },
     {
@@ -450,6 +513,7 @@
       "name": "pmxtools",
       "publisher": "vlT",
       "category": "vlT Software",
+      "added_at": "2026-11-23T11:16:55.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pmxtools/pmxtools.yaml"
     },
     {
@@ -457,6 +521,7 @@
       "name": "Prism",
       "publisher": "Jan Sechovec",
       "category": "Utility",
+      "added_at": "2026-11-25T14:13:30.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/prism/prism.yaml"
     },
     {
@@ -464,6 +529,7 @@
       "name": "Pulsar",
       "publisher": "Pulsar Edit",
       "category": "Development",
+      "added_at": "2026-10-06T17:18:41.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/pulsar/pulsar.yaml"
     },
     {
@@ -471,6 +537,7 @@
       "name": "Purge",
       "publisher": "Jithin Sabu",
       "category": "Utility",
+      "added_at": "2026-10-05T13:44:58.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/purge-app/purge-app.yaml"
     },
     {
@@ -478,6 +545,7 @@
       "name": "qBittorrent",
       "publisher": "qBittorrent Project",
       "category": "Utility",
+      "added_at": "2026-09-16T16:44:57.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/qbittorrent/qbittorrent.yaml"
     },
     {
@@ -485,6 +553,7 @@
       "name": "Rectangle",
       "publisher": "Ryan Hanson",
       "category": "Utility",
+      "added_at": "2026-09-18T16:00:06.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rectangle/rectangle.yaml"
     },
     {
@@ -492,6 +561,7 @@
       "name": "RevPDF",
       "publisher": "Pawandeep Singh",
       "category": "Productivity",
+      "added_at": "2026-10-12T14:35:49.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/revpdf/revpdf.yaml"
     },
     {
@@ -499,6 +569,7 @@
       "name": "Roomy",
       "publisher": "krezio",
       "category": "Utility",
+      "added_at": "2026-11-23T11:16:55.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/roomy/roomy.yaml"
     },
     {
@@ -506,6 +577,7 @@
       "name": "RVTools",
       "publisher": "Dell Inc.",
       "category": "Utility",
+      "added_at": "2026-10-05T13:44:58.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rvtools/rvtools.yaml"
     },
     {
@@ -513,6 +585,7 @@
       "name": "ShadeTube",
       "publisher": "Berkay AY",
       "category": "Multimedia",
+      "added_at": "2026-12-04T10:29:36.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/shadetube/shadetube.yaml"
     },
     {
@@ -520,6 +593,7 @@
       "name": "SoundCraft",
       "publisher": "ArtCraft",
       "category": "Multimedia",
+      "added_at": "2026-10-13T08:34:11.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/soundcraft/soundcraft.yaml"
     },
     {
@@ -527,6 +601,7 @@
       "name": "Spotify",
       "publisher": "Spotify AB",
       "category": "Multimedia",
+      "added_at": "2026-09-21T08:52:32.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/spotify/spotify.yaml"
     },
     {
@@ -534,6 +609,7 @@
       "name": "SVG Designer Studio",
       "publisher": "vlT",
       "category": "vlT Software",
+      "added_at": "2026-09-21T10:23:00.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/svg-designer-studio/svg-designer-studio.yaml"
     },
     {
@@ -541,6 +617,7 @@
       "name": "Tabby",
       "publisher": "Eugene",
       "category": "Development",
+      "added_at": "2026-09-21T11:52:26.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/tabby/tabby.yaml"
     },
     {
@@ -548,6 +625,7 @@
       "name": "Thaw",
       "publisher": "Jordan Baird",
       "category": "Utility",
+      "added_at": "2026-10-05T16:12:52.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/thaw/thaw.yaml"
     },
     {
@@ -555,6 +633,7 @@
       "name": "UniGetUI",
       "publisher": "Devolutions",
       "category": "Utility",
+      "added_at": "2026-09-21T12:30:40.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/unigetui/unigetui.yaml"
     },
     {
@@ -562,6 +641,7 @@
       "name": "VectorCraft",
       "publisher": "ArtCraft",
       "category": "Multimedia",
+      "added_at": "2026-10-13T08:34:11.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vectorcraft/vectorcraft.yaml"
     },
     {
@@ -569,6 +649,7 @@
       "name": "Vorssaint",
       "publisher": "Vorssaint",
       "category": "Utility",
+      "added_at": "2026-10-06T14:53:15.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vorssaint/vorssaint.yaml"
     },
     {
@@ -576,6 +657,7 @@
       "name": "VScode",
       "publisher": "Microsoft Corporation",
       "category": "Development",
+      "added_at": "2026-10-05T16:12:52.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vscode/vscode.yaml"
     },
     {
@@ -583,6 +665,7 @@
       "name": "VSCodium",
       "publisher": "VSCodium (community)",
       "category": "Development",
+      "added_at": "2026-09-16T16:44:57.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vscodium/vscodium.yaml"
     },
     {
@@ -590,6 +673,7 @@
       "name": "VSRustium",
       "publisher": "Artur Rok",
       "category": "Development",
+      "added_at": "2026-12-04T10:29:36.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vsrustium/vsrustium.yaml"
     },
     {
@@ -597,6 +681,7 @@
       "name": "Wisp",
       "publisher": "Phanith NY",
       "category": "Utility",
+      "added_at": "2026-10-05T13:44:58.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/wisp/wisp.yaml"
     },
     {
@@ -604,6 +689,7 @@
       "name": "WordCraft",
       "publisher": "ArtCraft",
       "category": "Productivity",
+      "added_at": "2026-10-13T08:34:11.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/wordcraft/wordcraft.yaml"
     },
     {
@@ -611,6 +697,7 @@
       "name": "Zen Browser",
       "publisher": "Zen",
       "category": "Utility",
+      "added_at": "2026-10-05T13:44:58.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/zen-browser/zen-browser.yaml"
     }
   ]

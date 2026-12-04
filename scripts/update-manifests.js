@@ -530,7 +530,7 @@ async function checkRepos(docs) {
     const releases = cache.get(slug)
     if (!releases) continue
 
-    const release = releases.find(r => !r.draft && !r.prerelease && (!doc.releasePrefix || r.tag_name.startsWith(doc.releasePrefix)))
+    const release = releases.find(r => !r.draft && !r.prerelease && (!doc.releasePrefix || r.tag_name.startsWith(doc.releasePrefix)) && (!doc.tagMatch || new RegExp(doc.tagMatch).test(r.tag_name)))
     if (!release) {
       problems.push(`${id}: nessuna release stabile${doc.releasePrefix ? ` con prefisso ${doc.releasePrefix}` : ''} in ${slug}`)
       continue
@@ -538,7 +538,8 @@ async function checkRepos(docs) {
     checked++
     for (const asset of matchAssets) {
       const hits = release.assets.filter(a => new RegExp(asset.match).test(a.name))
-      if (hits.length !== 1) {
+      const builds = new Set(hits.map(a => a.name.replace(/-\d+(?=-(?:x86_64|arm64|aarch64)\.)/, '')))
+      if (builds.size !== 1) {
         problems.push(`${id}: il match ${asset.match} trova ${hits.length} asset in ${release.tag_name} (atteso 1)`)
       }
     }

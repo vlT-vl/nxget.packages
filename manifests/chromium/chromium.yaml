@@ -41,15 +41,15 @@ assets:
   - platform: macos
     arch: x64
     format: ZIP
-    url: https://storage.googleapis.com/chromium-browser-snapshots/Mac/1762589/chrome-mac.zip
-    version: '1762589'
+    url: https://storage.googleapis.com/chromium-browser-snapshots/Mac/1762599/chrome-mac.zip
+    version: '1762599'
   - platform: macos
     arch: arm64
     format: ZIP
-    url: https://storage.googleapis.com/chromium-browser-snapshots/Mac_Arm/1762589/chrome-mac.zip
-    version: '1762589'
+    url: https://storage.googleapis.com/chromium-browser-snapshots/Mac_Arm/1762596/chrome-mac.zip
+    version: '1762596'
   - platform: linux
     arch: x64
     format: ZIP
-    url: https://storage.googleapis.com/chromium-browser-snapshots/Linux_x64/1762575/chrome-linux.zip
-    version: '1762575'
+    url: https://storage.googleapis.com/chromium-browser-snapshots/Linux_x64/1762585/chrome-linux.zip
+    version: '1762585'

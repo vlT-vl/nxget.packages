@@ -4,6 +4,8 @@ Le funzionalità principali del registro, in ordine cronologico inverso.
 
 ## 2026-12-04
 
+- `v1/index.json` riporta per ogni app `added_at`, la data di inserimento nel
+  catalogo.
 - Aggiunto il manifest di Kiri, runtime per container alternativo a Docker
   Desktop (MSI Windows x64/arm64, DMG macOS arm64/x64, deb Linux x64/arm64,
   licenza Apache 2.0).
@@ -26,6 +28,11 @@ Le funzionalità principali del registro, in ordine cronologico inverso.
   Claude, Claudete, Firefox, Helium, Microsoft 365, OhMyGame, OnyX, Spotify e
   VS Code.
 - Catalogo a 87 app, 63 in `releases.json`.
+- Ripristinati i download di Bitwarden (build commerciale ufficiale), KeePassXC
+  (con in più Windows e Linux arm64), OBS (Linux tramite Flatpak), qBittorrent
+  (macOS 5.2.3 da SourceForge) e Thaw.
+- Concat: rimosso Windows arm64, non più pubblicato.
+- Nuovo campo `tagMatch` per filtrare i tag delle release.
 
 ## 2026-11-25
 

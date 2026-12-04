@@ -1,6 +1,7 @@
 {
   "skipUrlCheckHosts": [
-    "claude.ai"
+    "claude.ai",
+    "downloads.sourceforge.net"
   ],
   "apps": {
     "1password": {
@@ -568,6 +569,17 @@
             "platform": "macos"
           },
           "reason": "the vendor serves one rolling build per macOS major at a fixed path and has no versioned file"
+        }
+      ]
+    },
+    "qbittorrent": {
+      "rules": [],
+      "unversioned": [
+        {
+          "select": {
+            "platform": "macos"
+          },
+          "reason": "qBittorrent stopped publishing the macOS DMG on GitHub, 5.2.3 on SourceForge is the last official build"
         }
       ]
     },

@@ -40,10 +40,6 @@ assets:
     arch: x64
     format: EXE
     match: '^Concat-[\d.]+-windows-x86_64-setup\.exe$'
-  - platform: windows
-    arch: arm64
-    format: EXE
-    match: '^Concat-[\d.]+-windows-aarch64-setup\.exe$'
   - platform: macos
     arch: arm64
     format: DMG

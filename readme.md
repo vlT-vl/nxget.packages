@@ -25,7 +25,7 @@ This repo does not resolve download links into the manifests; the weekly workflo
 ```
 Consumer ──► https://raw.githubusercontent.com/<owner>/nxget.packages/api
                │
-               ├── v1/index.json                → discovery entry point: id/name/publisher/category
+               ├── v1/index.json                → discovery entry point: id/name/publisher/category/added_at
                │     per app, plus a raw link to that app's full manifest
                │           │
                │           ├── manifests/<id>/<id>.yaml   → full manifest (description, about, url, repo,
@@ -42,7 +42,7 @@ Consumer ──► https://raw.githubusercontent.com/<owner>/nxget.packages/api
 
 | Endpoint | Description |
 |---|---|
-| `/v1/index.json` | Discovery document: every app's id/name/publisher/category plus a raw link to its manifest |
+| `/v1/index.json` | Discovery document: every app's id/name/publisher/category, the date it was added (`added_at`) plus a raw link to its manifest |
 | `/v1/releases.json` | Latest stable release, resolved download links and recent history, for every app with a public GitHub `repo` |
 | `/manifests/<id>/<id>.yaml` | Full manifest for a single app |
 | `/manifests/<id>/<id>.png` | The app's icon, 512×512 PNG with transparent background |
@@ -179,6 +179,7 @@ assets:
 | `version` | only without `repo` | The current version of the published files, as a quoted string. Present only on apps with no `repo`, since there is no other way for a consumer to know it; an app with a `repo` must never carry it, whatever its assets are |
 | `license` | no | `{name, url}`, the license text a consumer can show in a modal. Always present for first-party apps |
 | `releasePrefix` | no | Tag prefix identifying this app's releases inside a multi-product repo |
+| `tagMatch` | no | Regular expression a release tag must match, when a prefix cannot tell the app's releases apart |
 | `access` | no | `voucher` for apps whose download is gated by a voucher; absent means public |
 | `assets` | yes | List of downloadable files, one per platform/architecture (or per platform/architecture/`osVersion`, see below) |
 
@@ -203,6 +204,10 @@ assets:
 **`releasePrefix`**: for a `repo` that is a monorepo publishing releases for several products with interleaved tags (e.g. `bitwarden/clients`, tagged `desktop-v*`/`browser-v*`/`cli-v*`/`web-v*`), it tells a consumer which tag prefix identifies *this* app's releases, instead of just picking the newest non-prerelease release of the whole repo (which could belong to an unrelated product). Omit it for single-product repos.
 
 **`license`**: `url` must be a raw, CORS-enabled plain-text URL (for GitHub, `https://raw.githubusercontent.com/<owner>/<repo>/HEAD/LICENSE`); `name` is the license title to show while it loads or as a fallback. First-party vlT apps always carry it, including voucher-gated ones, since the license must be readable before a voucher is redeemed.
+
+**`tagMatch`**: a regular expression applied to release tags, for a `repo` that also publishes another product whose tags cannot be excluded with `releasePrefix` (e.g. `thaw-app/Thaw`, where `^\d` keeps only the numeric tags).
+
+**Repackaged files**: when a release holds both a file and its repackaged copy with a numeric suffix (e.g. `-1`), the most recently uploaded one is the download.
 
 **`access: voucher`**: the download is gated by a voucher that the consumer (portal or CLI) validates against its own backend. Such a manifest keeps `repo` exactly like any other app, so the consumer can read the latest version and the release history from it as usual, but carries no app-level `url` and no asset `url`: no download link is stored in it. It publishes the platform/arch/format matrix and each asset's `match` rule (a file-name pattern, not a link), plus `releasePrefix` where the source publishes several products. Turning a `match` rule into an actual download is what the voucher gates, and that logic lives in the consumer. First-party vlT apps always use the category `vlT Software`.
 
@@ -279,7 +284,7 @@ Links the vendor publishes no versioned file for are declared under `unversioned
 
 **`releases.yml` — release index refresh.** Runs every 3 hours (cron at minute 17), after every run of "Update manifests", on every push to `manifests/**` in the `api` branch, and on manual launch. It runs `scripts/build-releases.js`, which regenerates `v1/releases.json` (`schema_version` 1.0) from the manifests:
 
-1. for every app with a `repo` pointing to a public GitHub repository, it reads up to 3 pages of 100 releases and picks the latest stable release (neither draft nor prerelease, honoring `releasePrefix`), so the stable release is still found when the most recent releases are all prereleases;
+1. for every app with a `repo` pointing to a public GitHub repository, it reads up to 3 pages of 100 releases and picks the latest stable release (neither draft nor prerelease, honoring `releasePrefix` and `tagMatch`), so the stable release is still found when the most recent releases are all prereleases;
 2. it applies the asset `match` rules (case-insensitive regular expressions, first matching rule wins) to the files of that release and records them under `downloads`, by platform and architecture (with `osVersion` where the app pins one, `default` otherwise), each with its `url` and `format`;
 3. it records `history`: up to 10 recent releases, each with `tag`, `name`, `published_at` and `url`.
 

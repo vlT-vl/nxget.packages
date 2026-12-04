@@ -66,11 +66,12 @@ function readPrevious() {
   }
 }
 
-async function fetchReleases(slug, prefix) {
+async function fetchReleases(slug, prefix, tagMatch) {
+  const tagPattern = tagMatch ? new RegExp(tagMatch) : null
   const matching = []
   for (let page = 1; page <= MAX_PAGES; page++) {
     const list = await getJson(`https://api.github.com/repos/${slug}/releases?per_page=${PAGE_SIZE}&page=${page}`)
-    matching.push(...list.filter(r => !r.draft && (!prefix || r.tag_name.startsWith(prefix))))
+    matching.push(...list.filter(r => !r.draft && (!prefix || r.tag_name.startsWith(prefix)) && (!tagPattern || tagPattern.test(r.tag_name))))
     const hasStable = matching.some(r => !r.prerelease)
     if (list.length < PAGE_SIZE || (hasStable && matching.length >= HISTORY_SIZE)) break
   }
@@ -95,10 +96,14 @@ function buildEntry(doc, matching) {
     .map(rule => ({ rule, regex: new RegExp(rule.match, 'i') }))
 
   const downloads = {}
+  const picked = {}
   for (const asset of latest.assets || []) {
     const hit = rules.find(({ regex }) => regex.test(asset.name))
     if (!hit) continue
     const { rule } = hit
+    const slot = `${rule.platform}/${rule.arch}/${rule.osVersion ?? 'default'}`
+    if (picked[slot] && String(picked[slot]) >= String(asset.created_at)) continue
+    picked[slot] = asset.created_at
     downloads[rule.platform] ??= {}
     downloads[rule.platform][rule.arch] ??= {}
     downloads[rule.platform][rule.arch][rule.osVersion ?? 'default'] = { url: asset.browser_download_url, format: rule.format }
@@ -116,7 +121,7 @@ async function main() {
   await pool(docs, CONCURRENCY, async doc => {
     try {
       const slug = new URL(doc.repo).pathname.replace(/^\/|\/$/g, '')
-      const matching = await fetchReleases(slug, doc.releasePrefix)
+      const matching = await fetchReleases(slug, doc.releasePrefix, doc.tagMatch)
       resolved.set(doc.id, buildEntry(doc, matching))
     } catch (err) {
       failures.push(`${doc.id}: ${err.message}`)

@@ -32,16 +32,24 @@ assets:
   - platform: windows
     arch: x64
     format: MSI
-    match: 'Win64\.msi$'
+    match: '^KeePassXC-[\d.]+(?:-\d+)?-x64\.msi$'
+  - platform: windows
+    arch: arm64
+    format: MSI
+    match: '^KeePassXC-[\d.]+(?:-\d+)?-ARM64\.msi$'
   - platform: macos
     arch: x64
     format: DMG
-    match: 'x86_64\.dmg$'
+    match: '^KeePassXC-[\d.]+(?:-\d+)?-x86_64\.dmg$'
   - platform: macos
     arch: arm64
     format: DMG
-    match: '-arm64\.dmg$'
+    match: '^KeePassXC-[\d.]+(?:-\d+)?-arm64\.dmg$'
   - platform: linux
     arch: x64
     format: APPIMAGE
-    match: 'x86_64\.AppImage$'
+    match: '^KeePassXC-[\d.]+(?:-\d+)?-x86_64\.AppImage$'
+  - platform: linux
+    arch: arm64
+    format: APPIMAGE
+    match: '^KeePassXC-[\d.]+(?:-\d+)?-aarch64\.AppImage$'

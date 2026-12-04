@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T10:15:25.836Z",
+  "generated_at": "2026-12-04T10:59:32.765Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -121,6 +121,12 @@
       },
       "history": [
         {
+          "tag": "v0.11.2-rc.2",
+          "name": "Arke 0.11.2-rc.2",
+          "published_at": "2026-12-04T10:47:57Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.11.2-rc.2"
+        },
+        {
           "tag": "v0.11.2-rc.1",
           "name": "Arke 0.11.2-rc.1",
           "published_at": "2026-12-04T07:38:20Z",
@@ -173,12 +179,6 @@
           "name": "Arke 0.10.0",
           "published_at": "2026-11-27T16:11:31Z",
           "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.10.0"
-        },
-        {
-          "tag": "v0.10.0-rc.3",
-          "name": "Arke 0.10.0-rc.3",
-          "published_at": "2026-11-27T15:05:44Z",
-          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.10.0-rc.3"
         }
       ]
     },
@@ -608,7 +608,7 @@
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/oss-Bitwarden-2026.11.0-universal.dmg",
+              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-universal.dmg",
               "format": "DMG"
             }
           }
@@ -616,8 +616,16 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/oss-Bitwarden-2026.11.0-x86_64.AppImage",
+              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-x86_64.AppImage",
               "format": "APPIMAGE"
+            }
+          }
+        },
+        "windows": {
+          "x64": {
+            "default": {
+              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-Installer-2026.11.0.exe",
+              "format": "EXE"
             }
           }
         }
@@ -2467,25 +2475,45 @@
       "tag": "2.8.0",
       "published_at": "2026-10-21T21:57:23Z",
       "downloads": {
+        "linux": {
+          "arm64": {
+            "default": {
+              "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-aarch64.AppImage",
+              "format": "APPIMAGE"
+            }
+          },
+          "x64": {
+            "default": {
+              "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.AppImage",
+              "format": "APPIMAGE"
+            }
+          }
+        },
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-arm64.dmg",
+              "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-arm64.dmg",
               "format": "DMG"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.dmg",
+              "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.dmg",
               "format": "DMG"
             }
           }
         },
-        "linux": {
+        "windows": {
+          "arm64": {
+            "default": {
+              "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.msi",
+              "format": "MSI"
+            }
+          },
           "x64": {
             "default": {
-              "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.AppImage",
-              "format": "APPIMAGE"
+              "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
+              "format": "MSI"
             }
           }
         }
@@ -4746,21 +4774,24 @@
       ]
     },
     "thaw": {
-      "tag": "punkto-0.1.0",
-      "published_at": "2026-12-04T08:28:39Z",
-      "downloads": {},
+      "tag": "2.1.0",
+      "published_at": "2026-10-14T23:26:11Z",
+      "downloads": {
+        "macos": {
+          "universal": {
+            "default": {
+              "url": "https://github.com/thaw-app/Thaw/releases/download/2.1.0/Thaw.dmg",
+              "format": "DMG"
+            }
+          }
+        }
+      },
       "history": [
         {
           "tag": "3.0.0-rc.1",
           "name": "3.0.0-rc.1",
           "published_at": "2026-12-04T07:03:26Z",
           "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.0-rc.1"
-        },
-        {
-          "tag": "punkto-0.1.0",
-          "name": "punkto-0.1.0",
-          "published_at": "2026-12-04T08:28:39Z",
-          "url": "https://github.com/thaw-app/Thaw/releases/tag/punkto-0.1.0"
         },
         {
           "tag": "3.0.0-alpha.17",
@@ -4809,6 +4840,12 @@
           "name": "3.0.0-beta.6",
           "published_at": "2026-11-04T07:30:28Z",
           "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.0-beta.6"
+        },
+        {
+          "tag": "3.0.0-beta.5",
+          "name": "3.0.0-beta.5",
+          "published_at": "2026-11-02T03:20:28Z",
+          "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.0-beta.5"
         }
       ]
     },

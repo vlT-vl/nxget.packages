@@ -14,6 +14,8 @@ about:
     opzionale per il controllo remoto. Lo sviluppo è interamente finanziato dalla
     community, senza offerte in bundle, pubblicità o piani a pagamento da nessuna
     parte nell'applicazione.
+    Per macOS è disponibile la 5.2.3, ultima build ufficiale pubblicata, non
+    notarizzata.
   en: >-
     qBittorrent is a free, open source BitTorrent client built as an ad-free
     alternative to bundled or sponsor-funded torrent clients. It includes a
@@ -22,6 +24,8 @@ about:
     it downloads, per-peer IP filtering, and an optional web interface for
     controlling it remotely. Development is entirely community-funded, with no
     bundled offers, ads or paid tiers anywhere in the application.
+    The macOS download is 5.2.3, the last official build published, and it is
+    not notarized.
 url: https://www.qbittorrent.org/
 repo: https://github.com/qbittorrent/qBittorrent
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/qbittorrent/qbittorrent.png
@@ -33,7 +37,7 @@ assets:
   - platform: macos
     arch: x64
     format: DMG
-    match: '^qbittorrent-[\d.]+\.dmg$'
+    url: https://downloads.sourceforge.net/qbittorrent/qbittorrent-mac/qbittorrent-5.2.3/qbittorrent-5.2.3.dmg
   - platform: linux
     arch: x64
     format: APPIMAGE

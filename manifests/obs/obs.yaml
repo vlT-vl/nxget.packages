@@ -14,6 +14,7 @@ about:
     via RTMP o salvarlo localmente in diversi formati contenitore. Un ecosistema
     di plugin aggiunge funzionalità come la webcam virtuale, l'automazione
     avanzata delle scene e la codifica accelerata via hardware.
+    Su Linux si installa tramite il Flatpak ufficiale di Flathub.
   en: >-
     OBS Studio (Open Broadcaster Software) is a free, open source application for
     live streaming and screen or video recording, used for game streaming,
@@ -23,6 +24,7 @@ about:
     result to platforms such as Twitch and YouTube over RTMP or saves it locally in
     several container formats. A plugin ecosystem adds features like a virtual
     camera, advanced scene automation and hardware-accelerated encoding.
+    On Linux it is installed through the official Flathub Flatpak.
 url: https://obsproject.com/
 repo: https://github.com/obsproject/obs-studio
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/obs/obs.png
@@ -44,6 +46,6 @@ assets:
     format: DMG
     match: 'macOS-Apple\.dmg$'
   - platform: linux
-    arch: x64
-    format: DEB
-    match: 'Ubuntu-24\.04-x86_64\.deb$'
+    arch: universal
+    format: FLATPAK
+    url: https://dl.flathub.org/repo/appstream/com.obsproject.Studio.flatpakref
