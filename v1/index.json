@@ -1,7 +1,7 @@
 {
   "api": "nxget-packages-v1",
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T16:37:59.536Z",
+  "generated_at": "2026-12-04T16:50:38.773Z",
   "base_url": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api",
   "apps": [
     {
@@ -275,6 +275,14 @@
       "category": "Utility",
       "added_at": "2026-10-05T13:44:58.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/firefox/firefox.yaml"
+    },
+    {
+      "id": "flow-launcher",
+      "name": "Flow Launcher",
+      "publisher": "Flow Launcher",
+      "category": "Utility",
+      "added_at": "2026-12-04T16:50:38.752Z",
+      "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/flow-launcher/flow-launcher.yaml"
     },
     {
       "id": "freeflow",

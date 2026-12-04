@@ -1,0 +1,40 @@
+id: flow-launcher
+name: Flow Launcher
+publisher: Flow Launcher
+category: Utility
+description: A free, open-source app launcher and quick file search for Windows, extended by community plugins.
+about:
+  it: >-
+    Flow Launcher è un lanciatore di applicazioni e uno strumento di ricerca
+    rapida per Windows, gratuito e open source. Con una scorciatoia da
+    tastiera apre una barra da cui avviare programmi, cercare file e cartelle,
+    aprire preferiti del browser, fare ricerche sul web, eseguire comandi di
+    sistema, calcolare espressioni e raggiungere le impostazioni di Windows.
+    Si amplia con i plugin della community installabili dallo store integrato
+    e si personalizza con temi, scorciatoie e query personalizzate. Richiede
+    Windows 10 o successivo.
+  en: >-
+    Flow Launcher is a free, open-source app launcher and quick search tool
+    for Windows. A keyboard shortcut opens a bar where you can start programs,
+    search files and folders, open browser bookmarks, search the web, run
+    system commands, calculate expressions and jump to Windows settings. It is
+    extended by community plugins installed from the built-in store and can be
+    customized with themes, hotkeys and custom queries. Requires Windows 10 or
+    later.
+url: https://www.flowlauncher.com/
+repo: https://github.com/Flow-Launcher/Flow.Launcher
+logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/flow-launcher/flow-launcher.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/flow-launcher/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/flow-launcher/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/flow-launcher/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/flow-launcher/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/flow-launcher/screenshots/5.webp
+license:
+  name: MIT License
+  url: https://raw.githubusercontent.com/Flow-Launcher/Flow.Launcher/HEAD/LICENSE
+assets:
+  - platform: windows
+    arch: x64
+    format: EXE
+    match: '^Flow-Launcher-Setup\.exe$'

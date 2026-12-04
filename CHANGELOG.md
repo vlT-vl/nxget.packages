@@ -4,6 +4,9 @@ Le funzionalità principali del registro, in ordine cronologico inverso.
 
 ## 2026-12-04
 
+- Aggiunto il manifest di Flow Launcher, lanciatore di app e ricerca rapida
+  per Windows x64 (licenza MIT), con le schermate.
+- Catalogo a 88 app, 64 in `releases.json`.
 - Nuovo campo `screenshots` nei manifest: le app possono mostrare fino a 5
   schermate.
 - Aggiunte le schermate di 83 app del catalogo.
