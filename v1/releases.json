@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T07:52:26.685Z",
+  "generated_at": "2026-12-05T18:03:29.471Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -2204,13 +2204,13 @@
       ]
     },
     "genex": {
-      "tag": "v0.2.12",
-      "published_at": "2026-12-01T09:36:32Z",
+      "tag": "v0.2.13",
+      "published_at": "2026-12-05T13:08:01Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/genex-games/genex-desktop/releases/download/v0.2.12/Genex.dmg",
+              "url": "https://github.com/genex-games/genex-desktop/releases/download/v0.2.13/Genex.dmg",
               "format": "DMG"
             }
           }
@@ -2218,13 +2218,19 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/genex-games/genex-desktop/releases/download/v0.2.12/genex_0.2.12_amd64.deb",
+              "url": "https://github.com/genex-games/genex-desktop/releases/download/v0.2.13/genex_0.2.13_amd64.deb",
               "format": "DEB"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.2.13",
+          "name": "Genex 0.2.13",
+          "published_at": "2026-12-05T13:08:01Z",
+          "url": "https://github.com/genex-games/genex-desktop/releases/tag/v0.2.13"
+        },
         {
           "tag": "v0.2.12",
           "name": "Genex 0.2.12",
@@ -2278,12 +2284,6 @@
           "name": "Genex 0.2.4",
           "published_at": "2026-11-22T19:40:37Z",
           "url": "https://github.com/genex-games/genex-desktop/releases/tag/v0.2.4"
-        },
-        {
-          "tag": "v0.2.3",
-          "name": "Genex 0.2.3",
-          "published_at": "2026-11-20T19:31:59Z",
-          "url": "https://github.com/genex-games/genex-desktop/releases/tag/v0.2.3"
         }
       ]
     },
@@ -4870,6 +4870,12 @@
       },
       "history": [
         {
+          "tag": "3.0.0-rc.2",
+          "name": "3.0.0-rc.2",
+          "published_at": "2026-12-05T14:36:29Z",
+          "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.0-rc.2"
+        },
+        {
           "tag": "3.0.0-rc.1",
           "name": "3.0.0-rc.1",
           "published_at": "2026-12-04T07:03:26Z",
@@ -4922,12 +4928,6 @@
           "name": "3.0.0-beta.6",
           "published_at": "2026-11-04T07:30:28Z",
           "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.0-beta.6"
-        },
-        {
-          "tag": "3.0.0-beta.5",
-          "name": "3.0.0-beta.5",
-          "published_at": "2026-11-02T03:20:28Z",
-          "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.0-beta.5"
         }
       ]
     },
@@ -5480,6 +5480,12 @@
       },
       "history": [
         {
+          "tag": "v0.20.1-nightly.20261205.47491966738.1.ga4ad65c3721e",
+          "name": "wordcraft Nightly v0.20.1-nightly.20261205.47491966738.1.ga4ad65c3721e",
+          "published_at": "2026-12-05T08:05:14Z",
+          "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.1-nightly.20261205.47491966738.1.ga4ad65c3721e"
+        },
+        {
           "tag": "v0.20.1",
           "name": "WordCraft v0.20.1",
           "published_at": "2026-12-04T20:49:51Z",
@@ -5532,29 +5538,23 @@
           "name": "WordCraft v0.18.0",
           "published_at": "2026-11-11T19:12:52Z",
           "url": "https://github.com/storytold/wordcraft/releases/tag/v0.18.0"
-        },
-        {
-          "tag": "v0.17.0",
-          "name": "WordCraft v0.17.0",
-          "published_at": "2026-11-09T12:07:17Z",
-          "url": "https://github.com/storytold/wordcraft/releases/tag/v0.17.0"
         }
       ]
     },
     "zen-browser": {
-      "tag": "1.25b",
-      "published_at": "2026-11-29T19:28:25Z",
+      "tag": "1.25.1b",
+      "published_at": "2026-12-05T10:53:24Z",
       "downloads": {
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.installer-arm64.exe",
+              "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.installer-arm64.exe",
               "format": "EXE"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.installer.exe",
+              "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.installer.exe",
               "format": "EXE"
             }
           }
@@ -5562,13 +5562,19 @@
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.macos-universal.dmg",
+              "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.macos-universal.dmg",
               "format": "DMG"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "1.25.1b",
+          "name": "Release build - 1.25.1b (2026-12-04)",
+          "published_at": "2026-12-05T10:53:24Z",
+          "url": "https://github.com/zen-browser/desktop/releases/tag/1.25.1b"
+        },
         {
           "tag": "1.25b",
           "name": "Release build - 1.25b (2026-11-29)",
@@ -5622,12 +5628,6 @@
           "name": "Release build - 1.23.1b (2026-10-06)",
           "published_at": "2026-10-07T06:55:29Z",
           "url": "https://github.com/zen-browser/desktop/releases/tag/1.23.1b"
-        },
-        {
-          "tag": "1.23b",
-          "name": "Release build - 1.23b (2026-10-02)",
-          "published_at": "2026-10-03T10:03:45Z",
-          "url": "https://github.com/zen-browser/desktop/releases/tag/1.23b"
         }
       ]
     }
