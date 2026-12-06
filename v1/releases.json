@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T07:39:22.272Z",
+  "generated_at": "2026-12-06T10:06:30.398Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -3530,6 +3530,12 @@
       },
       "history": [
         {
+          "tag": "v0.23.2-nightly.20261206.47626237758.1.g3e815ce09d5a",
+          "name": "pdfcraft Nightly v0.23.2-nightly.20261206.47626237758.1.g3e815ce09d5a",
+          "published_at": "2026-12-06T09:29:05Z",
+          "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.2-nightly.20261206.47626237758.1.g3e815ce09d5a"
+        },
+        {
           "tag": "v0.23.2-nightly.20261204.47294886849.1.gd5bdac7b2151",
           "name": "pdfcraft Nightly v0.23.2-nightly.20261204.47294886849.1.gd5bdac7b2151",
           "published_at": "2026-12-04T09:32:25Z",
@@ -3582,12 +3588,6 @@
           "name": "PdfCraft v0.21.0",
           "published_at": "2026-11-11T17:39:29Z",
           "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.21.0"
-        },
-        {
-          "tag": "v0.20.0",
-          "name": "PdfCraft v0.20.0",
-          "published_at": "2026-11-09T12:10:51Z",
-          "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.20.0"
         }
       ]
     },
