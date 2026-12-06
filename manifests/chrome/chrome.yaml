@@ -45,7 +45,7 @@ assets:
     arch: universal
     format: DMG
     url: https://dl.google.com/chrome/mac/stable/GGRO/googlechrome.dmg
-    version: '159.0.8154.34'
+    version: '159.0.8154.59'
   - platform: linux
     arch: x64
     format: DEB

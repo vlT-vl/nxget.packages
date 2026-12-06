@@ -30,7 +30,7 @@ screenshots:
   - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claude/screenshots/1.webp
   - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claude/screenshots/2.webp
   - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/claude/screenshots/3.webp
-version: '18.35363.0'
+version: '18.35363.2'
 assets:
   - platform: windows
     arch: x64
@@ -43,4 +43,4 @@ assets:
   - platform: macos
     arch: universal
     format: DMG
-    url: https://downloads.claude.ai/releases/darwin/universal/18.35363.0/Claude-a0139420853e30026650186c4e4b89bcad9e6f90.dmg
+    url: https://downloads.claude.ai/releases/darwin/universal/18.35363.2/Claude-46c892d3651cef29a7cebafbbdd8b13e91f4be30.dmg
