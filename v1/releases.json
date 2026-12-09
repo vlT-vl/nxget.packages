@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T18:33:45.374Z",
+  "generated_at": "2026-12-09T05:51:08.816Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -787,6 +787,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.0-nightly.20261209.48198970437.1.g6619368abd30",
+          "name": "cadcraft Nightly v0.21.0-nightly.20261209.48198970437.1.g6619368abd30",
+          "published_at": "2026-12-09T01:59:48Z",
+          "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0-nightly.20261209.48198970437.1.g6619368abd30"
+        },
+        {
           "tag": "v0.21.0-nightly.20261207.47724773395.1.g787864e05626",
           "name": "cadcraft Nightly v0.21.0-nightly.20261207.47724773395.1.g787864e05626",
           "published_at": "2026-12-07T01:33:30Z",
@@ -839,29 +845,23 @@
           "name": "cadcraft Nightly v0.21.0-nightly.20261129.46215226342.1.g4118ce9a8f7e",
           "published_at": "2026-11-29T02:57:44Z",
           "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0-nightly.20261129.46215226342.1.g4118ce9a8f7e"
-        },
-        {
-          "tag": "v0.20.1-nightly.20261128.46170513920.1.g348ab510b46c",
-          "name": "cadcraft Nightly v0.20.1-nightly.20261128.46170513920.1.g348ab510b46c",
-          "published_at": "2026-11-28T18:14:17Z",
-          "url": "https://github.com/storytold/cadcraft/releases/tag/v0.20.1-nightly.20261128.46170513920.1.g348ab510b46c"
         }
       ]
     },
     "claude-code": {
-      "tag": "v2.1.339",
-      "published_at": "2026-12-07T21:23:46Z",
+      "tag": "v2.1.340",
+      "published_at": "2026-12-08T22:05:51Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.339/claude-darwin-arm64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.340/claude-darwin-arm64.tar.gz",
               "format": "TARGZ"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.339/claude-darwin-x64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.340/claude-darwin-x64.tar.gz",
               "format": "TARGZ"
             }
           }
@@ -869,13 +869,13 @@
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.339/claude-linux-arm64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.340/claude-linux-arm64.tar.gz",
               "format": "TARGZ"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.339/claude-linux-x64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.340/claude-linux-x64.tar.gz",
               "format": "TARGZ"
             }
           }
@@ -883,19 +883,25 @@
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.339/claude-win32-arm64.zip",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.340/claude-win32-arm64.zip",
               "format": "ZIP"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.339/claude-win32-x64.zip",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.340/claude-win32-x64.zip",
               "format": "ZIP"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v2.1.340",
+          "name": "v2.1.340",
+          "published_at": "2026-12-08T22:05:51Z",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
+        },
         {
           "tag": "v2.1.339",
           "name": "v2.1.339",
@@ -949,12 +955,6 @@
           "name": "v2.1.330",
           "published_at": "2026-11-20T22:32:56Z",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330"
-        },
-        {
-          "tag": "v2.1.329",
-          "name": "v2.1.329",
-          "published_at": "2026-11-19T22:14:41Z",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329"
         }
       ]
     },
@@ -1271,6 +1271,12 @@
       },
       "history": [
         {
+          "tag": "v0.20.0-nightly.20261209.48201523880.1.gaa4421c11cac",
+          "name": "deckcraft Nightly v0.20.0-nightly.20261209.48201523880.1.gaa4421c11cac",
+          "published_at": "2026-12-09T02:30:07Z",
+          "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261209.48201523880.1.gaa4421c11cac"
+        },
+        {
           "tag": "v0.20.0-nightly.20261208.47959311466.1.g680f2bb980a4",
           "name": "deckcraft Nightly v0.20.0-nightly.20261208.47959311466.1.g680f2bb980a4",
           "published_at": "2026-12-08T01:58:20Z",
@@ -1323,12 +1329,6 @@
           "name": "deckcraft Nightly v0.19.1-nightly.20261128.46170252267.1.g274ec864ec71",
           "published_at": "2026-11-28T18:03:12Z",
           "url": "https://github.com/storytold/deckcraft/releases/tag/v0.19.1-nightly.20261128.46170252267.1.g274ec864ec71"
-        },
-        {
-          "tag": "v0.19.1",
-          "name": "DeckCraft v0.19.1",
-          "published_at": "2026-11-25T19:29:37Z",
-          "url": "https://github.com/storytold/deckcraft/releases/tag/v0.19.1"
         }
       ]
     },
@@ -1374,6 +1374,12 @@
         }
       },
       "history": [
+        {
+          "tag": "v0.22.0-nightly.20261209.48206497909.1.gdc8592e03f2d",
+          "name": "designcraft Nightly v0.22.0-nightly.20261209.48206497909.1.gdc8592e03f2d",
+          "published_at": "2026-12-09T03:00:08Z",
+          "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261209.48206497909.1.gdc8592e03f2d"
+        },
         {
           "tag": "v0.22.0-nightly.20261208.47964354764.1.g7c24d9ee3d40",
           "name": "designcraft Nightly v0.22.0-nightly.20261208.47964354764.1.g7c24d9ee3d40",
@@ -1427,12 +1433,6 @@
           "name": "designcraft Nightly v0.22.0-nightly.20261129.46215231561.1.ga3c3f6856799",
           "published_at": "2026-11-29T03:01:58Z",
           "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261129.46215231561.1.ga3c3f6856799"
-        },
-        {
-          "tag": "v0.21.1-nightly.20261128.46170255033.1.gabd40399574a",
-          "name": "designcraft Nightly v0.21.1-nightly.20261128.46170255033.1.gabd40399574a",
-          "published_at": "2026-11-28T18:04:04Z",
-          "url": "https://github.com/storytold/designcraft/releases/tag/v0.21.1-nightly.20261128.46170255033.1.gabd40399574a"
         }
       ]
     },
@@ -1653,6 +1653,12 @@
       },
       "history": [
         {
+          "tag": "v0.26.0-nightly.20261209.48209686897.1.g431d3f0e8d1b",
+          "name": "effectcraft Nightly v0.26.0-nightly.20261209.48209686897.1.g431d3f0e8d1b",
+          "published_at": "2026-12-09T03:37:49Z",
+          "url": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0-nightly.20261209.48209686897.1.g431d3f0e8d1b"
+        },
+        {
           "tag": "v0.26.0-nightly.20261208.47967463046.1.g661bb73e7492",
           "name": "effectcraft Nightly v0.26.0-nightly.20261208.47967463046.1.g661bb73e7492",
           "published_at": "2026-12-08T02:57:16Z",
@@ -1705,12 +1711,6 @@
           "name": "EffectCraft v0.24.1",
           "published_at": "2026-11-12T00:23:40Z",
           "url": "https://github.com/storytold/effectcraft/releases/tag/v0.24.1"
-        },
-        {
-          "tag": "v0.24.0",
-          "name": "EffectCraft v0.24.0",
-          "published_at": "2026-11-11T17:01:40Z",
-          "url": "https://github.com/storytold/effectcraft/releases/tag/v0.24.0"
         }
       ]
     },
@@ -1819,19 +1819,19 @@
       ]
     },
     "filee": {
-      "tag": "v2.5.0",
-      "published_at": "2026-11-16T08:52:44Z",
+      "tag": "v2.6.0",
+      "published_at": "2026-12-09T03:10:08Z",
       "downloads": {
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.5.0/Filee-2.5.0-linux-arm64.tar.gz",
+              "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.6.0/Filee-2.6.0-linux-arm64.tar.gz",
               "format": "TARGZ"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.5.0/Filee-2.5.0-linux-x64.tar.gz",
+              "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.6.0/Filee-2.6.0-linux-x64.tar.gz",
               "format": "TARGZ"
             }
           }
@@ -1839,13 +1839,13 @@
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.5.0/Filee-2.5.0-osx-arm64.dmg",
+              "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.6.0/Filee-2.6.0-osx-arm64.dmg",
               "format": "DMG"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.5.0/Filee-2.5.0-osx-x64.dmg",
+              "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.6.0/Filee-2.6.0-osx-x64.dmg",
               "format": "DMG"
             }
           }
@@ -1853,13 +1853,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.5.0/Filee-2.5.0-win-Setup.exe",
+              "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.6.0/Filee-2.6.0-win-Setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v2.6.0",
+          "name": "Filee 2.6.0",
+          "published_at": "2026-12-09T03:10:08Z",
+          "url": "https://github.com/KnifeLemon/Filee/releases/tag/v2.6.0"
+        },
         {
           "tag": "v2.5.0",
           "name": "Filee 2.5.0",
@@ -1913,12 +1919,6 @@
           "name": "Filee 1.11.0",
           "published_at": "2026-10-17T05:14:07Z",
           "url": "https://github.com/KnifeLemon/Filee/releases/tag/v1.11.0"
-        },
-        {
-          "tag": "v1.10.4",
-          "name": "Filee 1.10.4",
-          "published_at": "2026-10-15T23:02:26Z",
-          "url": "https://github.com/KnifeLemon/Filee/releases/tag/v1.10.4"
         }
       ]
     },
@@ -1964,6 +1964,12 @@
         }
       },
       "history": [
+        {
+          "tag": "v0.21.1-nightly.20261209.48218430118.1.gf9e63cc04ea4",
+          "name": "filmcraft Nightly v0.21.1-nightly.20261209.48218430118.1.gf9e63cc04ea4",
+          "published_at": "2026-12-09T04:49:49Z",
+          "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1-nightly.20261209.48218430118.1.gf9e63cc04ea4"
+        },
         {
           "tag": "v0.21.1",
           "name": "FilmCraft v0.21.1",
@@ -2017,12 +2023,6 @@
           "name": "FilmCraft v0.20.1",
           "published_at": "2026-11-12T00:26:09Z",
           "url": "https://github.com/storytold/filmcraft/releases/tag/v0.20.1"
-        },
-        {
-          "tag": "v0.20.0",
-          "name": "FilmCraft v0.20.0",
-          "published_at": "2026-11-11T16:35:54Z",
-          "url": "https://github.com/storytold/filmcraft/releases/tag/v0.20.0"
         }
       ]
     },
@@ -2409,6 +2409,12 @@
       },
       "history": [
         {
+          "tag": "v0.20.0-nightly.20261209.48222462125.1.geef35f26a652",
+          "name": "gridcraft Nightly v0.20.0-nightly.20261209.48222462125.1.geef35f26a652",
+          "published_at": "2026-12-09T04:45:20Z",
+          "url": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0-nightly.20261209.48222462125.1.geef35f26a652"
+        },
+        {
           "tag": "v0.20.0-nightly.20261208.47979636375.1.ga812c9427077",
           "name": "gridcraft Nightly v0.20.0-nightly.20261208.47979636375.1.ga812c9427077",
           "published_at": "2026-12-08T04:12:27Z",
@@ -2461,12 +2467,6 @@
           "name": "gridcraft Nightly v0.19.1-nightly.20261127.46047957334.1.g97f2754c1ddf",
           "published_at": "2026-11-27T18:58:43Z",
           "url": "https://github.com/storytold/gridcraft/releases/tag/v0.19.1-nightly.20261127.46047957334.1.g97f2754c1ddf"
-        },
-        {
-          "tag": "v0.19.1-nightly.20261127.46031350695.1.g6357908c69c0",
-          "name": "gridcraft Nightly v0.19.1-nightly.20261127.46031350695.1.g6357908c69c0",
-          "published_at": "2026-11-27T17:00:32Z",
-          "url": "https://github.com/storytold/gridcraft/releases/tag/v0.19.1-nightly.20261127.46031350695.1.g6357908c69c0"
         }
       ]
     },
@@ -3041,19 +3041,25 @@
       ]
     },
     "muelle": {
-      "tag": "v0.1.33",
-      "published_at": "2026-12-08T11:53:32Z",
+      "tag": "v0.1.34",
+      "published_at": "2026-12-08T19:00:39Z",
       "downloads": {
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.33/Muelle_0.1.33_x64-setup.exe",
+              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.34/Muelle_0.1.34_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.1.34",
+          "name": "Muelle v0.1.34",
+          "published_at": "2026-12-08T19:00:39Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.34"
+        },
         {
           "tag": "v0.1.33",
           "name": "Muelle v0.1.33",
@@ -3107,12 +3113,6 @@
           "name": "Muelle v0.1.25",
           "published_at": "2026-11-25T04:33:01Z",
           "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.25"
-        },
-        {
-          "tag": "v0.1.23",
-          "name": "Muelle v0.1.23",
-          "published_at": "2026-11-25T01:43:43Z",
-          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.23"
         }
       ]
     },
@@ -3655,19 +3655,19 @@
       ]
     },
     "photocraft": {
-      "tag": "v0.24.3",
-      "published_at": "2026-12-07T17:09:48Z",
+      "tag": "v0.24.4",
+      "published_at": "2026-12-09T00:24:16Z",
       "downloads": {
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-aarch64.AppImage",
+              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-aarch64.AppImage",
               "format": "APPIMAGE"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.AppImage",
+              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-x86_64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -3675,7 +3675,7 @@
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-macos-universal.dmg",
+              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-macos-universal.dmg",
               "format": "DMG"
             }
           }
@@ -3683,19 +3683,25 @@
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-arm64.msi",
+              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-windows-arm64.msi",
               "format": "MSI"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-windows-x64.msi",
+              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-windows-x64.msi",
               "format": "MSI"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.24.4",
+          "name": "PhotoCraft v0.24.4",
+          "published_at": "2026-12-09T00:24:16Z",
+          "url": "https://github.com/storytold/photocraft/releases/tag/v0.24.4"
+        },
         {
           "tag": "v0.24.3",
           "name": "PhotoCraft v0.24.3",
@@ -3749,12 +3755,6 @@
           "name": "PhotoCraft v0.23.1",
           "published_at": "2026-11-12T05:07:51Z",
           "url": "https://github.com/storytold/photocraft/releases/tag/v0.23.1"
-        },
-        {
-          "tag": "v0.23.0",
-          "name": "PhotoCraft v0.23.0",
-          "published_at": "2026-11-11T21:59:33Z",
-          "url": "https://github.com/storytold/photocraft/releases/tag/v0.23.0"
         }
       ]
     },
