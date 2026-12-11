@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T09:42:58.924Z",
+  "generated_at": "2026-12-11T05:55:02.960Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -577,13 +577,13 @@
       ]
     },
     "bitwarden": {
-      "tag": "desktop-v2026.11.0",
-      "published_at": "2026-11-19T20:49:07Z",
+      "tag": "desktop-v2026.11.1",
+      "published_at": "2026-12-10T22:52:09Z",
       "downloads": {
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-universal.dmg",
+              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-universal.dmg",
               "format": "DMG"
             }
           }
@@ -591,7 +591,7 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-x86_64.AppImage",
+              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-x86_64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -599,13 +599,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-Installer-2026.11.0.exe",
+              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-Installer-2026.11.1.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "desktop-v2026.11.1",
+          "name": "Desktop v2026.11.1",
+          "published_at": "2026-12-10T22:52:09Z",
+          "url": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.1"
+        },
         {
           "tag": "desktop-v2026.11.0",
           "name": "Desktop v2026.11.0",
@@ -659,12 +665,6 @@
           "name": "Desktop v2026.9.0",
           "published_at": "2026-09-17T13:52:45Z",
           "url": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.9.0"
-        },
-        {
-          "tag": "desktop-v2026.8.0",
-          "name": "Desktop v2026.8.0",
-          "published_at": "2026-08-20T16:25:03Z",
-          "url": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.8.0"
         }
       ]
     },
@@ -787,6 +787,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.0-nightly.20261211.48685452966.1.g451f8477974a",
+          "name": "cadcraft Nightly v0.21.0-nightly.20261211.48685452966.1.g451f8477974a",
+          "published_at": "2026-12-11T02:05:56Z",
+          "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0-nightly.20261211.48685452966.1.g451f8477974a"
+        },
+        {
           "tag": "v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f",
           "name": "cadcraft Nightly v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f",
           "published_at": "2026-12-10T02:01:02Z",
@@ -839,29 +845,23 @@
           "name": "cadcraft Nightly v0.21.0-nightly.20261129.46221593489.1.g32ad922df5ad",
           "published_at": "2026-11-29T04:26:55Z",
           "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0-nightly.20261129.46221593489.1.g32ad922df5ad"
-        },
-        {
-          "tag": "v0.21.0",
-          "name": "CADCraft v0.21.0",
-          "published_at": "2026-11-28T21:31:59Z",
-          "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0"
         }
       ]
     },
     "claude-code": {
-      "tag": "v2.1.341",
-      "published_at": "2026-12-09T20:25:55Z",
+      "tag": "v2.1.345",
+      "published_at": "2026-12-10T22:04:55Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-darwin-arm64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.345/claude-darwin-arm64.tar.gz",
               "format": "TARGZ"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-darwin-x64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.345/claude-darwin-x64.tar.gz",
               "format": "TARGZ"
             }
           }
@@ -869,13 +869,13 @@
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-linux-arm64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.345/claude-linux-arm64.tar.gz",
               "format": "TARGZ"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-linux-x64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.345/claude-linux-x64.tar.gz",
               "format": "TARGZ"
             }
           }
@@ -883,19 +883,25 @@
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-win32-arm64.zip",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.345/claude-win32-arm64.zip",
               "format": "ZIP"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-win32-x64.zip",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.345/claude-win32-x64.zip",
               "format": "ZIP"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v2.1.345",
+          "name": "v2.1.345",
+          "published_at": "2026-12-10T22:04:55Z",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+        },
         {
           "tag": "v2.1.341",
           "name": "v2.1.341",
@@ -949,12 +955,6 @@
           "name": "v2.1.332",
           "published_at": "2026-11-25T01:32:14Z",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
-        },
-        {
-          "tag": "v2.1.331",
-          "name": "v2.1.331",
-          "published_at": "2026-11-23T21:34:41Z",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
         }
       ]
     },
@@ -1549,6 +1549,12 @@
       },
       "history": [
         {
+          "tag": "v1.26.0-beta.1",
+          "name": "v1.26.0-beta.1",
+          "published_at": "2026-12-10T18:23:16Z",
+          "url": "https://github.com/dyad-sh/dyad/releases/tag/v1.26.0-beta.1"
+        },
+        {
           "tag": "v1.25.0",
           "name": "v1.25.0",
           "published_at": "2026-12-07T18:04:29Z",
@@ -1601,12 +1607,6 @@
           "name": "v1.22.0",
           "published_at": "2026-11-02T18:59:31Z",
           "url": "https://github.com/dyad-sh/dyad/releases/tag/v1.22.0"
-        },
-        {
-          "tag": "v1.22.0-beta.1",
-          "name": "v1.22.0-beta.1",
-          "published_at": "2026-10-29T20:34:00Z",
-          "url": "https://github.com/dyad-sh/dyad/releases/tag/v1.22.0-beta.1"
         }
       ]
     },
@@ -1652,6 +1652,12 @@
         }
       },
       "history": [
+        {
+          "tag": "v0.26.0-nightly.20261211.48694922363.1.g92b60146a0c2",
+          "name": "effectcraft Nightly v0.26.0-nightly.20261211.48694922363.1.g92b60146a0c2",
+          "published_at": "2026-12-11T03:39:27Z",
+          "url": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0-nightly.20261211.48694922363.1.g92b60146a0c2"
+        },
         {
           "tag": "v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c",
           "name": "effectcraft Nightly v0.26.0-nightly.20261210.48453290850.1.gb3add525a64c",
@@ -1705,12 +1711,6 @@
           "name": "effectcraft Nightly v0.25.1-nightly.20261128.46170506392.1.g3137db1ed785",
           "published_at": "2026-11-28T18:24:00Z",
           "url": "https://github.com/storytold/effectcraft/releases/tag/v0.25.1-nightly.20261128.46170506392.1.g3137db1ed785"
-        },
-        {
-          "tag": "v0.25.1",
-          "name": "EffectCraft v0.25.1",
-          "published_at": "2026-11-23T21:25:21Z",
-          "url": "https://github.com/storytold/effectcraft/releases/tag/v0.25.1"
         }
       ]
     },
@@ -1965,6 +1965,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.1-nightly.20261211.48703525065.1.g7d0359e78bc7",
+          "name": "filmcraft Nightly v0.21.1-nightly.20261211.48703525065.1.g7d0359e78bc7",
+          "published_at": "2026-12-11T04:56:47Z",
+          "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1-nightly.20261211.48703525065.1.g7d0359e78bc7"
+        },
+        {
           "tag": "v0.21.1-nightly.20261210.48461911810.1.g8ed2ef3a330a",
           "name": "filmcraft Nightly v0.21.1-nightly.20261210.48461911810.1.g8ed2ef3a330a",
           "published_at": "2026-12-10T05:08:42Z",
@@ -2017,12 +2023,6 @@
           "name": "filmcraft Nightly v0.21.0-nightly.20261129.46218457739.1.g8df7ab5ee621",
           "published_at": "2026-11-29T04:08:17Z",
           "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0-nightly.20261129.46218457739.1.g8df7ab5ee621"
-        },
-        {
-          "tag": "v0.20.1-nightly.20261128.46170501336.1.gd409bd8a87f7",
-          "name": "filmcraft Nightly v0.20.1-nightly.20261128.46170501336.1.gd409bd8a87f7",
-          "published_at": "2026-11-28T18:03:55Z",
-          "url": "https://github.com/storytold/filmcraft/releases/tag/v0.20.1-nightly.20261128.46170501336.1.gd409bd8a87f7"
         }
       ]
     },
@@ -2263,27 +2263,19 @@
       ]
     },
     "godot": {
-      "tag": "4.7.2-stable",
-      "published_at": "2026-08-18T16:12:28Z",
+      "tag": "4.8-stable",
+      "published_at": "2026-12-10T19:16:23Z",
       "downloads": {
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.arm64.zip",
+              "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.arm64.zip",
               "format": "ZIP"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip",
-              "format": "ZIP"
-            }
-          }
-        },
-        "macos": {
-          "universal": {
-            "default": {
-              "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_macos.universal.zip",
+              "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip",
               "format": "ZIP"
             }
           }
@@ -2291,19 +2283,25 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_win64.exe.zip",
+              "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip",
               "format": "ZIP"
             }
           },
           "arm64": {
             "default": {
-              "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_windows_arm64.exe.zip",
+              "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_windows_arm64.exe.zip",
               "format": "ZIP"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "4.8-stable",
+          "name": "4.8-stable",
+          "published_at": "2026-12-10T19:16:23Z",
+          "url": "https://github.com/godotengine/godot/releases/tag/4.8-stable"
+        },
         {
           "tag": "4.7.2-stable",
           "name": "4.7.2-stable",
@@ -2357,12 +2355,6 @@
           "name": "4.5.1-stable",
           "published_at": "2025-10-15T15:26:55Z",
           "url": "https://github.com/godotengine/godot/releases/tag/4.5.1-stable"
-        },
-        {
-          "tag": "4.5-stable",
-          "name": "4.5-stable",
-          "published_at": "2025-09-15T20:33:46Z",
-          "url": "https://github.com/godotengine/godot/releases/tag/4.5-stable"
         }
       ]
     },
@@ -2408,6 +2400,12 @@
         }
       },
       "history": [
+        {
+          "tag": "v0.20.0-nightly.20261211.48707393111.1.g2acbe102f47f",
+          "name": "gridcraft Nightly v0.20.0-nightly.20261211.48707393111.1.g2acbe102f47f",
+          "published_at": "2026-12-11T04:45:35Z",
+          "url": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0-nightly.20261211.48707393111.1.g2acbe102f47f"
+        },
         {
           "tag": "v0.20.0-nightly.20261210.48466036163.1.g51b39a88be20",
           "name": "gridcraft Nightly v0.20.0-nightly.20261210.48466036163.1.g51b39a88be20",
@@ -2461,12 +2459,6 @@
           "name": "gridcraft Nightly v0.19.1-nightly.20261129.46218461022.1.g01c94182f5dd",
           "published_at": "2026-11-29T04:07:09Z",
           "url": "https://github.com/storytold/gridcraft/releases/tag/v0.19.1-nightly.20261129.46218461022.1.g01c94182f5dd"
-        },
-        {
-          "tag": "v0.19.1-nightly.20261128.46170249690.1.gf2934fd0096d",
-          "name": "gridcraft Nightly v0.19.1-nightly.20261128.46170249690.1.gf2934fd0096d",
-          "published_at": "2026-11-28T17:53:15Z",
-          "url": "https://github.com/storytold/gridcraft/releases/tag/v0.19.1-nightly.20261128.46170249690.1.gf2934fd0096d"
         }
       ]
     },
@@ -3041,19 +3033,25 @@
       ]
     },
     "muelle": {
-      "tag": "v0.1.35",
-      "published_at": "2026-12-10T03:05:16Z",
+      "tag": "v0.1.36",
+      "published_at": "2026-12-11T04:59:03Z",
       "downloads": {
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.35/Muelle_0.1.35_x64-setup.exe",
+              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.36/Muelle_0.1.36_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.1.36",
+          "name": "Muelle v0.1.36",
+          "published_at": "2026-12-11T04:59:03Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.36"
+        },
         {
           "tag": "v0.1.35",
           "name": "Muelle v0.1.35",
@@ -3107,12 +3105,6 @@
           "name": "Muelle v0.1.27",
           "published_at": "2026-11-28T18:23:52Z",
           "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.27"
-        },
-        {
-          "tag": "v0.1.26",
-          "name": "Muelle v0.1.26",
-          "published_at": "2026-11-26T11:34:27Z",
-          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.26"
         }
       ]
     },
@@ -3517,6 +3509,12 @@
       },
       "history": [
         {
+          "tag": "v0.23.2-nightly.20261210.48502026417.1.gdeb20c391c10",
+          "name": "pdfcraft Nightly v0.23.2-nightly.20261210.48502026417.1.gdeb20c391c10",
+          "published_at": "2026-12-10T10:10:33Z",
+          "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.2-nightly.20261210.48502026417.1.gdeb20c391c10"
+        },
+        {
           "tag": "v0.23.2-nightly.20261209.48258218110.1.g48e99a2f6ba1",
           "name": "pdfcraft Nightly v0.23.2-nightly.20261209.48258218110.1.g48e99a2f6ba1",
           "published_at": "2026-12-09T09:55:59Z",
@@ -3569,12 +3567,6 @@
           "name": "pdfcraft Nightly v0.22.0-nightly.20261129.46309458214.1.g4ef8250943f1",
           "published_at": "2026-11-29T22:39:31Z",
           "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.22.0-nightly.20261129.46309458214.1.g4ef8250943f1"
-        },
-        {
-          "tag": "v0.22.0",
-          "name": "PdfCraft v0.22.0",
-          "published_at": "2026-11-23T03:45:29Z",
-          "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.22.0"
         }
       ]
     },
@@ -3655,19 +3647,19 @@
       ]
     },
     "photocraft": {
-      "tag": "v0.24.4",
-      "published_at": "2026-12-09T00:24:16Z",
+      "tag": "v0.24.6",
+      "published_at": "2026-12-10T22:33:27Z",
       "downloads": {
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-aarch64.AppImage",
+              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.AppImage",
               "format": "APPIMAGE"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-x86_64.AppImage",
+              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-x86_64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -3675,7 +3667,7 @@
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-macos-universal.dmg",
+              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-macos-universal.dmg",
               "format": "DMG"
             }
           }
@@ -3683,19 +3675,31 @@
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-windows-arm64.msi",
+              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-arm64.msi",
               "format": "MSI"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-windows-x64.msi",
+              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64.msi",
               "format": "MSI"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.24.6",
+          "name": "PhotoCraft v0.24.6",
+          "published_at": "2026-12-10T22:33:27Z",
+          "url": "https://github.com/storytold/photocraft/releases/tag/v0.24.6"
+        },
+        {
+          "tag": "v0.24.5",
+          "name": "PhotoCraft v0.24.5",
+          "published_at": "2026-12-10T11:21:34Z",
+          "url": "https://github.com/storytold/photocraft/releases/tag/v0.24.5"
+        },
         {
           "tag": "v0.24.4-nightly.20261210.48476547521.1.g08e3be08bbe5",
           "name": "photocraft Nightly v0.24.4-nightly.20261210.48476547521.1.g08e3be08bbe5",
@@ -3743,18 +3747,6 @@
           "name": "photocraft Nightly v0.23.1-nightly.20261130.46445688556.1.g0ec46b1409f0",
           "published_at": "2026-11-30T17:03:48Z",
           "url": "https://github.com/storytold/photocraft/releases/tag/v0.23.1-nightly.20261130.46445688556.1.g0ec46b1409f0"
-        },
-        {
-          "tag": "v0.23.1-nightly.20261129.46221376645.1.ge0b1d8ff5fe9",
-          "name": "photocraft Nightly v0.23.1-nightly.20261129.46221376645.1.ge0b1d8ff5fe9",
-          "published_at": "2026-11-29T05:20:07Z",
-          "url": "https://github.com/storytold/photocraft/releases/tag/v0.23.1-nightly.20261129.46221376645.1.ge0b1d8ff5fe9"
-        },
-        {
-          "tag": "v0.23.1-nightly.20261128.46202953213.1.g81fe7ba5962a",
-          "name": "photocraft Nightly v0.23.1-nightly.20261128.46202953213.1.g81fe7ba5962a",
-          "published_at": "2026-11-29T01:43:08Z",
-          "url": "https://github.com/storytold/photocraft/releases/tag/v0.23.1-nightly.20261128.46202953213.1.g81fe7ba5962a"
         }
       ]
     },
@@ -3913,19 +3905,19 @@
       ]
     },
     "prism": {
-      "tag": "v1.3.2",
-      "published_at": "2026-12-07T14:38:06Z",
+      "tag": "v1.3.3",
+      "published_at": "2026-12-10T16:53:39Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.2/Prism_1.3.2_aarch64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.3/Prism_1.3.3_aarch64.dmg",
               "format": "DMG"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.2/Prism_1.3.2_x64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.3/Prism_1.3.3_x64.dmg",
               "format": "DMG"
             }
           }
@@ -3933,7 +3925,7 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.2/Prism_1.3.2_amd64.AppImage",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.3/Prism_1.3.3_amd64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -3941,13 +3933,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.2/Prism_1.3.2_x64-setup.exe",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.3/Prism_1.3.3_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v1.3.3",
+          "name": "v1.3.3",
+          "published_at": "2026-12-10T16:53:39Z",
+          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.3.3"
+        },
         {
           "tag": "v1.3.2",
           "name": "v1.3.2",
@@ -4001,12 +3999,6 @@
           "name": "v1.2.12",
           "published_at": "2026-11-29T18:39:57Z",
           "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.12"
-        },
-        {
-          "tag": "v1.2.11",
-          "name": "v1.2.11",
-          "published_at": "2026-11-29T10:19:47Z",
-          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.11"
         }
       ]
     },
@@ -5071,6 +5063,12 @@
       },
       "history": [
         {
+          "tag": "v0.25.3-nightly.20261210.48490319672.1.gf6f77a6eaf75",
+          "name": "vectorcraft Nightly v0.25.3-nightly.20261210.48490319672.1.gf6f77a6eaf75",
+          "published_at": "2026-12-10T14:23:01Z",
+          "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.3-nightly.20261210.48490319672.1.gf6f77a6eaf75"
+        },
+        {
           "tag": "v0.25.3",
           "name": "VectorCraft v0.25.3",
           "published_at": "2026-12-07T13:53:05Z",
@@ -5123,12 +5121,6 @@
           "name": "VectorCraft v0.22.0",
           "published_at": "2026-11-06T20:22:17Z",
           "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.22.0"
-        },
-        {
-          "tag": "v0.21.1",
-          "name": "VectorCraft v0.21.1",
-          "published_at": "2026-11-05T02:06:59Z",
-          "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.21.1"
         }
       ]
     },
@@ -5541,19 +5533,19 @@
       ]
     },
     "zen-browser": {
-      "tag": "1.25.1b",
-      "published_at": "2026-12-05T10:53:24Z",
+      "tag": "1.26b",
+      "published_at": "2026-12-10T13:19:53Z",
       "downloads": {
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.installer-arm64.exe",
+              "url": "https://github.com/zen-browser/desktop/releases/download/1.26b/zen.installer-arm64.exe",
               "format": "EXE"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.installer.exe",
+              "url": "https://github.com/zen-browser/desktop/releases/download/1.26b/zen.installer.exe",
               "format": "EXE"
             }
           }
@@ -5561,13 +5553,19 @@
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.macos-universal.dmg",
+              "url": "https://github.com/zen-browser/desktop/releases/download/1.26b/zen.macos-universal.dmg",
               "format": "DMG"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "1.26b",
+          "name": "Release build - 1.26b (2026-12-10)",
+          "published_at": "2026-12-10T13:19:53Z",
+          "url": "https://github.com/zen-browser/desktop/releases/tag/1.26b"
+        },
         {
           "tag": "1.25.1b",
           "name": "Release build - 1.25.1b (2026-12-04)",
@@ -5621,12 +5619,6 @@
           "name": "Release build - 1.23.2b (2026-10-09)",
           "published_at": "2026-10-09T19:11:05Z",
           "url": "https://github.com/zen-browser/desktop/releases/tag/1.23.2b"
-        },
-        {
-          "tag": "1.23.1b",
-          "name": "Release build - 1.23.1b (2026-10-06)",
-          "published_at": "2026-10-07T06:55:29Z",
-          "url": "https://github.com/zen-browser/desktop/releases/tag/1.23.1b"
         }
       ]
     }
