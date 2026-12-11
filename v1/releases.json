@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T05:55:02.960Z",
+  "generated_at": "2026-12-11T23:36:06.669Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -849,19 +849,19 @@
       ]
     },
     "claude-code": {
-      "tag": "v2.1.345",
-      "published_at": "2026-12-10T22:04:55Z",
+      "tag": "v2.1.346",
+      "published_at": "2026-12-11T19:54:56Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.345/claude-darwin-arm64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.346/claude-darwin-arm64.tar.gz",
               "format": "TARGZ"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.345/claude-darwin-x64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.346/claude-darwin-x64.tar.gz",
               "format": "TARGZ"
             }
           }
@@ -869,13 +869,13 @@
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.345/claude-linux-arm64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.346/claude-linux-arm64.tar.gz",
               "format": "TARGZ"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.345/claude-linux-x64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.346/claude-linux-x64.tar.gz",
               "format": "TARGZ"
             }
           }
@@ -883,19 +883,25 @@
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.345/claude-win32-arm64.zip",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.346/claude-win32-arm64.zip",
               "format": "ZIP"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.345/claude-win32-x64.zip",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.346/claude-win32-x64.zip",
               "format": "ZIP"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v2.1.346",
+          "name": "v2.1.346",
+          "published_at": "2026-12-11T19:54:56Z",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+        },
         {
           "tag": "v2.1.345",
           "name": "v2.1.345",
@@ -949,12 +955,6 @@
           "name": "v2.1.333",
           "published_at": "2026-11-30T22:30:49Z",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
-        },
-        {
-          "tag": "v2.1.332",
-          "name": "v2.1.332",
-          "published_at": "2026-11-25T01:32:14Z",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
         }
       ]
     },
@@ -2179,13 +2179,13 @@
       ]
     },
     "genex": {
-      "tag": "v0.2.13",
-      "published_at": "2026-12-05T13:08:01Z",
+      "tag": "v0.2.14",
+      "published_at": "2026-12-11T20:01:36Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/genex-games/genex-desktop/releases/download/v0.2.13/Genex.dmg",
+              "url": "https://github.com/genex-games/genex-desktop/releases/download/v0.2.14/Genex.dmg",
               "format": "DMG"
             }
           }
@@ -2193,13 +2193,19 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/genex-games/genex-desktop/releases/download/v0.2.13/genex_0.2.13_amd64.deb",
+              "url": "https://github.com/genex-games/genex-desktop/releases/download/v0.2.14/genex_0.2.14_amd64.deb",
               "format": "DEB"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.2.14",
+          "name": "Genex 0.2.14",
+          "published_at": "2026-12-11T20:01:36Z",
+          "url": "https://github.com/genex-games/genex-desktop/releases/tag/v0.2.14"
+        },
         {
           "tag": "v0.2.13",
           "name": "Genex 0.2.13",
@@ -2253,12 +2259,6 @@
           "name": "Genex 0.2.5",
           "published_at": "2026-11-23T18:22:01Z",
           "url": "https://github.com/genex-games/genex-desktop/releases/tag/v0.2.5"
-        },
-        {
-          "tag": "v0.2.4",
-          "name": "Genex 0.2.4",
-          "published_at": "2026-11-22T19:40:37Z",
-          "url": "https://github.com/genex-games/genex-desktop/releases/tag/v0.2.4"
         }
       ]
     },
@@ -2777,6 +2777,12 @@
       },
       "history": [
         {
+          "tag": "v0.22.0-nightly.20261211.48712057072.1.g2f6377ff837f",
+          "name": "lightcraft Nightly v0.22.0-nightly.20261211.48712057072.1.g2f6377ff837f",
+          "published_at": "2026-12-11T06:18:56Z",
+          "url": "https://github.com/storytold/lightcraft/releases/tag/v0.22.0-nightly.20261211.48712057072.1.g2f6377ff837f"
+        },
+        {
           "tag": "v0.22.0-nightly.20261210.48470803986.1.gf52b87abfa9b",
           "name": "lightcraft Nightly v0.22.0-nightly.20261210.48470803986.1.gf52b87abfa9b",
           "published_at": "2026-12-10T06:45:50Z",
@@ -2829,12 +2835,6 @@
           "name": "LightCraft v0.21.0",
           "published_at": "2026-11-11T21:33:13Z",
           "url": "https://github.com/storytold/lightcraft/releases/tag/v0.21.0"
-        },
-        {
-          "tag": "v0.20.0",
-          "name": "LightCraft v0.20.0",
-          "published_at": "2026-11-09T11:57:03Z",
-          "url": "https://github.com/storytold/lightcraft/releases/tag/v0.20.0"
         }
       ]
     },
@@ -4607,6 +4607,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.0-nightly.20261211.48721963318.1.g3d5944aa7cd8",
+          "name": "soundcraft Nightly v0.21.0-nightly.20261211.48721963318.1.g3d5944aa7cd8",
+          "published_at": "2026-12-11T06:31:16Z",
+          "url": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0-nightly.20261211.48721963318.1.g3d5944aa7cd8"
+        },
+        {
           "tag": "v0.21.0-nightly.20261210.48480895372.1.g9ffe89dfdd3b",
           "name": "soundcraft Nightly v0.21.0-nightly.20261210.48480895372.1.g9ffe89dfdd3b",
           "published_at": "2026-12-10T06:25:53Z",
@@ -4659,29 +4665,23 @@
           "name": "SoundCraft v0.20.1",
           "published_at": "2026-11-12T00:57:13Z",
           "url": "https://github.com/storytold/soundcraft/releases/tag/v0.20.1"
-        },
-        {
-          "tag": "v0.20.0",
-          "name": "SoundCraft v0.20.0",
-          "published_at": "2026-11-11T22:30:40Z",
-          "url": "https://github.com/storytold/soundcraft/releases/tag/v0.20.0"
         }
       ]
     },
     "svg-designer-studio": {
-      "tag": "v0.1.1-R291026",
-      "published_at": "2026-10-29T13:58:28Z",
+      "tag": "v0.1.2-R111226",
+      "published_at": "2026-12-11T17:29:14Z",
       "downloads": {
         "macos": {
           "x64": {
             "default": {
-              "url": "https://github.com/vlT-vl/SVG-Desiger-Studio/releases/download/v0.1.1-R291026/build-darwin-amd64.zip",
+              "url": "https://github.com/vlT-vl/SVG-Desiger-Studio/releases/download/v0.1.2-R111226/build-darwin-amd64.zip",
               "format": "ZIP"
             }
           },
           "arm64": {
             "default": {
-              "url": "https://github.com/vlT-vl/SVG-Desiger-Studio/releases/download/v0.1.1-R291026/build-darwin-arm64.zip",
+              "url": "https://github.com/vlT-vl/SVG-Desiger-Studio/releases/download/v0.1.2-R111226/build-darwin-arm64.zip",
               "format": "ZIP"
             }
           }
@@ -4689,13 +4689,13 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/vlT-vl/SVG-Desiger-Studio/releases/download/v0.1.1-R291026/build-linux-amd64.zip",
+              "url": "https://github.com/vlT-vl/SVG-Desiger-Studio/releases/download/v0.1.2-R111226/build-linux-amd64.zip",
               "format": "ZIP"
             }
           },
           "arm64": {
             "default": {
-              "url": "https://github.com/vlT-vl/SVG-Desiger-Studio/releases/download/v0.1.1-R291026/build-linux-arm64.zip",
+              "url": "https://github.com/vlT-vl/SVG-Desiger-Studio/releases/download/v0.1.2-R111226/build-linux-arm64.zip",
               "format": "ZIP"
             }
           }
@@ -4703,13 +4703,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/vlT-vl/SVG-Desiger-Studio/releases/download/v0.1.1-R291026/build-windows-amd64.zip",
+              "url": "https://github.com/vlT-vl/SVG-Desiger-Studio/releases/download/v0.1.2-R111226/build-windows-amd64.zip",
               "format": "ZIP"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.1.2-R111226",
+          "name": "v0.1.2-R111226",
+          "published_at": "2026-12-11T17:29:14Z",
+          "url": "https://github.com/vlT-vl/SVG-Desiger-Studio/releases/tag/v0.1.2-R111226"
+        },
         {
           "tag": "v0.1.1-R291026",
           "name": "v0.1.1-R291026",
@@ -5317,13 +5323,13 @@
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/rokartur/vsrustium/releases/download/v1.148.0.4/VSRustium-1.148.0.4-darwin-arm64.zip",
+              "url": "https://github.com/rokartur/rscode/releases/download/v1.148.0.4/VSRustium-1.148.0.4-darwin-arm64.zip",
               "format": "ZIP"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/rokartur/vsrustium/releases/download/v1.148.0.4/VSRustium-1.148.0.4-darwin-x64.zip",
+              "url": "https://github.com/rokartur/rscode/releases/download/v1.148.0.4/VSRustium-1.148.0.4-darwin-x64.zip",
               "format": "ZIP"
             }
           }
@@ -5331,13 +5337,13 @@
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/rokartur/vsrustium/releases/download/v1.148.0.4/VSRustium-1.148.0.4-linux-arm64.AppImage",
+              "url": "https://github.com/rokartur/rscode/releases/download/v1.148.0.4/VSRustium-1.148.0.4-linux-arm64.AppImage",
               "format": "APPIMAGE"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/rokartur/vsrustium/releases/download/v1.148.0.4/VSRustium-1.148.0.4-linux-x64.AppImage",
+              "url": "https://github.com/rokartur/rscode/releases/download/v1.148.0.4/VSRustium-1.148.0.4-linux-x64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -5345,46 +5351,52 @@
       },
       "history": [
         {
+          "tag": "v1.148.0.4-insider",
+          "name": "VSRustium 1.148.0.4-insider (Windows)",
+          "published_at": "2026-12-11T22:23:57Z",
+          "url": "https://github.com/rokartur/rscode/releases/tag/v1.148.0.4-insider"
+        },
+        {
           "tag": "v1.148.0.4",
           "name": "VSRustium 1.148.0.4",
           "published_at": "2026-12-10T07:46:21Z",
-          "url": "https://github.com/rokartur/vsrustium/releases/tag/v1.148.0.4"
+          "url": "https://github.com/rokartur/rscode/releases/tag/v1.148.0.4"
         },
         {
           "tag": "v1.148.0.3",
           "name": "VSRustium 1.148.0.3",
           "published_at": "2026-12-07T16:08:13Z",
-          "url": "https://github.com/rokartur/vsrustium/releases/tag/v1.148.0.3"
+          "url": "https://github.com/rokartur/rscode/releases/tag/v1.148.0.3"
         },
         {
           "tag": "v1.148.0.2-insider",
           "name": "VSRustium 1.148.0.2-insider",
           "published_at": "2026-12-03T08:53:50Z",
-          "url": "https://github.com/rokartur/vsrustium/releases/tag/v1.148.0.2-insider"
+          "url": "https://github.com/rokartur/rscode/releases/tag/v1.148.0.2-insider"
         },
         {
           "tag": "v1.148.0.1-insider",
           "name": "VSRustium 1.148.0.1-insider",
           "published_at": "2026-12-02T11:34:26Z",
-          "url": "https://github.com/rokartur/vsrustium/releases/tag/v1.148.0.1-insider"
+          "url": "https://github.com/rokartur/rscode/releases/tag/v1.148.0.1-insider"
         },
         {
           "tag": "v1.148.0-insider",
           "name": "VSRustium 1.148.0-insider",
           "published_at": "2026-12-01T14:51:23Z",
-          "url": "https://github.com/rokartur/vsrustium/releases/tag/v1.148.0-insider"
+          "url": "https://github.com/rokartur/rscode/releases/tag/v1.148.0-insider"
         },
         {
           "tag": "v1.147.0-insider",
           "name": "VSRustium 1.147.0-insider",
           "published_at": "2026-12-01T10:41:37Z",
-          "url": "https://github.com/rokartur/vsrustium/releases/tag/v1.147.0-insider"
+          "url": "https://github.com/rokartur/rscode/releases/tag/v1.147.0-insider"
         },
         {
           "tag": "pre-release",
           "name": "Pre-release update feed",
           "published_at": "2026-11-29T01:03:38Z",
-          "url": "https://github.com/rokartur/vsrustium/releases/tag/pre-release"
+          "url": "https://github.com/rokartur/rscode/releases/tag/pre-release"
         }
       ]
     },
