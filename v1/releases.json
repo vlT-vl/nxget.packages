@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-13T14:02:43.271Z",
+  "generated_at": "2026-12-13T21:43:08.245Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -121,6 +121,12 @@
       },
       "history": [
         {
+          "tag": "v0.13.0-rc.3",
+          "name": "Arke 0.13.0-rc.3",
+          "published_at": "2026-12-13T17:07:15Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.13.0-rc.3"
+        },
+        {
           "tag": "v0.13.0-rc.2",
           "name": "Arke 0.13.0-rc.2",
           "published_at": "2026-12-13T13:29:29Z",
@@ -173,12 +179,6 @@
           "name": "Arke 0.11.2",
           "published_at": "2026-12-04T14:33:36Z",
           "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.11.2"
-        },
-        {
-          "tag": "v0.11.2-rc.2",
-          "name": "Arke 0.11.2-rc.2",
-          "published_at": "2026-12-04T10:47:57Z",
-          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.11.2-rc.2"
         }
       ]
     },
