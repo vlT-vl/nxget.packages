@@ -40,7 +40,7 @@ assets:
     arch: universal
     format: EXE
     url: https://go.microsoft.com/fwlink/?linkid=2264705
-    version: '2611 (Build 20625.20174)'
+    version: '2611 (Build 20625.20206)'
   - platform: macos
     arch: universal
     format: PKG

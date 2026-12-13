@@ -30,9 +30,9 @@ screenshots:
   - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/mobaxterm/screenshots/2.webp
   - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/mobaxterm/screenshots/3.webp
   - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/mobaxterm/screenshots/4.webp
-version: '26.6'
+version: '26.7'
 assets:
   - platform: windows
     arch: x64
     format: ZIP
-    url: https://download.mobatek.net/2662026100713843/MobaXterm_Installer_v26.6.zip
+    url: https://download.mobatek.net/2672026112783353/MobaXterm_Installer_v26.7.zip
