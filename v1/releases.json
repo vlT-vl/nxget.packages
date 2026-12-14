@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T15:59:08.661Z",
+  "generated_at": "2026-12-14T16:52:04.509Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -4120,19 +4120,19 @@
       ]
     },
     "prism": {
-      "tag": "v1.3.3",
-      "published_at": "2026-12-10T16:53:39Z",
+      "tag": "v1.3.4",
+      "published_at": "2026-12-14T16:43:46Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.3/Prism_1.3.3_aarch64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.4/Prism_1.3.4_aarch64.dmg",
               "format": "DMG"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.3/Prism_1.3.3_x64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.4/Prism_1.3.4_x64.dmg",
               "format": "DMG"
             }
           }
@@ -4140,7 +4140,7 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.3/Prism_1.3.3_amd64.AppImage",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.4/Prism_1.3.4_amd64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -4148,13 +4148,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.3/Prism_1.3.3_x64-setup.exe",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.4/Prism_1.3.4_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v1.3.4",
+          "name": "v1.3.4",
+          "published_at": "2026-12-14T16:43:46Z",
+          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.3.4"
+        },
         {
           "tag": "v1.3.3",
           "name": "v1.3.3",
@@ -4208,12 +4214,6 @@
           "name": "v1.2.13",
           "published_at": "2026-11-30T19:31:19Z",
           "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.13"
-        },
-        {
-          "tag": "v1.2.12",
-          "name": "v1.2.12",
-          "published_at": "2026-11-29T18:39:57Z",
-          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.12"
         }
       ]
     },
