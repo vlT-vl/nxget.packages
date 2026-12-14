@@ -1,0 +1,46 @@
+id: atlas
+name: Atlas
+publisher: Emiliano Fernandez
+category: Utility
+description: A native, GPU-accelerated and local-first file manager for Windows and Linux, with tabs, split panes and instant search.
+about:
+  it: >-
+    Atlas è un gestore file nativo, scritto in Rust con GPUI e accelerato
+    dalla GPU. Offre cinque viste, schede e pannelli affiancati, ricerca
+    istantanea, anteprime, archivi apribili come cartelle, conversione di
+    formati in locale, analisi dello spazio su disco e collegamenti a servizi
+    cloud, SMB, SFTP, FTP e WebDAV. È open source e gratuito senza account; la
+    versione gratuita limita il numero di pannelli, profili, connessioni
+    cloud, conversioni giornaliere e file rinominati in blocco, e una licenza
+    a pagamento una tantum alza questi limiti. Per Windows 10 e 11 e Linux a
+    64 bit.
+  en: >-
+    Atlas is a native file manager written in Rust with GPUI and accelerated by
+    the GPU. It offers five views, tabs and split panes, instant search,
+    previews, archives that open like folders, local format conversion, disk
+    space analysis and connections to cloud services, SMB, SFTP, FTP and
+    WebDAV. It is open source and free with no account; the free edition limits
+    the number of panes, profiles, cloud connections, daily conversions and
+    batch-renamed files, and an optional one-time paid license raises those
+    limits. For Windows 10 and 11 and 64-bit Linux.
+url: https://atlasnative.com/
+repo: https://github.com/neondeex/atlas-filemanager
+logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/atlas/atlas.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/atlas/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/atlas/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/atlas/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/atlas/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/atlas/screenshots/5.webp
+license:
+  name: GNU Affero General Public License v3.0
+  url: https://raw.githubusercontent.com/neondeex/atlas-filemanager/HEAD/LICENSE
+assets:
+  - platform: windows
+    arch: x64
+    format: EXE
+    match: '^AtlasSetup-[\d.]+\.exe$'
+  - platform: linux
+    arch: x64
+    format: APPIMAGE
+    match: '^Atlas-[\d.]+-x86_64\.AppImage$'

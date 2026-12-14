@@ -78,12 +78,16 @@ async function fetchReleases(slug, prefix, tagMatch) {
   return matching
 }
 
+function displayName(doc, name) {
+  return doc.formerName ? name.replaceAll(doc.formerName, doc.name) : name
+}
+
 function buildEntry(doc, matching) {
   if (!matching.length) return null
 
   const history = matching.slice(0, HISTORY_SIZE).map(r => ({
     tag: r.tag_name,
-    name: r.name || r.tag_name,
+    name: displayName(doc, r.name || r.tag_name),
     published_at: r.published_at,
     url: r.html_url,
   }))

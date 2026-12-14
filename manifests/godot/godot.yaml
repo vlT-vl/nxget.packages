@@ -11,16 +11,16 @@ about:
     royalty né licenze a pagamento. Lo sviluppo è interamente guidato dalla
     comunità, sotto l'egida della Godot Foundation no-profit. I file
     pubblicati qui sono la build standard (non Mono/C#) per Windows
-    (Intel/AMD e ARM), il disco immagine universale per macOS e gli archivi
-    per Linux a 64 bit (x86_64 e ARM64).
+    (Intel/AMD e ARM), macOS (Apple Silicon e Intel, archivi separati) e
+    Linux a 64 bit (x86_64 e ARM64).
   en: >-
     Godot is a free and open-source game engine for 2D and 3D projects, with
     a unified editor, its own scripting language (GDScript) alongside C# and
     C++ support, and export to desktop, mobile and web with no royalties or
     paid licenses. Development is fully community-driven, under the
     non-profit Godot Foundation. The files published here are the standard
-    (non-Mono/C#) build for Windows (Intel/AMD and ARM), the universal macOS
-    disk image and the Linux 64-bit archives (x86_64 and ARM64).
+    (non-Mono/C#) build for Windows (Intel/AMD and ARM), macOS (separate
+    Apple Silicon and Intel archives) and 64-bit Linux (x86_64 and ARM64).
 url: https://godotengine.org/
 repo: https://github.com/godotengine/godot
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/godot/godot.png
@@ -41,9 +41,13 @@ assets:
     format: ZIP
     match: 'Godot_v[\d.]+-stable_windows_arm64\.exe\.zip$'
   - platform: macos
-    arch: universal
+    arch: arm64
     format: ZIP
-    match: 'Godot_v[\d.]+-stable_macos\.universal\.zip$'
+    match: 'Godot_v[\d.]+-stable_macos\.arm64\.zip$'
+  - platform: macos
+    arch: x64
+    format: ZIP
+    match: 'Godot_v[\d.]+-stable_macos\.x86_64\.zip$'
   - platform: linux
     arch: x64
     format: ZIP

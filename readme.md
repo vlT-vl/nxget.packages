@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.1.0--R041226-blue?style=flat-square" alt="version"/>
+  <img src="https://img.shields.io/badge/version-0.1.1--R141226-blue?style=flat-square" alt="version"/>
   <img src="https://img.shields.io/badge/api-v1-green?style=flat-square" alt="api-v1"/>
   <img src="https://img.shields.io/badge/format-YAML%20%2B%20JSON-orange?style=flat-square" alt="format"/>
   <img src="https://img.shields.io/badge/license-proprietary-critical?style=flat-square" alt="license"/>
@@ -185,6 +185,7 @@ assets:
 | `license` | no | `{name, url}`, the license text a consumer can show in a modal. Always present for first-party apps |
 | `releasePrefix` | no | Tag prefix identifying this app's releases inside a multi-product repo |
 | `tagMatch` | no | Regular expression a release tag must match, when a prefix cannot tell the app's releases apart |
+| `formerName` | no | Previous name of a renamed app, replaced with `name` in the version history titles |
 | `access` | no | `voucher` for apps whose download is gated by a voucher; absent means public |
 | `assets` | yes | List of downloadable files, one per platform/architecture (or per platform/architecture/`osVersion`, see below) |
 
@@ -298,7 +299,7 @@ Links the vendor publishes no versioned file for are declared under `unversioned
 
 The file is only updated in place. An app's entry changes only if its content changes; if nothing changed, the file is neither rewritten nor committed, and `generated_at` changes only when the file does. If GitHub does not answer for a repo, that app keeps its previous entry. The file is never deleted or recreated. The commit is made by `github-actions[bot]` with the message `chore: update releases.json`, pushed with `git pull --rebase origin api` and up to 3 attempts. The workflow runs in its own concurrency group, `update-releases`, separate from `update.yml`. It touches only `v1/releases.json`, never `manifests/` or `v1/index.json`, and writes no `version` into any manifest.
 
-Apps without a `repo` (24) have no entry, and apps whose repository is private never get one, so no private repository data ends up in the public file. At the time of writing, 64 of the 88 apps in the catalog are in the file.
+Apps without a `repo` (24) have no entry, and apps whose repository is private never get one, so no private repository data ends up in the public file. At the time of writing, 68 of the 92 apps in the catalog are in the file.
 
 | Property | `update.yml` | `build.yml` |
 |---|---|---|
@@ -339,9 +340,9 @@ curl https://raw.githubusercontent.com/<owner>/nxget.packages/api/manifests/keep
 
 | Field | Value |
 |---|---|
-| Version | 0.1.0 |
-| Build | R041226 |
-| Updated | 4 December 2026 |
+| Version | 0.1.1 |
+| Build | R141226 |
+| Updated | 14 December 2026 |
 | API version | v1 |
 | Branch | `api` |
 

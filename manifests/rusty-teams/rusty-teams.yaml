@@ -1,0 +1,54 @@
+id: rusty-teams
+name: Rusty Teams
+publisher: Daniel Däschle
+category: Productivity
+description: An unofficial, fast, native Microsoft Teams client written in Rust, with chats, channels, calls and calendar.
+about:
+  it: >-
+    Rusty Teams è un client Microsoft Teams nativo, scritto in Rust e non
+    affiliato a Microsoft. Offre chat e canali, chiamate e riunioni con video e
+    condivisione schermo, calendario Outlook e Google, ricerca offline e
+    scorciatoie di Teams. Parte da una cache locale e si sincronizza in tempo
+    reale usando le stesse API di Teams per il web, che possono cambiare in
+    qualsiasi momento. Funziona con account di lavoro senza registrare app né
+    chiedere il consenso dell'amministratore. Per Windows, Linux e macOS 14 o
+    successivo su Apple Silicon; su Linux e macOS l'accesso usa un browser già
+    installato.
+  en: >-
+    Rusty Teams is a native Microsoft Teams client written in Rust, not
+    affiliated with Microsoft. It offers chats and channels, calls and meetings
+    with video and screen sharing, Outlook and Google calendars, offline search
+    and the Teams keyboard shortcuts. It starts from a local cache and syncs
+    live through the same web APIs as Teams on the web, which can change at any
+    time. It works with work accounts without app registration or admin
+    consent. For Windows, Linux and macOS 14 or later on Apple silicon; on
+    Linux and macOS sign-in uses an installed browser.
+url: https://danieldaeschle.github.io/rusty-teams/
+repo: https://github.com/danieldaeschle/rusty-teams
+logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rusty-teams/rusty-teams.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rusty-teams/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rusty-teams/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rusty-teams/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rusty-teams/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rusty-teams/screenshots/5.webp
+license:
+  name: MIT License
+  url: https://raw.githubusercontent.com/danieldaeschle/rusty-teams/HEAD/LICENSE
+assets:
+  - platform: windows
+    arch: x64
+    format: EXE
+    match: '^rusty-teams-[\d.]+-windows-amd64\.exe$'
+  - platform: windows
+    arch: arm64
+    format: EXE
+    match: '^rusty-teams-[\d.]+-windows-arm64\.exe$'
+  - platform: macos
+    arch: arm64
+    format: ZIP
+    match: '^rusty-teams-[\d.]+-macos-arm64\.zip$'
+  - platform: linux
+    arch: x64
+    format: APPIMAGE
+    match: '^rusty-teams-[\d.]+-linux-x86_64\.AppImage$'

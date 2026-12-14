@@ -1,7 +1,7 @@
 {
   "api": "nxget-packages-v1",
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T16:50:38.773Z",
+  "generated_at": "2026-12-14T14:58:12.892Z",
   "base_url": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api",
   "apps": [
     {
@@ -51,6 +51,14 @@
       "category": "Utility",
       "added_at": "2026-12-04T10:29:36.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/arke/arke.yaml"
+    },
+    {
+      "id": "atlas",
+      "name": "Atlas",
+      "publisher": "Emiliano Fernandez",
+      "category": "Utility",
+      "added_at": "2026-12-14T10:53:11.790Z",
+      "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/atlas/atlas.yaml"
     },
     {
       "id": "atoll",
@@ -243,6 +251,14 @@
       "category": "Multimedia",
       "added_at": "2026-10-13T08:34:11.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/effectcraft/effectcraft.yaml"
+    },
+    {
+      "id": "etcher",
+      "name": "Etcher",
+      "publisher": "balena",
+      "category": "Utility",
+      "added_at": "2026-12-14T14:58:12.864Z",
+      "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/etcher/etcher.yaml"
     },
     {
       "id": "figcraft",
@@ -581,6 +597,22 @@
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/roomy/roomy.yaml"
     },
     {
+      "id": "rscode",
+      "name": "RSCode",
+      "publisher": "Artur Rok",
+      "category": "Development",
+      "added_at": "2026-12-04T10:29:36.000Z",
+      "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rscode/rscode.yaml"
+    },
+    {
+      "id": "rusty-teams",
+      "name": "Rusty Teams",
+      "publisher": "Daniel Däschle",
+      "category": "Productivity",
+      "added_at": "2026-12-14T14:33:43.279Z",
+      "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/rusty-teams/rusty-teams.yaml"
+    },
+    {
       "id": "rvtools",
       "name": "RVTools",
       "publisher": "Dell Inc.",
@@ -677,14 +709,6 @@
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vscodium/vscodium.yaml"
     },
     {
-      "id": "vsrustium",
-      "name": "VSRustium",
-      "publisher": "Artur Rok",
-      "category": "Development",
-      "added_at": "2026-12-04T10:29:36.000Z",
-      "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/vsrustium/vsrustium.yaml"
-    },
-    {
       "id": "wisp",
       "name": "Wisp",
       "publisher": "Phanith NY",
@@ -699,6 +723,14 @@
       "category": "Productivity",
       "added_at": "2026-10-13T08:34:11.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/wordcraft/wordcraft.yaml"
+    },
+    {
+      "id": "yogurt",
+      "name": "Yogurt",
+      "publisher": "Frigade",
+      "category": "Productivity",
+      "added_at": "2026-12-14T10:50:21.702Z",
+      "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/yogurt/yogurt.yaml"
     },
     {
       "id": "zen-browser",

@@ -26,6 +26,10 @@ about:
     are available on the official site.
 url: https://freemacsoft.net/appcleaner/
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/appcleaner/appcleaner.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/appcleaner/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/appcleaner/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/appcleaner/screenshots/3.webp
 version: '3.6.8'
 assets:
   - platform: macos

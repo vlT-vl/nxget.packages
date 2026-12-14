@@ -1,0 +1,49 @@
+id: yogurt
+name: Yogurt
+publisher: Frigade
+category: Productivity
+description: Private AI meeting notes that stay on your computer, with local transcription and summaries and no bot in your call.
+about:
+  it: >-
+    Yogurt registra microfono e audio della chiamata, poi trascrive e riassume
+    la riunione direttamente sul tuo computer, senza bot nella chiamata e senza
+    account. Riconosce chi parla in Zoom, Teams e Meet, scrive i riepiloghi
+    insieme ai tuoi appunti e risponde a domande su tutte le riunioni citando
+    le fonti. La trascrizione usa Parakeet e Whisper, riepiloghi e risposte un
+    modello locale: la rete serve per scaricare i modelli, cercare
+    aggiornamenti e, se lo scegli, condividere una nota. Richiede almeno 8 GB
+    di RAM e un Mac Apple Silicon con macOS 14.4, Windows 10 2004 o Ubuntu
+    22.04, o versioni successive.
+  en: >-
+    Yogurt records your microphone and call audio, then transcribes and
+    summarizes the meeting on your own computer, with no bot in the call and no
+    account. It names speakers from Zoom, Teams and Meet, writes summaries
+    together with your notes and answers questions across all meetings with
+    sources. Transcription uses Parakeet and Whisper, summaries and answers a
+    local model: it goes online to download models, check for updates and, when
+    you choose to, share a note. It needs at least 8 GB of RAM and an Apple
+    silicon Mac with macOS 14.4, Windows 10 2004 or Ubuntu 22.04, or newer.
+url: https://yogurt.so/
+repo: https://github.com/FrigadeHQ/yogurt
+logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/yogurt/yogurt.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/yogurt/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/yogurt/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/yogurt/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/yogurt/screenshots/4.webp
+license:
+  name: MIT License
+  url: https://raw.githubusercontent.com/FrigadeHQ/yogurt/HEAD/LICENSE
+assets:
+  - platform: windows
+    arch: x64
+    format: EXE
+    match: '^Yogurt-windows-x64-setup\.exe$'
+  - platform: macos
+    arch: arm64
+    format: DMG
+    match: '^Yogurt-mac-arm64\.dmg$'
+  - platform: linux
+    arch: x64
+    format: APPIMAGE
+    match: '^Yogurt-linux-x86_64-setup\.AppImage$'

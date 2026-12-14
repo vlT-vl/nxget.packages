@@ -2,6 +2,23 @@
 
 Le funzionalità principali del registro, in ordine cronologico inverso.
 
+## 2026-12-14
+
+- Aggiunte le schermate di Etcher, AppCleaner e OnyX.
+- Aggiunto il manifest di Yogurt, appunti di riunione con trascrizione in
+  locale per Windows, macOS e Linux (licenza MIT).
+- Aggiunto il manifest di Atlas, gestore file per Windows e Linux (licenza
+  AGPL-3.0).
+- Aggiunto il manifest di Rusty Teams, client Microsoft Teams non ufficiale
+  per Windows, macOS e Linux (licenza MIT).
+- Aggiunto il manifest di Etcher, per scrivere immagini di sistema su SD e
+  chiavette USB (Windows, macOS e Linux, licenza Apache 2.0).
+- Catalogo a 92 app, 68 in `releases.json`.
+- VSRustium ha cambiato nome in RSCode: scheda aggiornata con nuova icona,
+  nuove schermate e download anche per Windows.
+- Godot: su macOS due download separati, Apple Silicon e Intel.
+- Bambu Studio: di nuovo disponibili i download.
+
 ## 2026-12-04
 
 - Aggiunto il manifest di Flow Launcher, lanciatore di app e ricerca rapida

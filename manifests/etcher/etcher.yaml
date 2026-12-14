@@ -1,0 +1,48 @@
+id: etcher
+name: Etcher
+publisher: balena
+category: Utility
+description: Flash OS images to SD cards and USB drives safely, with drive protection and write validation.
+about:
+  it: >-
+    Etcher (noto come balenaEtcher) scrive immagini di sistemi operativi su
+    schede SD e chiavette USB in tre passaggi: scegli l'immagine, scegli
+    l'unità e avvia la scrittura. Protegge dalla sovrascrittura accidentale
+    dei dischi interni, verifica che i dati siano stati scritti correttamente e
+    può programmare direttamente i Raspberry Pi che supportano l'avvio da USB.
+    È gratuito e open source. Per Windows 10 o successivo, macOS 13 o
+    successivo e Linux a 64 bit.
+  en: >-
+    Etcher (known as balenaEtcher) writes operating system images to SD cards
+    and USB drives in three steps: select the image, select the drive and
+    flash. It protects your internal disks from being overwritten by mistake,
+    checks that every byte was written correctly and can flash Raspberry Pi
+    devices that support USB device boot mode. It is free and open source. For
+    Windows 10 or later, macOS 13 or later and 64-bit Linux.
+url: https://etcher.io/
+repo: https://github.com/balena-io/etcher
+logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/etcher/etcher.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/etcher/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/etcher/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/etcher/screenshots/3.webp
+license:
+  name: Apache License 2.0
+  url: https://raw.githubusercontent.com/balena-io/etcher/HEAD/LICENSE
+assets:
+  - platform: windows
+    arch: x64
+    format: EXE
+    match: '^(balena)?Etcher-[\d.]+\.Setup\.exe$'
+  - platform: macos
+    arch: arm64
+    format: DMG
+    match: '^(balena)?Etcher-[\d.]+-arm64\.dmg$'
+  - platform: macos
+    arch: x64
+    format: DMG
+    match: '^(balena)?Etcher-[\d.]+-x64\.dmg$'
+  - platform: linux
+    arch: x64
+    format: DEB
+    match: '^balena-etcher_[\d.]+_amd64\.deb$'

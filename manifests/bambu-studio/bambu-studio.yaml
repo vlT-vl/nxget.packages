@@ -37,12 +37,12 @@ assets:
   - platform: windows
     arch: x64
     format: EXE
-    match: '^Bambu_Studio_win[-_]v[\d.]+-\d+\.exe$'
+    match: '^Bambu_Studio_(win[-_])?v[\d.]+-\d+\.exe$'
   - platform: macos
     arch: universal
     format: DMG
-    match: '^Bambu_Studio_mac[-_]v[\d.]+-\d+\.dmg$'
+    match: '^Bambu_Studio_(mac[-_])?v[\d.]+-\d+\.dmg$'
   - platform: linux
     arch: x64
     format: APPIMAGE
-    match: '^BambuStudio_ubu24[-_]v[\d.]+-\d+\.AppImage$'
+    match: '^BambuStudio_(ubu24|ubuntu24\.04)[-_]v[\d.]+-\d+\.AppImage$'

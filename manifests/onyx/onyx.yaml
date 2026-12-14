@@ -26,6 +26,10 @@ about:
     Silicon only, the other three are universal.
 url: https://titanium-software.fr/en/onyx.html
 logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/onyx/onyx.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/onyx/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/onyx/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/onyx/screenshots/3.webp
 assets:
   - platform: macos
     arch: universal
