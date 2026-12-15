@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T08:57:03.026Z",
+  "generated_at": "2026-12-15T09:04:44.965Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -5914,6 +5914,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.0-nightly.20261215.49484756429.1.g26fd9123a6e3",
+          "name": "wordcraft Nightly v0.21.0-nightly.20261215.49484756429.1.g26fd9123a6e3",
+          "published_at": "2026-12-15T08:57:34Z",
+          "url": "https://github.com/storytold/wordcraft/releases/tag/v0.21.0-nightly.20261215.49484756429.1.g26fd9123a6e3"
+        },
+        {
           "tag": "v0.21.0-nightly.20261214.49233494091.1.gdf6492c19d0f",
           "name": "wordcraft Nightly v0.21.0-nightly.20261214.49233494091.1.gdf6492c19d0f",
           "published_at": "2026-12-14T09:13:26Z",
@@ -5966,12 +5972,6 @@
           "name": "wordcraft Nightly v0.20.2-nightly.20261207.47768873778.1.g3abcdfe227f6",
           "published_at": "2026-12-07T08:15:36Z",
           "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.2-nightly.20261207.47768873778.1.g3abcdfe227f6"
-        },
-        {
-          "tag": "v0.20.1-nightly.20261205.47491966738.1.ga4ad65c3721e",
-          "name": "wordcraft Nightly v0.20.1-nightly.20261205.47491966738.1.ga4ad65c3721e",
-          "published_at": "2026-12-05T08:05:14Z",
-          "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.1-nightly.20261205.47491966738.1.ga4ad65c3721e"
         }
       ]
     },
