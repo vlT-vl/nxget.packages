@@ -1,7 +1,7 @@
 {
   "api": "nxget-packages-v1",
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T14:58:12.892Z",
+  "generated_at": "2026-12-15T08:57:03.125Z",
   "base_url": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api",
   "apps": [
     {
@@ -587,6 +587,14 @@
       "category": "Productivity",
       "added_at": "2026-10-12T14:35:49.000Z",
       "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/revpdf/revpdf.yaml"
+    },
+    {
+      "id": "riff",
+      "name": "Riff",
+      "publisher": "rootless",
+      "category": "Multimedia",
+      "added_at": "2026-12-15T08:57:03.104Z",
+      "manifest": "https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/riff/riff.yaml"
     },
     {
       "id": "roomy",

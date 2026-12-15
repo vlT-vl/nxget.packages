@@ -1,0 +1,56 @@
+id: riff
+name: Riff
+publisher: rootless
+category: Multimedia
+description: Music player for YouTube Music, SoundCloud and local audio, with synced lyrics, equalizer and visualizers.
+about:
+  it: >-
+    Riff è un lettore musicale desktop gratuito e open source che riproduce
+    senza pubblicità da YouTube Music, YouTube e SoundCloud, oltre ai file
+    audio locali (FLAC, WAV, MP3, OGG, M4A). Offre testi sincronizzati sillaba
+    per sillaba, equalizzatore a 10 bande con preset (slowed + reverb,
+    nightcore), importazione di playlist pubbliche da Spotify, Apple Music,
+    Deezer e altri servizi, visualizzatori WebGL, temi con colori ricavati
+    dalla copertina, plugin, Discord Rich Presence e scrobbling su Last.fm.
+    Nessun account, nessuna telemetria. Per Windows a 64 bit, macOS (Intel e
+    Apple Silicon) e Linux a 64 bit. Le build per macOS sono firmate ad-hoc: al
+    primo avvio può servire autorizzarle da Impostazioni di Sistema.
+  en: >-
+    Riff is a free, open source desktop music player that streams ad-free from
+    YouTube Music, YouTube and SoundCloud and plays local audio files (FLAC,
+    WAV, MP3, OGG, M4A). It offers syllable-synced lyrics, a 10-band equalizer
+    with presets (slowed + reverb, nightcore), import of public playlists from
+    Spotify, Apple Music, Deezer and other services, WebGL visualizers, themes
+    with colors extracted from album art, plugins, Discord Rich Presence and
+    Last.fm scrobbling. No account, no telemetry. For 64-bit Windows, macOS
+    (Intel and Apple Silicon) and 64-bit Linux. macOS builds are ad-hoc signed:
+    you may need to allow them in System Settings on first launch.
+url: https://riff.hs.vc/
+repo: https://github.com/rootscripts/riff
+logo: https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/riff/riff.png
+screenshots:
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/riff/screenshots/1.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/riff/screenshots/2.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/riff/screenshots/3.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/riff/screenshots/4.webp
+  - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/riff/screenshots/5.webp
+license:
+  name: GNU Affero General Public License v3.0
+  url: https://raw.githubusercontent.com/rootscripts/riff/HEAD/LICENSE
+assets:
+  - platform: windows
+    arch: x64
+    format: EXE
+    match: '^riff-[\d.]+-win-x64\.exe$'
+  - platform: macos
+    arch: arm64
+    format: DMG
+    match: '^Riff-[\d.]+-mac-arm64\.dmg$'
+  - platform: macos
+    arch: x64
+    format: DMG
+    match: '^Riff-[\d.]+-mac-x64\.dmg$'
+  - platform: linux
+    arch: x64
+    format: APPIMAGE
+    match: '^riff-[\d.]+-linux-x86_64\.AppImage$'

@@ -2,6 +2,12 @@
 
 Le funzionalità principali del registro, in ordine cronologico inverso.
 
+## 2026-12-15
+
+- Aggiunto il manifest di Riff, lettore musicale per YouTube Music, SoundCloud e
+  file locali, per Windows, macOS e Linux (licenza AGPL-3.0), con le schermate.
+- Catalogo a 93 app, 69 in `releases.json`.
+
 ## 2026-12-14
 
 - Aggiunte le schermate di Etcher, AppCleaner e OnyX.
