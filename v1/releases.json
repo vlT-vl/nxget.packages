@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T09:04:44.965Z",
+  "generated_at": "2026-12-15T12:02:15.448Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -5356,19 +5356,25 @@
       ]
     },
     "thaw": {
-      "tag": "3.0.0",
-      "published_at": "2026-12-12T01:56:33Z",
+      "tag": "3.0.1",
+      "published_at": "2026-12-15T11:30:12Z",
       "downloads": {
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/thaw-app/Thaw/releases/download/3.0.0/Thaw.dmg",
+              "url": "https://github.com/thaw-app/Thaw/releases/download/3.0.1/Thaw.dmg",
               "format": "DMG"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "3.0.1",
+          "name": "3.0.1",
+          "published_at": "2026-12-15T11:30:12Z",
+          "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.1"
+        },
         {
           "tag": "3.0.0",
           "name": "3.0.0",
@@ -5422,12 +5428,6 @@
           "name": "3.0.0-alpha.14",
           "published_at": "2026-11-15T01:16:10Z",
           "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.0-alpha.14"
-        },
-        {
-          "tag": "2.2.0-beta.2",
-          "name": "2.2.0-beta.2",
-          "published_at": "2026-11-06T08:14:14Z",
-          "url": "https://github.com/thaw-app/Thaw/releases/tag/2.2.0-beta.2"
         }
       ]
     },
