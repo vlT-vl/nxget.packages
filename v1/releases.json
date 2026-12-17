@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T13:11:29.079Z",
+  "generated_at": "2026-12-17T19:45:49.174Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -946,19 +946,19 @@
       ]
     },
     "claude-code": {
-      "tag": "v2.1.351",
-      "published_at": "2026-12-16T23:15:14Z",
+      "tag": "v2.1.352",
+      "published_at": "2026-12-17T18:35:15Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.351/claude-darwin-arm64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-darwin-arm64.tar.gz",
               "format": "TARGZ"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.351/claude-darwin-x64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-darwin-x64.tar.gz",
               "format": "TARGZ"
             }
           }
@@ -966,13 +966,13 @@
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.351/claude-linux-arm64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-linux-arm64.tar.gz",
               "format": "TARGZ"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.351/claude-linux-x64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-linux-x64.tar.gz",
               "format": "TARGZ"
             }
           }
@@ -980,19 +980,25 @@
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.351/claude-win32-arm64.zip",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-win32-arm64.zip",
               "format": "ZIP"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.351/claude-win32-x64.zip",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-win32-x64.zip",
               "format": "ZIP"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v2.1.352",
+          "name": "v2.1.352",
+          "published_at": "2026-12-17T18:35:15Z",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
+        },
         {
           "tag": "v2.1.351",
           "name": "v2.1.351",
@@ -1046,12 +1052,6 @@
           "name": "v2.1.340",
           "published_at": "2026-12-08T22:05:51Z",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
-        },
-        {
-          "tag": "v2.1.339",
-          "name": "v2.1.339",
-          "published_at": "2026-12-07T21:23:46Z",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
         }
       ]
     },
@@ -1646,6 +1646,12 @@
       },
       "history": [
         {
+          "tag": "v1.27.0-beta.1",
+          "name": "v1.27.0-beta.1",
+          "published_at": "2026-12-17T18:35:07Z",
+          "url": "https://github.com/dyad-sh/dyad/releases/tag/v1.27.0-beta.1"
+        },
+        {
           "tag": "v1.26.0",
           "name": "v1.26.0",
           "published_at": "2026-12-14T18:47:26Z",
@@ -1698,12 +1704,6 @@
           "name": "v1.23.0",
           "published_at": "2026-11-09T18:52:01Z",
           "url": "https://github.com/dyad-sh/dyad/releases/tag/v1.23.0"
-        },
-        {
-          "tag": "v1.23.0-beta.1",
-          "name": "v1.23.0-beta.1",
-          "published_at": "2026-11-05T19:09:07Z",
-          "url": "https://github.com/dyad-sh/dyad/releases/tag/v1.23.0-beta.1"
         }
       ]
     },
@@ -2313,7 +2313,7 @@
       "history": [
         {
           "tag": "dev",
-          "name": "FreeFlow Dev 749e701186b7",
+          "name": "FreeFlow Dev 1b5de0652346",
           "published_at": "2026-04-30T09:55:39Z",
           "url": "https://github.com/zachlatta/freeflow/releases/tag/dev"
         },
@@ -3248,19 +3248,25 @@
       ]
     },
     "muelle": {
-      "tag": "v0.1.41",
-      "published_at": "2026-12-17T05:28:36Z",
+      "tag": "v0.1.42",
+      "published_at": "2026-12-17T17:11:54Z",
       "downloads": {
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.41/Muelle_0.1.41_x64-setup.exe",
+              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.42/Muelle_0.1.42_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.1.42",
+          "name": "Muelle v0.1.42",
+          "published_at": "2026-12-17T17:11:54Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.42"
+        },
         {
           "tag": "v0.1.41",
           "name": "Muelle v0.1.41",
@@ -3314,12 +3320,6 @@
           "name": "Muelle v0.1.32",
           "published_at": "2026-12-06T17:22:46Z",
           "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.32"
-        },
-        {
-          "tag": "v0.1.31",
-          "name": "Muelle v0.1.31",
-          "published_at": "2026-12-05T03:24:43Z",
-          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.31"
         }
       ]
     },
@@ -4008,6 +4008,12 @@
       },
       "history": [
         {
+          "tag": "v0.25.0-beta.5",
+          "name": "v0.25.0-beta.5",
+          "published_at": "2026-12-17T13:30:06Z",
+          "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.5"
+        },
+        {
           "tag": "v0.25.0-beta.4",
           "name": "v0.25.0-beta.4",
           "published_at": "2026-12-12T06:58:48Z",
@@ -4060,12 +4066,6 @@
           "name": "v0.24.0-beta.5",
           "published_at": "2026-11-25T12:59:04Z",
           "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.5"
-        },
-        {
-          "tag": "v0.24.0-beta.3",
-          "name": "v0.24.0-beta.3",
-          "published_at": "2026-11-25T05:17:46Z",
-          "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.3"
         }
       ]
     },
@@ -4126,19 +4126,19 @@
       ]
     },
     "prism": {
-      "tag": "v1.3.4",
-      "published_at": "2026-12-14T16:43:46Z",
+      "tag": "v1.3.5",
+      "published_at": "2026-12-17T16:11:22Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.4/Prism_1.3.4_aarch64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.5/Prism_1.3.5_aarch64.dmg",
               "format": "DMG"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.4/Prism_1.3.4_x64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.5/Prism_1.3.5_x64.dmg",
               "format": "DMG"
             }
           }
@@ -4146,7 +4146,7 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.4/Prism_1.3.4_amd64.AppImage",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.5/Prism_1.3.5_amd64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -4154,13 +4154,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.4/Prism_1.3.4_x64-setup.exe",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.5/Prism_1.3.5_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v1.3.5",
+          "name": "v1.3.5",
+          "published_at": "2026-12-17T16:11:22Z",
+          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.3.5"
+        },
         {
           "tag": "v1.3.4",
           "name": "v1.3.4",
@@ -4214,12 +4220,6 @@
           "name": "v1.2.14",
           "published_at": "2026-12-01T15:43:02Z",
           "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.14"
-        },
-        {
-          "tag": "v1.2.13",
-          "name": "v1.2.13",
-          "published_at": "2026-11-30T19:31:19Z",
-          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.13"
         }
       ]
     },
