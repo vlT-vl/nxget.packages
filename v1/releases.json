@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T19:45:49.174Z",
+  "generated_at": "2026-12-18T00:39:03.124Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -121,6 +121,12 @@
       },
       "history": [
         {
+          "tag": "v0.14.0-rc.2",
+          "name": "Arke 0.14.0-rc.2",
+          "published_at": "2026-12-17T20:57:08Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.14.0-rc.2"
+        },
+        {
           "tag": "v0.14.0-rc.1",
           "name": "Arke 0.14.0-rc.1",
           "published_at": "2026-12-17T09:01:37Z",
@@ -173,12 +179,6 @@
           "name": "Arke 0.13.0-rc.2",
           "published_at": "2026-12-13T13:29:29Z",
           "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.13.0-rc.2"
-        },
-        {
-          "tag": "v0.13.0-rc.1",
-          "name": "Arke 0.13.0-rc.1",
-          "published_at": "2026-12-12T01:00:40Z",
-          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.13.0-rc.1"
         }
       ]
     },
@@ -674,13 +674,13 @@
       ]
     },
     "bitwarden": {
-      "tag": "desktop-v2026.11.1",
-      "published_at": "2026-12-10T22:52:09Z",
+      "tag": "desktop-v2026.11.2",
+      "published_at": "2026-12-17T21:42:55Z",
       "downloads": {
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-universal.dmg",
+              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-2026.11.2-universal.dmg",
               "format": "DMG"
             }
           }
@@ -688,7 +688,7 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-x86_64.AppImage",
+              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-2026.11.2-x86_64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -696,13 +696,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-Installer-2026.11.1.exe",
+              "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-Installer-2026.11.2.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "desktop-v2026.11.2",
+          "name": "Desktop v2026.11.2",
+          "published_at": "2026-12-17T21:42:55Z",
+          "url": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.2"
+        },
         {
           "tag": "desktop-v2026.11.1",
           "name": "Desktop v2026.11.1",
@@ -756,12 +762,6 @@
           "name": "Desktop v2026.9.1-beta.1",
           "published_at": "2026-09-30T13:03:05Z",
           "url": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.9.1-beta.1"
-        },
-        {
-          "tag": "desktop-v2026.9.0",
-          "name": "Desktop v2026.9.0",
-          "published_at": "2026-09-17T13:52:45Z",
-          "url": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.9.0"
         }
       ]
     },
@@ -2298,13 +2298,13 @@
       ]
     },
     "freeflow": {
-      "tag": "v1.3.1",
-      "published_at": "2026-10-09T07:43:25Z",
+      "tag": "v1.4.0",
+      "published_at": "2026-12-17T21:04:15Z",
       "downloads": {
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/zachlatta/freeflow/releases/download/v1.3.1/FreeFlow.dmg",
+              "url": "https://github.com/zachlatta/freeflow/releases/download/v1.4.0/FreeFlow.dmg",
               "format": "DMG"
             }
           }
@@ -2312,8 +2312,14 @@
       },
       "history": [
         {
+          "tag": "v1.4.0",
+          "name": "FreeFlow 1.4.0",
+          "published_at": "2026-12-17T21:04:15Z",
+          "url": "https://github.com/zachlatta/freeflow/releases/tag/v1.4.0"
+        },
+        {
           "tag": "dev",
-          "name": "FreeFlow Dev 1b5de0652346",
+          "name": "FreeFlow Dev 6cdf63ae0748",
           "published_at": "2026-04-30T09:55:39Z",
           "url": "https://github.com/zachlatta/freeflow/releases/tag/dev"
         },
@@ -2364,12 +2370,6 @@
           "name": "FreeFlow 0.3.2",
           "published_at": "2026-04-23T15:08:41Z",
           "url": "https://github.com/zachlatta/freeflow/releases/tag/v0.3.2"
-        },
-        {
-          "tag": "v0.3.1",
-          "name": "FreeFlow 0.3.1",
-          "published_at": "2026-04-23T13:35:59Z",
-          "url": "https://github.com/zachlatta/freeflow/releases/tag/v0.3.1"
         }
       ]
     },
