@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T00:39:03.124Z",
+  "generated_at": "2026-12-18T09:41:06.457Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -101,25 +101,31 @@
       ]
     },
     "arke": {
-      "tag": "v0.13.2",
-      "published_at": "2026-12-15T19:10:32Z",
+      "tag": "v0.14.0",
+      "published_at": "2026-12-18T07:07:02Z",
       "downloads": {
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-arm64-setup.exe",
+              "url": "https://github.com/Koimsurai/Arke/releases/download/v0.14.0/arke-0.14.0-arm64-setup.exe",
               "format": "EXE"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/Koimsurai/Arke/releases/download/v0.13.2/arke-0.13.2-setup.exe",
+              "url": "https://github.com/Koimsurai/Arke/releases/download/v0.14.0/arke-0.14.0-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.14.0",
+          "name": "Arke 0.14.0",
+          "published_at": "2026-12-18T07:07:02Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.14.0"
+        },
         {
           "tag": "v0.14.0-rc.2",
           "name": "Arke 0.14.0-rc.2",
@@ -173,12 +179,6 @@
           "name": "Arke 0.13.0-rc.3",
           "published_at": "2026-12-13T17:07:15Z",
           "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.13.0-rc.3"
-        },
-        {
-          "tag": "v0.13.0-rc.2",
-          "name": "Arke 0.13.0-rc.2",
-          "published_at": "2026-12-13T13:29:29Z",
-          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.13.0-rc.2"
         }
       ]
     },
@@ -379,6 +379,12 @@
       },
       "history": [
         {
+          "tag": "Audacity-4.1.0-beta-1",
+          "name": "Audacity 4.1.0 Beta 1",
+          "published_at": "2026-12-18T09:24:49Z",
+          "url": "https://github.com/audacity/audacity/releases/tag/Audacity-4.1.0-beta-1"
+        },
+        {
           "tag": "Audacity-4.0.2",
           "name": "Audacity 4.0.2",
           "published_at": "2026-11-02T10:01:34Z",
@@ -431,12 +437,6 @@
           "name": "Audacity 3.7.6",
           "published_at": "2025-12-04T18:24:15Z",
           "url": "https://github.com/audacity/audacity/releases/tag/Audacity-3.7.6"
-        },
-        {
-          "tag": "Audacity-4.0.0-alpha-2",
-          "name": "Audacity-4.0.0.alpha-2",
-          "published_at": "2025-11-03T11:42:02Z",
-          "url": "https://github.com/audacity/audacity/releases/tag/Audacity-4.0.0-alpha-2"
         }
       ]
     },
@@ -884,6 +884,12 @@
       },
       "history": [
         {
+          "tag": "v0.22.1-nightly.20261218.50194627600.1.g4a6cf5f5250d",
+          "name": "cadcraft Nightly v0.22.1-nightly.20261218.50194627600.1.g4a6cf5f5250d",
+          "published_at": "2026-12-18T01:52:52Z",
+          "url": "https://github.com/storytold/cadcraft/releases/tag/v0.22.1-nightly.20261218.50194627600.1.g4a6cf5f5250d"
+        },
+        {
           "tag": "v0.21.0-nightly.20261217.49943716393.1.g35b469e5bb25",
           "name": "cadcraft Nightly v0.21.0-nightly.20261217.49943716393.1.g35b469e5bb25",
           "published_at": "2026-12-17T01:50:34Z",
@@ -936,12 +942,6 @@
           "name": "cadcraft Nightly v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f",
           "published_at": "2026-12-10T02:01:02Z",
           "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0-nightly.20261210.48443761375.1.g0b6038459a7f"
-        },
-        {
-          "tag": "v0.21.0-nightly.20261209.48198970437.1.g6619368abd30",
-          "name": "cadcraft Nightly v0.21.0-nightly.20261209.48198970437.1.g6619368abd30",
-          "published_at": "2026-12-09T01:59:48Z",
-          "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0-nightly.20261209.48198970437.1.g6619368abd30"
         }
       ]
     },
@@ -1368,6 +1368,12 @@
       },
       "history": [
         {
+          "tag": "v0.20.0-nightly.20261218.50197768294.1.g06a698e8c9b3",
+          "name": "deckcraft Nightly v0.20.0-nightly.20261218.50197768294.1.g06a698e8c9b3",
+          "published_at": "2026-12-18T02:29:45Z",
+          "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261218.50197768294.1.g06a698e8c9b3"
+        },
+        {
           "tag": "v0.20.0-nightly.20261217.49947055937.1.g92476e1c4eb0",
           "name": "deckcraft Nightly v0.20.0-nightly.20261217.49947055937.1.g92476e1c4eb0",
           "published_at": "2026-12-17T02:37:35Z",
@@ -1420,12 +1426,6 @@
           "name": "deckcraft Nightly v0.20.0-nightly.20261205.47458753541.1.g078493b2ad78",
           "published_at": "2026-12-05T01:53:25Z",
           "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261205.47458753541.1.g078493b2ad78"
-        },
-        {
-          "tag": "v0.20.0-nightly.20261204.47243404934.1.gc405f4005f61",
-          "name": "deckcraft Nightly v0.20.0-nightly.20261204.47243404934.1.gc405f4005f61",
-          "published_at": "2026-12-04T02:25:51Z",
-          "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261204.47243404934.1.gc405f4005f61"
         }
       ]
     },
@@ -1471,6 +1471,12 @@
         }
       },
       "history": [
+        {
+          "tag": "v0.22.0-nightly.20261218.50202687044.1.g017baaa827ee",
+          "name": "designcraft Nightly v0.22.0-nightly.20261218.50202687044.1.g017baaa827ee",
+          "published_at": "2026-12-18T03:08:10Z",
+          "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261218.50202687044.1.g017baaa827ee"
+        },
         {
           "tag": "v0.22.0-nightly.20261217.49952282902.1.g76128787e839",
           "name": "designcraft Nightly v0.22.0-nightly.20261217.49952282902.1.g76128787e839",
@@ -1524,12 +1530,6 @@
           "name": "designcraft Nightly v0.22.0-nightly.20261207.47730457637.1.g4a5e9218db50",
           "published_at": "2026-12-07T02:36:23Z",
           "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261207.47730457637.1.g4a5e9218db50"
-        },
-        {
-          "tag": "v0.22.0-nightly.20261206.47594149780.1.g48f8430dcdd0",
-          "name": "designcraft Nightly v0.22.0-nightly.20261206.47594149780.1.g48f8430dcdd0",
-          "published_at": "2026-12-06T02:27:01Z",
-          "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261206.47594149780.1.g48f8430dcdd0"
         }
       ]
     },
@@ -1750,6 +1750,12 @@
       },
       "history": [
         {
+          "tag": "v0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea",
+          "name": "effectcraft Nightly v0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea",
+          "published_at": "2026-12-18T03:36:48Z",
+          "url": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea"
+        },
+        {
           "tag": "v0.26.0-nightly.20261217.49955712304.1.g4f9764be527c",
           "name": "effectcraft Nightly v0.26.0-nightly.20261217.49955712304.1.g4f9764be527c",
           "published_at": "2026-12-17T04:14:43Z",
@@ -1802,12 +1808,6 @@
           "name": "effectcraft Nightly v0.26.0-nightly.20261209.48209686897.1.g431d3f0e8d1b",
           "published_at": "2026-12-09T03:37:49Z",
           "url": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0-nightly.20261209.48209686897.1.g431d3f0e8d1b"
-        },
-        {
-          "tag": "v0.26.0-nightly.20261208.47967463046.1.g661bb73e7492",
-          "name": "effectcraft Nightly v0.26.0-nightly.20261208.47967463046.1.g661bb73e7492",
-          "published_at": "2026-12-08T02:57:16Z",
-          "url": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0-nightly.20261208.47967463046.1.g661bb73e7492"
         }
       ]
     },
@@ -2160,6 +2160,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.1-nightly.20261218.50214411083.1.gcc68f986edf7",
+          "name": "filmcraft Nightly v0.21.1-nightly.20261218.50214411083.1.gcc68f986edf7",
+          "published_at": "2026-12-18T04:43:45Z",
+          "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1-nightly.20261218.50214411083.1.gcc68f986edf7"
+        },
+        {
           "tag": "v0.21.1-nightly.20261217.49964665365.1.g7e11b76f2d68",
           "name": "filmcraft Nightly v0.21.1-nightly.20261217.49964665365.1.g7e11b76f2d68",
           "published_at": "2026-12-17T04:49:18Z",
@@ -2212,12 +2218,6 @@
           "name": "filmcraft Nightly v0.21.0-nightly.20261205.47471294200.1.gd69e50cb1d29",
           "published_at": "2026-12-05T03:59:07Z",
           "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0-nightly.20261205.47471294200.1.gd69e50cb1d29"
-        },
-        {
-          "tag": "v0.21.0-nightly.20261204.47256696636.1.g98d72eb35e57",
-          "name": "filmcraft Nightly v0.21.0-nightly.20261204.47256696636.1.g98d72eb35e57",
-          "published_at": "2026-12-04T03:54:58Z",
-          "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0-nightly.20261204.47256696636.1.g98d72eb35e57"
         }
       ]
     },
@@ -3248,19 +3248,25 @@
       ]
     },
     "muelle": {
-      "tag": "v0.1.42",
-      "published_at": "2026-12-17T17:11:54Z",
+      "tag": "v0.1.43",
+      "published_at": "2026-12-18T01:48:32Z",
       "downloads": {
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.42/Muelle_0.1.42_x64-setup.exe",
+              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.43/Muelle_0.1.43_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.1.43",
+          "name": "Muelle v0.1.43",
+          "published_at": "2026-12-18T01:48:32Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.43"
+        },
         {
           "tag": "v0.1.42",
           "name": "Muelle v0.1.42",
@@ -3314,12 +3320,6 @@
           "name": "Muelle v0.1.33",
           "published_at": "2026-12-08T11:53:32Z",
           "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.33"
-        },
-        {
-          "tag": "v0.1.32",
-          "name": "Muelle v0.1.32",
-          "published_at": "2026-12-06T17:22:46Z",
-          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.32"
         }
       ]
     },
@@ -4126,19 +4126,19 @@
       ]
     },
     "prism": {
-      "tag": "v1.3.5",
-      "published_at": "2026-12-17T16:11:22Z",
+      "tag": "v1.4.0",
+      "published_at": "2026-12-18T01:22:11Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.5/Prism_1.3.5_aarch64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.0/Prism_1.4.0_aarch64.dmg",
               "format": "DMG"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.5/Prism_1.3.5_x64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.0/Prism_1.4.0_x64.dmg",
               "format": "DMG"
             }
           }
@@ -4146,7 +4146,7 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.5/Prism_1.3.5_amd64.AppImage",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.0/Prism_1.4.0_amd64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -4154,13 +4154,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.3.5/Prism_1.3.5_x64-setup.exe",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.0/Prism_1.4.0_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v1.4.0",
+          "name": "v1.4.0",
+          "published_at": "2026-12-18T01:22:11Z",
+          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.4.0"
+        },
         {
           "tag": "v1.3.5",
           "name": "v1.3.5",
@@ -4214,12 +4220,6 @@
           "name": "v1.2.15",
           "published_at": "2026-12-02T10:09:46Z",
           "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.15"
-        },
-        {
-          "tag": "v1.2.14",
-          "name": "v1.2.14",
-          "published_at": "2026-12-01T15:43:02Z",
-          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.14"
         }
       ]
     },
@@ -4806,19 +4806,19 @@
       ]
     },
     "rscode": {
-      "tag": "v1.151.0.3",
-      "published_at": "2026-12-17T01:18:37Z",
+      "tag": "v1.151.0.4",
+      "published_at": "2026-12-18T08:44:59Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.3/RSCode-1.151.0.3-darwin-arm64.zip",
+              "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.4/RSCode-1.151.0.4-darwin-arm64.zip",
               "format": "ZIP"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.3/RSCode-1.151.0.3-darwin-x64.zip",
+              "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.4/RSCode-1.151.0.4-darwin-x64.zip",
               "format": "ZIP"
             }
           }
@@ -4826,33 +4826,33 @@
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.3/RSCode-1.151.0.3-linux-arm64.AppImage",
+              "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.4/RSCode-1.151.0.4-linux-arm64.AppImage",
               "format": "APPIMAGE"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.3/RSCode-1.151.0.3-linux-x64.AppImage",
+              "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.4/RSCode-1.151.0.4-linux-x64.AppImage",
               "format": "APPIMAGE"
             }
           }
         },
         "windows": {
-          "arm64": {
-            "default": {
-              "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.3/RSCodeUserSetup-arm64-1.151.0.3.exe",
-              "format": "EXE"
-            }
-          },
           "x64": {
             "default": {
-              "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.3/RSCodeUserSetup-x64-1.151.0.3.exe",
+              "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.4/RSCodeUserSetup-x64-1.151.0.4.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v1.151.0.4",
+          "name": "RSCode 1.151.0.4",
+          "published_at": "2026-12-18T08:44:59Z",
+          "url": "https://github.com/rokartur/rscode/releases/tag/v1.151.0.4"
+        },
         {
           "tag": "v1.151.0.3",
           "name": "RSCode 1.151.0.3",
@@ -4906,12 +4906,6 @@
           "name": "RSCode 1.148.0-insider",
           "published_at": "2026-12-01T14:51:23Z",
           "url": "https://github.com/rokartur/rscode/releases/tag/v1.148.0-insider"
-        },
-        {
-          "tag": "v1.147.0-insider",
-          "name": "RSCode 1.147.0-insider",
-          "published_at": "2026-12-01T10:41:37Z",
-          "url": "https://github.com/rokartur/rscode/releases/tag/v1.147.0-insider"
         }
       ]
     },
@@ -4951,6 +4945,12 @@
         }
       },
       "history": [
+        {
+          "tag": "v0.11.0-nightly.202612180829",
+          "name": "v0.11.0-nightly.202612180829",
+          "published_at": "2026-12-18T08:57:49Z",
+          "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.11.0-nightly.202612180829"
+        },
         {
           "tag": "v0.11.0-nightly.202612170836",
           "name": "v0.11.0-nightly.202612170836",
@@ -5004,12 +5004,6 @@
           "name": "v0.9.0-nightly.202612121702",
           "published_at": "2026-12-12T17:35:55Z",
           "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.9.0-nightly.202612121702"
-        },
-        {
-          "tag": "v0.9.0-nightly.202612111823",
-          "name": "v0.9.0-nightly.202612111823",
-          "published_at": "2026-12-11T18:51:56Z",
-          "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.9.0-nightly.202612111823"
         }
       ]
     },
@@ -5140,6 +5134,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.0-nightly.20261218.50233031897.1.g3eb1734f112c",
+          "name": "soundcraft Nightly v0.21.0-nightly.20261218.50233031897.1.g3eb1734f112c",
+          "published_at": "2026-12-18T06:26:37Z",
+          "url": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0-nightly.20261218.50233031897.1.g3eb1734f112c"
+        },
+        {
           "tag": "v0.21.0-nightly.20261217.49984515993.1.gab5ca5ded674",
           "name": "soundcraft Nightly v0.21.0-nightly.20261217.49984515993.1.gab5ca5ded674",
           "published_at": "2026-12-17T06:34:27Z",
@@ -5192,12 +5192,6 @@
           "name": "soundcraft Nightly v0.21.0-nightly.20261209.48237271919.1.g7e661a9df954",
           "published_at": "2026-12-09T06:28:03Z",
           "url": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0-nightly.20261209.48237271919.1.g7e661a9df954"
-        },
-        {
-          "tag": "v0.21.0-nightly.20261207.47757270577.1.gbaaa1e087443",
-          "name": "soundcraft Nightly v0.21.0-nightly.20261207.47757270577.1.gbaaa1e087443",
-          "published_at": "2026-12-07T06:07:49Z",
-          "url": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0-nightly.20261207.47757270577.1.gbaaa1e087443"
         }
       ]
     },
@@ -5932,6 +5926,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.0-nightly.20261218.50244714369.1.g7ba58e890c8d",
+          "name": "wordcraft Nightly v0.21.0-nightly.20261218.50244714369.1.g7ba58e890c8d",
+          "published_at": "2026-12-18T09:01:25Z",
+          "url": "https://github.com/storytold/wordcraft/releases/tag/v0.21.0-nightly.20261218.50244714369.1.g7ba58e890c8d"
+        },
+        {
           "tag": "v0.21.0-nightly.20261217.49997004886.1.g0d2bc699200f",
           "name": "wordcraft Nightly v0.21.0-nightly.20261217.49997004886.1.g0d2bc699200f",
           "published_at": "2026-12-17T08:50:24Z",
@@ -5984,12 +5984,6 @@
           "name": "wordcraft Nightly v0.20.2-nightly.20261209.48248825662.1.g87fd45ab8567",
           "published_at": "2026-12-09T08:56:21Z",
           "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.2-nightly.20261209.48248825662.1.g87fd45ab8567"
-        },
-        {
-          "tag": "v0.20.2-nightly.20261208.48007134434.1.gaa83049afa63",
-          "name": "wordcraft Nightly v0.20.2-nightly.20261208.48007134434.1.gaa83049afa63",
-          "published_at": "2026-12-08T14:19:30Z",
-          "url": "https://github.com/storytold/wordcraft/releases/tag/v0.20.2-nightly.20261208.48007134434.1.gaa83049afa63"
         }
       ]
     },
