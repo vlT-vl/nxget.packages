@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T17:43:58.756Z",
+  "generated_at": "2026-12-18T22:01:57.550Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -183,13 +183,13 @@
       ]
     },
     "atlas": {
-      "tag": "v0.3.0",
-      "published_at": "2026-12-12T20:13:53Z",
+      "tag": "v0.3.1",
+      "published_at": "2026-12-18T19:11:16Z",
       "downloads": {
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/neondeex/atlas-filemanager/releases/download/v0.3.0/Atlas-0.3.0-x86_64.AppImage",
+              "url": "https://github.com/neondeex/atlas-filemanager/releases/download/v0.3.1/Atlas-0.3.1-x86_64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -197,13 +197,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/neondeex/atlas-filemanager/releases/download/v0.3.0/AtlasSetup-0.3.0.exe",
+              "url": "https://github.com/neondeex/atlas-filemanager/releases/download/v0.3.1/AtlasSetup-0.3.1.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.3.1",
+          "name": "Atlas 0.3.1",
+          "published_at": "2026-12-18T19:11:16Z",
+          "url": "https://github.com/neondeex/atlas-filemanager/releases/tag/v0.3.1"
+        },
         {
           "tag": "v0.3.0",
           "name": "Atlas 0.3.0",
@@ -946,19 +952,19 @@
       ]
     },
     "claude-code": {
-      "tag": "v2.1.352",
-      "published_at": "2026-12-17T18:35:15Z",
+      "tag": "v2.1.353",
+      "published_at": "2026-12-18T20:34:55Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-darwin-arm64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.353/claude-darwin-arm64.tar.gz",
               "format": "TARGZ"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-darwin-x64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.353/claude-darwin-x64.tar.gz",
               "format": "TARGZ"
             }
           }
@@ -966,13 +972,13 @@
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-linux-arm64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.353/claude-linux-arm64.tar.gz",
               "format": "TARGZ"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-linux-x64.tar.gz",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.353/claude-linux-x64.tar.gz",
               "format": "TARGZ"
             }
           }
@@ -980,19 +986,25 @@
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-win32-arm64.zip",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.353/claude-win32-arm64.zip",
               "format": "ZIP"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-win32-x64.zip",
+              "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.353/claude-win32-x64.zip",
               "format": "ZIP"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v2.1.353",
+          "name": "v2.1.353",
+          "published_at": "2026-12-18T20:34:55Z",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+        },
         {
           "tag": "v2.1.352",
           "name": "v2.1.352",
@@ -1046,12 +1058,6 @@
           "name": "v2.1.341",
           "published_at": "2026-12-09T20:25:55Z",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
-        },
-        {
-          "tag": "v2.1.340",
-          "name": "v2.1.340",
-          "published_at": "2026-12-08T22:05:51Z",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
         }
       ]
     },
