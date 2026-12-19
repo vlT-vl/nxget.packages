@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T17:11:15.553Z",
+  "generated_at": "2026-12-19T21:22:50.956Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -4014,6 +4014,12 @@
       },
       "history": [
         {
+          "tag": "v0.25.1-beta.1",
+          "name": "v0.25.1-beta.1",
+          "published_at": "2026-12-19T19:41:56Z",
+          "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.1-beta.1"
+        },
+        {
           "tag": "v0.25.0",
           "name": "v0.25.0",
           "published_at": "2026-12-19T09:11:13Z",
@@ -4066,12 +4072,6 @@
           "name": "v0.24.0-beta.7",
           "published_at": "2026-11-29T19:34:37Z",
           "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.7"
-        },
-        {
-          "tag": "v0.24.0-beta.6",
-          "name": "v0.24.0-beta.6",
-          "published_at": "2026-11-27T16:43:43Z",
-          "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.6"
         }
       ]
     },
