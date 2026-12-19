@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T22:01:57.550Z",
+  "generated_at": "2026-12-19T05:17:28.328Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -1374,6 +1374,12 @@
       },
       "history": [
         {
+          "tag": "v0.20.0-nightly.20261219.50422532092.1.g120de2810902",
+          "name": "deckcraft Nightly v0.20.0-nightly.20261219.50422532092.1.g120de2810902",
+          "published_at": "2026-12-19T02:40:25Z",
+          "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261219.50422532092.1.g120de2810902"
+        },
+        {
           "tag": "v0.20.0-nightly.20261218.50197768294.1.g06a698e8c9b3",
           "name": "deckcraft Nightly v0.20.0-nightly.20261218.50197768294.1.g06a698e8c9b3",
           "published_at": "2026-12-18T02:29:45Z",
@@ -1426,12 +1432,6 @@
           "name": "deckcraft Nightly v0.20.0-nightly.20261206.47591050947.1.g053061d820d1",
           "published_at": "2026-12-06T01:50:52Z",
           "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1"
-        },
-        {
-          "tag": "v0.20.0-nightly.20261205.47458753541.1.g078493b2ad78",
-          "name": "deckcraft Nightly v0.20.0-nightly.20261205.47458753541.1.g078493b2ad78",
-          "published_at": "2026-12-05T01:53:25Z",
-          "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261205.47458753541.1.g078493b2ad78"
         }
       ]
     },
@@ -3254,19 +3254,25 @@
       ]
     },
     "muelle": {
-      "tag": "v0.1.43",
-      "published_at": "2026-12-18T01:48:32Z",
+      "tag": "v0.1.44",
+      "published_at": "2026-12-19T04:09:42Z",
       "downloads": {
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.43/Muelle_0.1.43_x64-setup.exe",
+              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.44/Muelle_0.1.44_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.1.44",
+          "name": "Muelle v0.1.44",
+          "published_at": "2026-12-19T04:09:42Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.44"
+        },
         {
           "tag": "v0.1.43",
           "name": "Muelle v0.1.43",
@@ -3320,12 +3326,6 @@
           "name": "Muelle v0.1.34",
           "published_at": "2026-12-08T19:00:39Z",
           "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.34"
-        },
-        {
-          "tag": "v0.1.33",
-          "name": "Muelle v0.1.33",
-          "published_at": "2026-12-08T11:53:32Z",
-          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.33"
         }
       ]
     },
@@ -4334,19 +4334,25 @@
       ]
     },
     "purge-app": {
-      "tag": "v1.21.1",
-      "published_at": "2026-12-07T20:01:12Z",
+      "tag": "v1.22.0",
+      "published_at": "2026-12-18T22:07:54Z",
       "downloads": {
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/jithin-sabu/purge-app/releases/download/v1.21.1/Purgev1.21.1.dmg",
+              "url": "https://github.com/jithin-sabu/purge-app/releases/download/v1.22.0/Purgev1.22.0.dmg",
               "format": "DMG"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v1.22.0",
+          "name": "Purge v1.22.0",
+          "published_at": "2026-12-18T22:07:54Z",
+          "url": "https://github.com/jithin-sabu/purge-app/releases/tag/v1.22.0"
+        },
         {
           "tag": "v1.21.1",
           "name": "Purge v1.21.1",
@@ -4400,12 +4406,6 @@
           "name": "Purge v1.15.0",
           "published_at": "2026-11-12T01:03:12Z",
           "url": "https://github.com/jithin-sabu/purge-app/releases/tag/v1.15.0"
-        },
-        {
-          "tag": "v1.14.1",
-          "name": "Purge v1.14.1",
-          "published_at": "2026-11-08T00:19:34Z",
-          "url": "https://github.com/jithin-sabu/purge-app/releases/tag/v1.14.1"
         }
       ]
     },
@@ -4916,13 +4916,13 @@
       ]
     },
     "rusty-teams": {
-      "tag": "v0.10.1",
-      "published_at": "2026-12-16T08:28:43Z",
+      "tag": "v0.11.0",
+      "published_at": "2026-12-18T22:43:47Z",
       "downloads": {
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.10.1/rusty-teams-0.10.1-linux-x86_64.AppImage",
+              "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.11.0/rusty-teams-0.11.0-linux-x86_64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -4930,7 +4930,7 @@
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.10.1/rusty-teams-0.10.1-macos-arm64.zip",
+              "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.11.0/rusty-teams-0.11.0-macos-arm64.zip",
               "format": "ZIP"
             }
           }
@@ -4938,19 +4938,25 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.10.1/rusty-teams-0.10.1-windows-amd64.exe",
+              "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.11.0/rusty-teams-0.11.0-windows-amd64.exe",
               "format": "EXE"
             }
           },
           "arm64": {
             "default": {
-              "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.10.1/rusty-teams-0.10.1-windows-arm64.exe",
+              "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.11.0/rusty-teams-0.11.0-windows-arm64.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.11.0",
+          "name": "v0.11.0",
+          "published_at": "2026-12-18T22:43:47Z",
+          "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.11.0"
+        },
         {
           "tag": "v0.11.0-nightly.202612180829",
           "name": "v0.11.0-nightly.202612180829",
@@ -5004,12 +5010,6 @@
           "name": "v0.9.0-nightly.202612131613",
           "published_at": "2026-12-13T16:47:16Z",
           "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.9.0-nightly.202612131613"
-        },
-        {
-          "tag": "v0.9.0-nightly.202612121702",
-          "name": "v0.9.0-nightly.202612121702",
-          "published_at": "2026-12-12T17:35:55Z",
-          "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.9.0-nightly.202612121702"
         }
       ]
     },
