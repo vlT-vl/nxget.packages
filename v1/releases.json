@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T05:07:12.624Z",
+  "generated_at": "2026-12-20T12:24:14.523Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -101,25 +101,37 @@
       ]
     },
     "arke": {
-      "tag": "v0.14.0",
-      "published_at": "2026-12-18T07:07:02Z",
+      "tag": "v0.14.1",
+      "published_at": "2026-12-20T09:38:19Z",
       "downloads": {
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/Koimsurai/Arke/releases/download/v0.14.0/arke-0.14.0-arm64-setup.exe",
+              "url": "https://github.com/Koimsurai/Arke/releases/download/v0.14.1/arke-0.14.1-arm64-setup.exe",
               "format": "EXE"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/Koimsurai/Arke/releases/download/v0.14.0/arke-0.14.0-setup.exe",
+              "url": "https://github.com/Koimsurai/Arke/releases/download/v0.14.1/arke-0.14.1-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.14.1",
+          "name": "Arke 0.14.1",
+          "published_at": "2026-12-20T09:38:19Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.14.1"
+        },
+        {
+          "tag": "v0.14.1-rc.2",
+          "name": "Arke 0.14.1-rc.2",
+          "published_at": "2026-12-20T08:04:45Z",
+          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.14.1-rc.2"
+        },
         {
           "tag": "v0.14.1-rc.1",
           "name": "Arke 0.14.1-rc.1",
@@ -167,18 +179,6 @@
           "name": "Arke 0.13.1",
           "published_at": "2026-12-15T04:30:48Z",
           "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.13.1"
-        },
-        {
-          "tag": "v0.13.1-rc.1",
-          "name": "Arke 0.13.1-rc.1",
-          "published_at": "2026-12-15T03:57:24Z",
-          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.13.1-rc.1"
-        },
-        {
-          "tag": "v0.13.0",
-          "name": "Arke 0.13.0",
-          "published_at": "2026-12-14T03:06:32Z",
-          "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.13.0"
         }
       ]
     },
@@ -4132,19 +4132,19 @@
       ]
     },
     "prism": {
-      "tag": "v1.4.1",
-      "published_at": "2026-12-18T16:40:08Z",
+      "tag": "v1.4.2",
+      "published_at": "2026-12-20T11:40:33Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.1/Prism_1.4.1_aarch64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.2/Prism_1.4.2_aarch64.dmg",
               "format": "DMG"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.1/Prism_1.4.1_x64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.2/Prism_1.4.2_x64.dmg",
               "format": "DMG"
             }
           }
@@ -4152,7 +4152,7 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.1/Prism_1.4.1_amd64.AppImage",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.2/Prism_1.4.2_amd64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -4160,13 +4160,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.1/Prism_1.4.1_x64-setup.exe",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.2/Prism_1.4.2_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v1.4.2",
+          "name": "v1.4.2",
+          "published_at": "2026-12-20T11:40:33Z",
+          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.4.2"
+        },
         {
           "tag": "v1.4.1",
           "name": "v1.4.1",
@@ -4220,12 +4226,6 @@
           "name": "v1.2.17",
           "published_at": "2026-12-02T13:27:43Z",
           "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.17"
-        },
-        {
-          "tag": "v1.2.16",
-          "name": "v1.2.16",
-          "published_at": "2026-12-02T11:22:45Z",
-          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.2.16"
         }
       ]
     },
@@ -5932,6 +5932,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.0-nightly.20261220.50594162255.1.g7e1da8bae68c",
+          "name": "wordcraft Nightly v0.21.0-nightly.20261220.50594162255.1.g7e1da8bae68c",
+          "published_at": "2026-12-20T08:56:18Z",
+          "url": "https://github.com/storytold/wordcraft/releases/tag/v0.21.0-nightly.20261220.50594162255.1.g7e1da8bae68c"
+        },
+        {
           "tag": "v0.21.0-nightly.20261219.50457510525.1.ge3d2a3428217",
           "name": "wordcraft Nightly v0.21.0-nightly.20261219.50457510525.1.ge3d2a3428217",
           "published_at": "2026-12-19T08:58:30Z",
@@ -5984,23 +5990,17 @@
           "name": "WordCraft v0.21.0",
           "published_at": "2026-12-09T14:37:43Z",
           "url": "https://github.com/storytold/wordcraft/releases/tag/v0.21.0"
-        },
-        {
-          "tag": "v0.21.0-nightly.20261210.48492548675.1.gebefe3d4831e",
-          "name": "wordcraft Nightly v0.21.0-nightly.20261210.48492548675.1.gebefe3d4831e",
-          "published_at": "2026-12-10T08:56:15Z",
-          "url": "https://github.com/storytold/wordcraft/releases/tag/v0.21.0-nightly.20261210.48492548675.1.gebefe3d4831e"
         }
       ]
     },
     "yogurt": {
-      "tag": "v0.3.122",
-      "published_at": "2026-12-17T05:45:08Z",
+      "tag": "v0.3.123",
+      "published_at": "2026-12-20T09:05:04Z",
       "downloads": {
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.122/Yogurt-linux-x86_64-setup.AppImage",
+              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.123/Yogurt-linux-x86_64-setup.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -6008,7 +6008,7 @@
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.122/Yogurt-mac-arm64.dmg",
+              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.123/Yogurt-mac-arm64.dmg",
               "format": "DMG"
             }
           }
@@ -6016,13 +6016,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.122/Yogurt-windows-x64-setup.exe",
+              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.123/Yogurt-windows-x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.3.123",
+          "name": "Yogurt 0.3.123",
+          "published_at": "2026-12-20T09:05:04Z",
+          "url": "https://github.com/FrigadeHQ/yogurt/releases/tag/v0.3.123"
+        },
         {
           "tag": "v0.3.122",
           "name": "Yogurt 0.3.122",
@@ -6076,12 +6082,6 @@
           "name": "Yogurt 0.3.113",
           "published_at": "2026-12-08T04:03:18Z",
           "url": "https://github.com/FrigadeHQ/yogurt/releases/tag/v0.3.113"
-        },
-        {
-          "tag": "v0.3.112",
-          "name": "Yogurt 0.3.112",
-          "published_at": "2026-12-07T09:30:58Z",
-          "url": "https://github.com/FrigadeHQ/yogurt/releases/tag/v0.3.112"
         }
       ]
     },
