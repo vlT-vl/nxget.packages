@@ -35,12 +35,12 @@ assets:
     arch: x64
     format: MSI
     url: https://dl.google.com/chrome/install/googlechromestandaloneenterprise64.msi
-    version: '160.0.8195.19'
+    version: '160.0.8195.45'
   - platform: windows
     arch: arm64
     format: MSI
     url: https://dl.google.com/chrome/install/googlechromestandaloneenterprise_arm64.msi
-    version: '160.0.8195.19'
+    version: '160.0.8195.45'
   - platform: macos
     arch: universal
     format: DMG
@@ -49,10 +49,10 @@ assets:
   - platform: linux
     arch: x64
     format: DEB
-    url: https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_159.0.8154.58-1_amd64.deb
-    version: '159.0.8154.58'
+    url: https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_159.0.8154.112-1_amd64.deb
+    version: '159.0.8154.112'
   - platform: linux
     arch: arm64
     format: DEB
-    url: https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_159.0.8154.58-1_arm64.deb
-    version: '159.0.8154.58'
+    url: https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_159.0.8154.112-1_arm64.deb
+    version: '159.0.8154.112'

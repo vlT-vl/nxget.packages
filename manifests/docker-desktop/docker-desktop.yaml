@@ -29,29 +29,29 @@ screenshots:
   - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/docker-desktop/screenshots/1.webp
   - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/docker-desktop/screenshots/2.webp
   - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/docker-desktop/screenshots/3.webp
-version: '4.102.0'
+version: '4.103.0'
 assets:
   - platform: windows
     arch: x64
     format: EXE
-    url: https://desktop.docker.com/win/main/amd64/247973/Docker%20Desktop%20Installer.exe
+    url: https://desktop.docker.com/win/main/amd64/249122/Docker%20Desktop%20Installer.exe
   - platform: windows
     arch: arm64
     format: EXE
-    url: https://desktop.docker.com/win/main/arm64/247973/Docker%20Desktop%20Installer.exe
+    url: https://desktop.docker.com/win/main/arm64/249122/Docker%20Desktop%20Installer.exe
   - platform: macos
     arch: arm64
     format: DMG
-    url: https://desktop.docker.com/mac/main/arm64/247973/Docker.dmg
+    url: https://desktop.docker.com/mac/main/arm64/249122/Docker.dmg
   - platform: macos
     arch: x64
     format: DMG
-    url: https://desktop.docker.com/mac/main/amd64/247973/Docker.dmg
+    url: https://desktop.docker.com/mac/main/amd64/249122/Docker.dmg
   - platform: linux
     arch: x64
     format: DEB
-    url: https://desktop.docker.com/linux/main/amd64/247973/docker-desktop-amd64.deb
+    url: https://desktop.docker.com/linux/main/amd64/249122/docker-desktop-amd64.deb
   - platform: linux
     arch: arm64
     format: DEB
-    url: https://desktop.docker.com/linux/main/arm64/247973/docker-desktop-arm64.deb
+    url: https://desktop.docker.com/linux/main/arm64/249122/docker-desktop-arm64.deb

@@ -31,7 +31,7 @@ screenshots:
   - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/affinity/screenshots/2.webp
   - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/affinity/screenshots/3.webp
   - https://raw.githubusercontent.com/vlT-vl/nxget.packages/api/manifests/affinity/screenshots/4.webp
-version: '3.3.3.5004'
+version: '3.3.4.5118'
 assets:
   - platform: windows
     arch: x64
@@ -44,4 +44,4 @@ assets:
   - platform: macos
     arch: universal
     format: ZIP
-    url: https://affinity-update.s3.amazonaws.com/mac2/retail/Affinity%20Affinity%20Store%205004.zip
+    url: https://affinity-update.s3.amazonaws.com/mac2/retail/Affinity%20Affinity%20Store%205118.zip
