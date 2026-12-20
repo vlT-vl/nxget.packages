@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T21:22:50.956Z",
+  "generated_at": "2026-12-20T05:07:12.624Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -1374,6 +1374,12 @@
       },
       "history": [
         {
+          "tag": "v0.20.0-nightly.20261220.50562688753.1.g68caaba78566",
+          "name": "deckcraft Nightly v0.20.0-nightly.20261220.50562688753.1.g68caaba78566",
+          "published_at": "2026-12-20T02:23:14Z",
+          "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261220.50562688753.1.g68caaba78566"
+        },
+        {
           "tag": "v0.20.0-nightly.20261219.50422532092.1.g120de2810902",
           "name": "deckcraft Nightly v0.20.0-nightly.20261219.50422532092.1.g120de2810902",
           "published_at": "2026-12-19T02:40:25Z",
@@ -1426,29 +1432,23 @@
           "name": "deckcraft Nightly v0.20.0-nightly.20261208.47959311466.1.g680f2bb980a4",
           "published_at": "2026-12-08T01:58:20Z",
           "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261208.47959311466.1.g680f2bb980a4"
-        },
-        {
-          "tag": "v0.20.0-nightly.20261206.47591050947.1.g053061d820d1",
-          "name": "deckcraft Nightly v0.20.0-nightly.20261206.47591050947.1.g053061d820d1",
-          "published_at": "2026-12-06T01:50:52Z",
-          "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261206.47591050947.1.g053061d820d1"
         }
       ]
     },
     "designcraft": {
-      "tag": "v0.22.0",
-      "published_at": "2026-11-28T21:18:29Z",
+      "tag": "v0.23.0",
+      "published_at": "2026-12-20T02:06:11Z",
       "downloads": {
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage",
+              "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-linux-aarch64.AppImage",
               "format": "APPIMAGE"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage",
+              "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-linux-x86_64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -1456,7 +1456,7 @@
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg",
+              "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-macos-universal.dmg",
               "format": "DMG"
             }
           }
@@ -1464,19 +1464,25 @@
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-arm64.msi",
+              "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-windows-arm64.msi",
               "format": "MSI"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64.msi",
+              "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-windows-x64.msi",
               "format": "MSI"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.23.0",
+          "name": "DesignCraft v0.23.0",
+          "published_at": "2026-12-20T02:06:11Z",
+          "url": "https://github.com/storytold/designcraft/releases/tag/v0.23.0"
+        },
         {
           "tag": "v0.22.0-nightly.20261218.50202687044.1.g017baaa827ee",
           "name": "designcraft Nightly v0.22.0-nightly.20261218.50202687044.1.g017baaa827ee",
@@ -1530,12 +1536,6 @@
           "name": "designcraft Nightly v0.22.0-nightly.20261208.47964354764.1.g7c24d9ee3d40",
           "published_at": "2026-12-08T02:34:41Z",
           "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261208.47964354764.1.g7c24d9ee3d40"
-        },
-        {
-          "tag": "v0.22.0-nightly.20261207.47730457637.1.g4a5e9218db50",
-          "name": "designcraft Nightly v0.22.0-nightly.20261207.47730457637.1.g4a5e9218db50",
-          "published_at": "2026-12-07T02:36:23Z",
-          "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261207.47730457637.1.g4a5e9218db50"
         }
       ]
     },
@@ -2166,6 +2166,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.1-nightly.20261220.50573740178.1.gc4e987c11c3b",
+          "name": "filmcraft Nightly v0.21.1-nightly.20261220.50573740178.1.gc4e987c11c3b",
+          "published_at": "2026-12-20T04:57:06Z",
+          "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1-nightly.20261220.50573740178.1.gc4e987c11c3b"
+        },
+        {
           "tag": "v0.21.1-nightly.20261219.50435432980.1.g202fd7dbe1f4",
           "name": "filmcraft Nightly v0.21.1-nightly.20261219.50435432980.1.g202fd7dbe1f4",
           "published_at": "2026-12-19T06:21:25Z",
@@ -2218,12 +2224,6 @@
           "name": "FilmCraft v0.21.1",
           "published_at": "2026-12-07T05:12:12Z",
           "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1"
-        },
-        {
-          "tag": "v0.21.0-nightly.20261207.47740189828.1.gded130a71dad",
-          "name": "filmcraft Nightly v0.21.0-nightly.20261207.47740189828.1.gded130a71dad",
-          "published_at": "2026-12-07T03:55:15Z",
-          "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0-nightly.20261207.47740189828.1.gded130a71dad"
         }
       ]
     },
@@ -3254,19 +3254,25 @@
       ]
     },
     "muelle": {
-      "tag": "v0.1.44",
-      "published_at": "2026-12-19T04:09:42Z",
+      "tag": "v0.1.46",
+      "published_at": "2026-12-20T00:28:39Z",
       "downloads": {
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.44/Muelle_0.1.44_x64-setup.exe",
+              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.46/Muelle_0.1.46_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.1.46",
+          "name": "Muelle v0.1.46",
+          "published_at": "2026-12-20T00:28:39Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.46"
+        },
         {
           "tag": "v0.1.44",
           "name": "Muelle v0.1.44",
@@ -3320,12 +3326,6 @@
           "name": "Muelle v0.1.35",
           "published_at": "2026-12-10T03:05:16Z",
           "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.35"
-        },
-        {
-          "tag": "v0.1.34",
-          "name": "Muelle v0.1.34",
-          "published_at": "2026-12-08T19:00:39Z",
-          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.34"
         }
       ]
     },
