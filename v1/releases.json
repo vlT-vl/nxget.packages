@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T19:22:41.606Z",
+  "generated_at": "2026-12-23T01:25:52.813Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -3254,19 +3254,25 @@
       ]
     },
     "muelle": {
-      "tag": "v0.1.48",
-      "published_at": "2026-12-22T05:18:45Z",
+      "tag": "v0.1.49",
+      "published_at": "2026-12-23T00:38:49Z",
       "downloads": {
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.48/Muelle_0.1.48_x64-setup.exe",
+              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.49/Muelle_0.1.49_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.1.49",
+          "name": "Muelle v0.1.49",
+          "published_at": "2026-12-23T00:38:49Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.49"
+        },
         {
           "tag": "v0.1.48",
           "name": "Muelle v0.1.48",
@@ -3320,12 +3326,6 @@
           "name": "Muelle v0.1.38",
           "published_at": "2026-12-12T17:28:49Z",
           "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.38"
-        },
-        {
-          "tag": "v0.1.37",
-          "name": "Muelle v0.1.37",
-          "published_at": "2026-12-12T03:11:24Z",
-          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.37"
         }
       ]
     },
@@ -4488,19 +4488,25 @@
       ]
     },
     "rectangle": {
-      "tag": "v2.0.6",
-      "published_at": "2026-12-16T04:53:18Z",
+      "tag": "v2.0.7",
+      "published_at": "2026-12-22T20:50:50Z",
       "downloads": {
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg",
+              "url": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.7/Rectangle2.0.7.dmg",
               "format": "DMG"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v2.0.7",
+          "name": "v2.0.7",
+          "published_at": "2026-12-22T20:50:50Z",
+          "url": "https://github.com/rxhanson/Rectangle/releases/tag/v2.0.7"
+        },
         {
           "tag": "v2.0.6",
           "name": "v2.0.6",
@@ -4554,12 +4560,6 @@
           "name": "v0.99",
           "published_at": "2026-08-20T02:39:41Z",
           "url": "https://github.com/rxhanson/Rectangle/releases/tag/v0.99"
-        },
-        {
-          "tag": "v0.98",
-          "name": "v0.98",
-          "published_at": "2026-07-15T13:20:07Z",
-          "url": "https://github.com/rxhanson/Rectangle/releases/tag/v0.98"
         }
       ]
     },
@@ -4952,6 +4952,12 @@
       },
       "history": [
         {
+          "tag": "v0.12.0-nightly.202612222000",
+          "name": "v0.12.0-nightly.202612222000",
+          "published_at": "2026-12-22T21:19:33Z",
+          "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.12.0-nightly.202612222000"
+        },
+        {
           "tag": "v0.12.0-nightly.202612220912",
           "name": "v0.12.0-nightly.202612220912",
           "published_at": "2026-12-22T09:40:51Z",
@@ -4982,18 +4988,6 @@
           "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.11.0-nightly.202612180829"
         },
         {
-          "tag": "v0.11.0-nightly.202612170836",
-          "name": "v0.11.0-nightly.202612170836",
-          "published_at": "2026-12-17T09:04:48Z",
-          "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.11.0-nightly.202612170836"
-        },
-        {
-          "tag": "v0.11.0-nightly.202612161335",
-          "name": "v0.11.0-nightly.202612161335",
-          "published_at": "2026-12-16T14:13:38Z",
-          "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.11.0-nightly.202612161335"
-        },
-        {
           "tag": "v0.10.1",
           "name": "v0.10.1",
           "published_at": "2026-12-16T08:28:43Z",
@@ -5010,6 +5004,12 @@
           "name": "v0.9.0",
           "published_at": "2026-12-14T07:34:23Z",
           "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.9.0"
+        },
+        {
+          "tag": "v0.8.0",
+          "name": "v0.8.0",
+          "published_at": "2026-12-08T10:04:32Z",
+          "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.8.0"
         }
       ]
     },
