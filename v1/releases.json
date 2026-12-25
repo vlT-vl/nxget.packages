@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T10:39:25.922Z",
+  "generated_at": "2026-12-25T18:44:52.225Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -1380,6 +1380,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.0",
+          "name": "DeckCraft v0.21.0 (prerelease candidate)",
+          "published_at": "2026-12-25T17:22:34Z",
+          "url": "https://github.com/storytold/deckcraft/releases/tag/v0.21.0"
+        },
+        {
           "tag": "v0.20.0-nightly.20261225.51698577701.1.g9b308ec5f201",
           "name": "deckcraft Nightly v0.20.0-nightly.20261225.51698577701.1.g9b308ec5f201",
           "published_at": "2026-12-25T03:18:42Z",
@@ -1432,12 +1438,6 @@
           "name": "deckcraft Nightly v0.20.0-nightly.20261217.49947055937.1.g92476e1c4eb0",
           "published_at": "2026-12-17T02:37:35Z",
           "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261217.49947055937.1.g92476e1c4eb0"
-        },
-        {
-          "tag": "v0.20.0-nightly.20261216.49689137116.1.g9e31bf18f971",
-          "name": "deckcraft Nightly v0.20.0-nightly.20261216.49689137116.1.g9e31bf18f971",
-          "published_at": "2026-12-16T03:10:18Z",
-          "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261216.49689137116.1.g9e31bf18f971"
         }
       ]
     },
@@ -1762,6 +1762,12 @@
       },
       "history": [
         {
+          "tag": "v0.27.0-nightly.20261225.51801264536.1.ge04ffd4da62b",
+          "name": "effectcraft Nightly v0.27.0-nightly.20261225.51801264536.1.ge04ffd4da62b",
+          "published_at": "2026-12-25T16:44:09Z",
+          "url": "https://github.com/storytold/effectcraft/releases/tag/v0.27.0-nightly.20261225.51801264536.1.ge04ffd4da62b"
+        },
+        {
           "tag": "v0.27.0-nightly.20261224.51487635433.1.gdfa38e9280a9",
           "name": "effectcraft Nightly v0.27.0-nightly.20261224.51487635433.1.gdfa38e9280a9",
           "published_at": "2026-12-24T04:19:57Z",
@@ -1814,12 +1820,6 @@
           "name": "effectcraft Nightly v0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af",
           "published_at": "2026-12-15T03:34:25Z",
           "url": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af"
-        },
-        {
-          "tag": "v0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf",
-          "name": "effectcraft Nightly v0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf",
-          "published_at": "2026-12-14T03:30:16Z",
-          "url": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf"
         }
       ]
     },
@@ -1964,6 +1964,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.0-nightly.20261225.51806783399.1.gc728e39d7a57",
+          "name": "figcraft Nightly v0.21.0-nightly.20261225.51806783399.1.gc728e39d7a57",
+          "published_at": "2026-12-25T17:30:55Z",
+          "url": "https://github.com/storytold/figcraft/releases/tag/v0.21.0-nightly.20261225.51806783399.1.gc728e39d7a57"
+        },
+        {
           "tag": "v0.21.0-nightly.20261224.51492752730.1.g883e359ecd0c",
           "name": "figcraft Nightly v0.21.0-nightly.20261224.51492752730.1.g883e359ecd0c",
           "published_at": "2026-12-24T05:24:45Z",
@@ -2016,12 +2022,6 @@
           "name": "FigCraft v0.19.0",
           "published_at": "2026-11-30T04:08:44Z",
           "url": "https://github.com/storytold/figcraft/releases/tag/v0.19.0"
-        },
-        {
-          "tag": "v0.18.1-nightly.20261130.46342081301.1.gd73600f01fb1",
-          "name": "figcraft Nightly v0.18.1-nightly.20261130.46342081301.1.gd73600f01fb1",
-          "published_at": "2026-11-30T03:20:14Z",
-          "url": "https://github.com/storytold/figcraft/releases/tag/v0.18.1-nightly.20261130.46342081301.1.gd73600f01fb1"
         }
       ]
     },
@@ -2684,19 +2684,25 @@
       ]
     },
     "heymac": {
-      "tag": "v1.0.7",
-      "published_at": "2026-12-13T09:52:27Z",
+      "tag": "v1.0.8",
+      "published_at": "2026-12-25T12:25:54Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/iharshitmaurya/HeyMac/releases/download/v1.0.7/HeyMac-1.0.7.dmg",
+              "url": "https://github.com/iharshitmaurya/HeyMac/releases/download/v1.0.8/HeyMac-1.0.8.dmg",
               "format": "DMG"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v1.0.8",
+          "name": "Hey Mac 1.0.8",
+          "published_at": "2026-12-25T12:25:54Z",
+          "url": "https://github.com/iharshitmaurya/HeyMac/releases/tag/v1.0.8"
+        },
         {
           "tag": "v1.0.7",
           "name": "Hey Mac 1.0.7",
@@ -3004,6 +3010,12 @@
       },
       "history": [
         {
+          "tag": "v0.24.0-nightly.20261225.51722689103.1.ge0cf3263df67",
+          "name": "lightcraft Nightly v0.24.0-nightly.20261225.51722689103.1.ge0cf3263df67",
+          "published_at": "2026-12-25T15:21:53Z",
+          "url": "https://github.com/storytold/lightcraft/releases/tag/v0.24.0-nightly.20261225.51722689103.1.ge0cf3263df67"
+        },
+        {
           "tag": "v0.24.0",
           "name": "LightCraft v0.24.0",
           "published_at": "2026-12-25T01:25:28Z",
@@ -3056,12 +3068,6 @@
           "name": "lightcraft Nightly v0.22.0-nightly.20261205.47477470571.1.g919f4b71317f",
           "published_at": "2026-12-05T05:12:41Z",
           "url": "https://github.com/storytold/lightcraft/releases/tag/v0.22.0-nightly.20261205.47477470571.1.g919f4b71317f"
-        },
-        {
-          "tag": "v0.22.0-nightly.20261204.47264821922.1.g4a05b54c16b1",
-          "name": "lightcraft Nightly v0.22.0-nightly.20261204.47264821922.1.g4a05b54c16b1",
-          "published_at": "2026-12-04T05:11:52Z",
-          "url": "https://github.com/storytold/lightcraft/releases/tag/v0.22.0-nightly.20261204.47264821922.1.g4a05b54c16b1"
         }
       ]
     },
@@ -3260,19 +3266,25 @@
       ]
     },
     "muelle": {
-      "tag": "v0.1.51",
-      "published_at": "2026-12-25T03:48:27Z",
+      "tag": "v0.1.52",
+      "published_at": "2026-12-25T17:57:07Z",
       "downloads": {
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.51/Muelle_0.1.51_x64-setup.exe",
+              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.52/Muelle_0.1.52_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.1.52",
+          "name": "Muelle v0.1.52",
+          "published_at": "2026-12-25T17:57:07Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.52"
+        },
         {
           "tag": "v0.1.51",
           "name": "Muelle v0.1.51",
@@ -3326,12 +3338,6 @@
           "name": "Muelle v0.1.42",
           "published_at": "2026-12-17T17:11:54Z",
           "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.42"
-        },
-        {
-          "tag": "v0.1.41",
-          "name": "Muelle v0.1.41",
-          "published_at": "2026-12-17T05:28:36Z",
-          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.41"
         }
       ]
     },
@@ -4020,6 +4026,12 @@
       },
       "history": [
         {
+          "tag": "v0.25.2-beta.6",
+          "name": "v0.25.2-beta.6",
+          "published_at": "2026-12-25T17:00:14Z",
+          "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.6"
+        },
+        {
           "tag": "v0.25.2-beta.5",
           "name": "v0.25.2-beta.5",
           "published_at": "2026-12-24T14:34:19Z",
@@ -4072,12 +4084,6 @@
           "name": "v0.25.0",
           "published_at": "2026-12-19T09:11:13Z",
           "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0"
-        },
-        {
-          "tag": "v0.25.0-beta.5",
-          "name": "v0.25.0-beta.5",
-          "published_at": "2026-12-17T13:30:06Z",
-          "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.5"
         }
       ]
     },
