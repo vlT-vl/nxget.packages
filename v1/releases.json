@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T18:47:51.023Z",
+  "generated_at": "2026-12-25T01:22:27.322Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -2386,13 +2386,13 @@
       ]
     },
     "genex": {
-      "tag": "v0.2.17",
-      "published_at": "2026-12-21T17:08:08Z",
+      "tag": "v0.2.18",
+      "published_at": "2026-12-24T23:34:02Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/genex-games/genex-desktop/releases/download/v0.2.17/Genex.dmg",
+              "url": "https://github.com/genex-games/genex-desktop/releases/download/v0.2.18/Genex.dmg",
               "format": "DMG"
             }
           }
@@ -2400,13 +2400,19 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/genex-games/genex-desktop/releases/download/v0.2.17/genex_0.2.17_amd64.deb",
+              "url": "https://github.com/genex-games/genex-desktop/releases/download/v0.2.18/genex_0.2.18_amd64.deb",
               "format": "DEB"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.2.18",
+          "name": "Genex 0.2.18",
+          "published_at": "2026-12-24T23:34:02Z",
+          "url": "https://github.com/genex-games/genex-desktop/releases/tag/v0.2.18"
+        },
         {
           "tag": "v0.2.17",
           "name": "Genex 0.2.17",
@@ -2460,12 +2466,6 @@
           "name": "Genex 0.2.9",
           "published_at": "2026-11-25T09:46:08Z",
           "url": "https://github.com/genex-games/genex-desktop/releases/tag/v0.2.9"
-        },
-        {
-          "tag": "v0.2.8",
-          "name": "Genex 0.2.8",
-          "published_at": "2026-11-24T22:39:39Z",
-          "url": "https://github.com/genex-games/genex-desktop/releases/tag/v0.2.8"
         }
       ]
     },
@@ -3632,6 +3632,12 @@
       },
       "history": [
         {
+          "tag": "3.0.0-rc.6",
+          "name": "3.0.0-rc.6",
+          "published_at": "2026-12-25T01:12:01Z",
+          "url": "https://github.com/dortania/OpenCore-Legacy-Patcher/releases/tag/3.0.0-rc.6"
+        },
+        {
           "tag": "3.0.0-rc.5",
           "name": "3.0.0-rc.5",
           "published_at": "2026-10-28T18:11:16Z",
@@ -3684,12 +3690,6 @@
           "name": "2.3.2",
           "published_at": "2025-04-04T12:54:56Z",
           "url": "https://github.com/dortania/OpenCore-Legacy-Patcher/releases/tag/2.3.2"
-        },
-        {
-          "tag": "2.3.1",
-          "name": "2.3.1",
-          "published_at": "2025-04-02T01:48:43Z",
-          "url": "https://github.com/dortania/OpenCore-Legacy-Patcher/releases/tag/2.3.1"
         }
       ]
     },
@@ -4416,13 +4416,13 @@
       ]
     },
     "qbittorrent": {
-      "tag": "release-5.3.1",
-      "published_at": "2026-11-24T08:51:57Z",
+      "tag": "release-5.3.2",
+      "published_at": "2026-12-24T19:59:48Z",
       "downloads": {
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.1/qbittorrent-5.3.1_x86_64.AppImage",
+              "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.2/qbittorrent-5.3.2_x86_64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -4430,13 +4430,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.1/qbittorrent_5.3.1_x64_setup.exe",
+              "url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.2/qbittorrent_5.3.2_x64_setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "release-5.3.2",
+          "name": "qBittorrent v5.3.2",
+          "published_at": "2026-12-24T19:59:48Z",
+          "url": "https://github.com/qbittorrent/qBittorrent/releases/tag/release-5.3.2"
+        },
         {
           "tag": "release-5.3.1",
           "name": "qBittorrent v5.3.1",
