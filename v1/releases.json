@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T17:41:53.300Z",
+  "generated_at": "2026-12-26T21:54:09.104Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -5975,13 +5975,13 @@
       ]
     },
     "yogurt": {
-      "tag": "v0.3.125",
-      "published_at": "2026-12-25T10:23:11Z",
+      "tag": "v0.3.126",
+      "published_at": "2026-12-26T19:38:15Z",
       "downloads": {
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.125/Yogurt-linux-x86_64-setup.AppImage",
+              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.126/Yogurt-linux-x86_64-setup.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -5989,7 +5989,7 @@
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.125/Yogurt-mac-arm64.dmg",
+              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.126/Yogurt-mac-arm64.dmg",
               "format": "DMG"
             }
           }
@@ -5997,13 +5997,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.125/Yogurt-windows-x64-setup.exe",
+              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.126/Yogurt-windows-x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.3.126",
+          "name": "Yogurt 0.3.126",
+          "published_at": "2026-12-26T19:38:15Z",
+          "url": "https://github.com/FrigadeHQ/yogurt/releases/tag/v0.3.126"
+        },
         {
           "tag": "v0.3.125",
           "name": "Yogurt 0.3.125",
@@ -6057,12 +6063,6 @@
           "name": "Yogurt 0.3.116",
           "published_at": "2026-12-10T08:26:40Z",
           "url": "https://github.com/FrigadeHQ/yogurt/releases/tag/v0.3.116"
-        },
-        {
-          "tag": "v0.3.115",
-          "name": "Yogurt 0.3.115",
-          "published_at": "2026-12-09T05:54:22Z",
-          "url": "https://github.com/FrigadeHQ/yogurt/releases/tag/v0.3.115"
         }
       ]
     },
