@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T13:24:43.788Z",
+  "generated_at": "2026-12-27T19:50:02.873Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -3266,19 +3266,25 @@
       ]
     },
     "muelle": {
-      "tag": "v0.1.54",
-      "published_at": "2026-12-26T17:13:16Z",
+      "tag": "v0.1.55",
+      "published_at": "2026-12-27T14:25:23Z",
       "downloads": {
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.54/Muelle_0.1.54_x64-setup.exe",
+              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.55/Muelle_0.1.55_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.1.55",
+          "name": "Muelle v0.1.55",
+          "published_at": "2026-12-27T14:25:23Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.55"
+        },
         {
           "tag": "v0.1.54",
           "name": "Muelle v0.1.54",
@@ -3332,12 +3338,6 @@
           "name": "Muelle v0.1.46",
           "published_at": "2026-12-20T00:28:39Z",
           "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.46"
-        },
-        {
-          "tag": "v0.1.44",
-          "name": "Muelle v0.1.44",
-          "published_at": "2026-12-19T04:09:42Z",
-          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.44"
         }
       ]
     },
@@ -5868,19 +5868,25 @@
       ]
     },
     "wisp": {
-      "tag": "v1.0.3",
-      "published_at": "2026-10-13T08:58:54Z",
+      "tag": "v1.1.0",
+      "published_at": "2026-12-27T14:51:15Z",
       "downloads": {
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/PhanithNY/wisp-releases/releases/download/v1.0.3/Wisp.dmg",
+              "url": "https://github.com/PhanithNY/wisp-releases/releases/download/v1.1.0/Wisp.dmg",
               "format": "DMG"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v1.1.0",
+          "name": "Wisp 1.1.0",
+          "published_at": "2026-12-27T14:51:15Z",
+          "url": "https://github.com/PhanithNY/wisp-releases/releases/tag/v1.1.0"
+        },
         {
           "tag": "v1.0.3",
           "name": "Wisp 1.0.3",
