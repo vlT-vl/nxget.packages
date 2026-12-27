@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T21:54:09.104Z",
+  "generated_at": "2026-12-27T05:50:45.349Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -183,13 +183,13 @@
       ]
     },
     "atlas": {
-      "tag": "v0.3.2",
-      "published_at": "2026-12-23T05:46:06Z",
+      "tag": "v0.3.3",
+      "published_at": "2026-12-27T02:33:30Z",
       "downloads": {
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/neondeex/atlas-filemanager/releases/download/v0.3.2/Atlas-0.3.2-x86_64.AppImage",
+              "url": "https://github.com/neondeex/atlas-filemanager/releases/download/v0.3.3/Atlas-0.3.3-x86_64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -197,13 +197,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/neondeex/atlas-filemanager/releases/download/v0.3.2/AtlasSetup-0.3.2.exe",
+              "url": "https://github.com/neondeex/atlas-filemanager/releases/download/v0.3.3/AtlasSetup-0.3.3.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.3.3",
+          "name": "Atlas 0.3.3",
+          "published_at": "2026-12-27T02:33:30Z",
+          "url": "https://github.com/neondeex/atlas-filemanager/releases/tag/v0.3.3"
+        },
         {
           "tag": "v0.3.2",
           "name": "Atlas 0.3.2",
@@ -257,12 +263,6 @@
           "name": "Atlas 0.1.6-beta.2",
           "published_at": "2026-11-13T19:30:17Z",
           "url": "https://github.com/neondeex/atlas-filemanager/releases/tag/v0.1.6-beta.2"
-        },
-        {
-          "tag": "v0.1.5",
-          "name": "Atlas 0.1.5",
-          "published_at": "2026-11-06T00:41:54Z",
-          "url": "https://github.com/neondeex/atlas-filemanager/releases/tag/v0.1.5"
         }
       ]
     },
@@ -896,6 +896,12 @@
       },
       "history": [
         {
+          "tag": "v0.22.1-nightly.20261227.52033395503.1.g9b81d8a606f2",
+          "name": "cadcraft Nightly v0.22.1-nightly.20261227.52033395503.1.g9b81d8a606f2",
+          "published_at": "2026-12-27T02:05:10Z",
+          "url": "https://github.com/storytold/cadcraft/releases/tag/v0.22.1-nightly.20261227.52033395503.1.g9b81d8a606f2"
+        },
+        {
           "tag": "v0.22.1-nightly.20261226.51872485957.1.gb6737ed9b8bd",
           "name": "cadcraft Nightly v0.22.1-nightly.20261226.51872485957.1.gb6737ed9b8bd",
           "published_at": "2026-12-26T02:27:16Z",
@@ -948,12 +954,6 @@
           "name": "CADCraft v0.22.1",
           "published_at": "2026-12-17T08:05:23Z",
           "url": "https://github.com/storytold/cadcraft/releases/tag/v0.22.1"
-        },
-        {
-          "tag": "v0.21.0-nightly.20261216.49686247429.1.g8a193eabb444",
-          "name": "cadcraft Nightly v0.21.0-nightly.20261216.49686247429.1.g8a193eabb444",
-          "published_at": "2026-12-16T03:24:22Z",
-          "url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0-nightly.20261216.49686247429.1.g8a193eabb444"
         }
       ]
     },
@@ -1349,6 +1349,12 @@
           "url": "https://github.com/storytold/deckcraft/releases/tag/v0.21.0"
         },
         {
+          "tag": "v0.21.0-nightly.20261227.52035347061.1.g5231addccf8a",
+          "name": "deckcraft Nightly v0.21.0-nightly.20261227.52035347061.1.g5231addccf8a",
+          "published_at": "2026-12-27T02:43:49Z",
+          "url": "https://github.com/storytold/deckcraft/releases/tag/v0.21.0-nightly.20261227.52035347061.1.g5231addccf8a"
+        },
+        {
           "tag": "v0.20.0-nightly.20261226.51874746895.1.gcf4aeb02a34a",
           "name": "deckcraft Nightly v0.20.0-nightly.20261226.51874746895.1.gcf4aeb02a34a",
           "published_at": "2026-12-26T03:00:35Z",
@@ -1395,12 +1401,6 @@
           "name": "deckcraft Nightly v0.20.0-nightly.20261219.50422532092.1.g120de2810902",
           "published_at": "2026-12-19T02:40:25Z",
           "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261219.50422532092.1.g120de2810902"
-        },
-        {
-          "tag": "v0.20.0-nightly.20261218.50197768294.1.g06a698e8c9b3",
-          "name": "deckcraft Nightly v0.20.0-nightly.20261218.50197768294.1.g06a698e8c9b3",
-          "published_at": "2026-12-18T02:29:45Z",
-          "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261218.50197768294.1.g06a698e8c9b3"
         }
       ]
     },
@@ -1446,6 +1446,12 @@
         }
       },
       "history": [
+        {
+          "tag": "v0.23.0-nightly.20261227.52039149423.1.gcde67fbbbfc2",
+          "name": "designcraft Nightly v0.23.0-nightly.20261227.52039149423.1.gcde67fbbbfc2",
+          "published_at": "2026-12-27T03:35:29Z",
+          "url": "https://github.com/storytold/designcraft/releases/tag/v0.23.0-nightly.20261227.52039149423.1.gcde67fbbbfc2"
+        },
         {
           "tag": "v0.23.0-nightly.20261226.51878627070.1.g46eaf9aab22a",
           "name": "designcraft Nightly v0.23.0-nightly.20261226.51878627070.1.g46eaf9aab22a",
@@ -1499,12 +1505,6 @@
           "name": "designcraft Nightly v0.22.0-nightly.20261216.49694461114.1.g68a13f93a57b",
           "published_at": "2026-12-16T03:50:03Z",
           "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261216.49694461114.1.g68a13f93a57b"
-        },
-        {
-          "tag": "v0.22.0-nightly.20261215.49440566092.1.g0db5326a8896",
-          "name": "designcraft Nightly v0.22.0-nightly.20261215.49440566092.1.g0db5326a8896",
-          "published_at": "2026-12-15T03:06:59Z",
-          "url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0-nightly.20261215.49440566092.1.g0db5326a8896"
         }
       ]
     },
@@ -2585,6 +2585,12 @@
       },
       "history": [
         {
+          "tag": "v0.20.0-nightly.20261227.52051118641.1.gd9eafe113e20",
+          "name": "gridcraft Nightly v0.20.0-nightly.20261227.52051118641.1.gd9eafe113e20",
+          "published_at": "2026-12-27T04:44:48Z",
+          "url": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0-nightly.20261227.52051118641.1.gd9eafe113e20"
+        },
+        {
           "tag": "v0.20.0-nightly.20261225.51717638207.1.g88c5a8e30b26",
           "name": "gridcraft Nightly v0.20.0-nightly.20261225.51717638207.1.g88c5a8e30b26",
           "published_at": "2026-12-25T05:10:51Z",
@@ -2637,12 +2643,6 @@
           "name": "gridcraft Nightly v0.20.0-nightly.20261213.49062691675.1.g607466faeaf4",
           "published_at": "2026-12-13T04:36:37Z",
           "url": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0-nightly.20261213.49062691675.1.g607466faeaf4"
-        },
-        {
-          "tag": "v0.20.0-nightly.20261212.48926191686.1.ga13d6261ae65",
-          "name": "gridcraft Nightly v0.20.0-nightly.20261212.48926191686.1.ga13d6261ae65",
-          "published_at": "2026-12-12T04:43:41Z",
-          "url": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0-nightly.20261212.48926191686.1.ga13d6261ae65"
         }
       ]
     },
@@ -3525,6 +3525,12 @@
       },
       "history": [
         {
+          "tag": "desktop-next-v1.0.0-beta.4",
+          "name": "OpenDesign 1.0.0-beta.4",
+          "published_at": "2026-12-27T04:26:17Z",
+          "url": "https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.4"
+        },
+        {
           "tag": "desktop-next-v1.0.0-beta.3",
           "name": "OpenDesign 1.0.0-beta.3",
           "published_at": "2026-12-26T01:25:46Z",
@@ -3577,12 +3583,6 @@
           "name": "Open Design 0.27.0 — CoRouter for Teams",
           "published_at": "2026-11-04T04:02:06Z",
           "url": "https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.0"
-        },
-        {
-          "tag": "open-design-v0.26.1",
-          "name": "Open Design 0.26.1 — Intelligent Router",
-          "published_at": "2026-10-22T12:52:42Z",
-          "url": "https://github.com/nexu-io/open-design/releases/tag/open-design-v0.26.1"
         }
       ]
     },
@@ -3989,6 +3989,18 @@
       },
       "history": [
         {
+          "tag": "v0.25.2-beta.8",
+          "name": "v0.25.2-beta.8",
+          "published_at": "2026-12-27T04:50:28Z",
+          "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.8"
+        },
+        {
+          "tag": "v0.25.2-beta.7",
+          "name": "v0.25.2-beta.7",
+          "published_at": "2026-12-27T03:50:22Z",
+          "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.7"
+        },
+        {
           "tag": "v0.25.2-beta.6",
           "name": "v0.25.2-beta.6",
           "published_at": "2026-12-25T17:00:14Z",
@@ -4035,18 +4047,6 @@
           "name": "v0.25.1-beta.2",
           "published_at": "2026-12-21T12:19:37Z",
           "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.1-beta.2"
-        },
-        {
-          "tag": "v0.25.1-beta.1",
-          "name": "v0.25.1-beta.1",
-          "published_at": "2026-12-19T19:41:56Z",
-          "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.1-beta.1"
-        },
-        {
-          "tag": "v0.25.0",
-          "name": "v0.25.0",
-          "published_at": "2026-12-19T09:11:13Z",
-          "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0"
         }
       ]
     },
@@ -5583,6 +5583,12 @@
       },
       "history": [
         {
+          "tag": "v0.27.0-nightly.20261226.51996635963.1.g3b552152b099",
+          "name": "vectorcraft Nightly v0.27.0-nightly.20261226.51996635963.1.g3b552152b099",
+          "published_at": "2026-12-26T23:19:13Z",
+          "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.27.0-nightly.20261226.51996635963.1.g3b552152b099"
+        },
+        {
           "tag": "v0.27.0-nightly.20261223.51386875022.1.g4fb9c3339196",
           "name": "vectorcraft Nightly v0.27.0-nightly.20261223.51386875022.1.g4fb9c3339196",
           "published_at": "2026-12-24T01:49:01Z",
@@ -5635,12 +5641,6 @@
           "name": "vectorcraft Nightly v0.24.1-nightly.20261129.46324597378.1.gf4d422e4709b",
           "published_at": "2026-11-30T02:32:38Z",
           "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.24.1-nightly.20261129.46324597378.1.gf4d422e4709b"
-        },
-        {
-          "tag": "v0.24.1",
-          "name": "VectorCraft v0.24.1",
-          "published_at": "2026-11-12T05:07:34Z",
-          "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.24.1"
         }
       ]
     },
