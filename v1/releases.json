@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T05:50:45.349Z",
+  "generated_at": "2026-12-27T06:48:01.062Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -2973,6 +2973,12 @@
       },
       "history": [
         {
+          "tag": "v0.24.0-nightly.20261227.52055182282.1.g1a4ee986059b",
+          "name": "lightcraft Nightly v0.24.0-nightly.20261227.52055182282.1.g1a4ee986059b",
+          "published_at": "2026-12-27T06:16:46Z",
+          "url": "https://github.com/storytold/lightcraft/releases/tag/v0.24.0-nightly.20261227.52055182282.1.g1a4ee986059b"
+        },
+        {
           "tag": "v0.24.0-nightly.20261226.51895086044.1.g47d9fef1ba08",
           "name": "lightcraft Nightly v0.24.0-nightly.20261226.51895086044.1.g47d9fef1ba08",
           "published_at": "2026-12-26T06:30:56Z",
@@ -3025,12 +3031,6 @@
           "name": "lightcraft Nightly v0.22.0-nightly.20261209.48227234266.1.g433c2bc38c35",
           "published_at": "2026-12-09T05:57:15Z",
           "url": "https://github.com/storytold/lightcraft/releases/tag/v0.22.0-nightly.20261209.48227234266.1.g433c2bc38c35"
-        },
-        {
-          "tag": "v0.22.0-nightly.20261206.47607120533.1.g79cb398991f1",
-          "name": "lightcraft Nightly v0.22.0-nightly.20261206.47607120533.1.g79cb398991f1",
-          "published_at": "2026-12-06T05:15:40Z",
-          "url": "https://github.com/storytold/lightcraft/releases/tag/v0.22.0-nightly.20261206.47607120533.1.g79cb398991f1"
         }
       ]
     },
@@ -5121,6 +5121,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.0-nightly.20261227.52063281721.1.g3f9992e5daae",
+          "name": "soundcraft Nightly v0.21.0-nightly.20261227.52063281721.1.g3f9992e5daae",
+          "published_at": "2026-12-27T06:38:21Z",
+          "url": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0-nightly.20261227.52063281721.1.g3f9992e5daae"
+        },
+        {
           "tag": "v0.21.0-nightly.20261226.51903458447.1.ge5b26ca991f2",
           "name": "soundcraft Nightly v0.21.0-nightly.20261226.51903458447.1.ge5b26ca991f2",
           "published_at": "2026-12-26T07:04:17Z",
@@ -5173,12 +5179,6 @@
           "name": "soundcraft Nightly v0.21.0-nightly.20261215.49472492118.1.gf09c13792c67",
           "published_at": "2026-12-15T06:50:12Z",
           "url": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0-nightly.20261215.49472492118.1.gf09c13792c67"
-        },
-        {
-          "tag": "v0.21.0-nightly.20261214.49221054366.1.g04c6ae431d6f",
-          "name": "soundcraft Nightly v0.21.0-nightly.20261214.49221054366.1.g04c6ae431d6f",
-          "published_at": "2026-12-14T06:36:58Z",
-          "url": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0-nightly.20261214.49221054366.1.g04c6ae431d6f"
         }
       ]
     },
