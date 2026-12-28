@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T11:37:53.297Z",
+  "generated_at": "2026-12-28T22:31:42.078Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -1622,13 +1622,13 @@
       ]
     },
     "dyad": {
-      "tag": "v1.26.0",
-      "published_at": "2026-12-14T18:47:26Z",
+      "tag": "v1.27.0",
+      "published_at": "2026-12-28T22:17:07Z",
       "downloads": {
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/dyad-sh/dyad/releases/download/v1.26.0/dyad-1.26.0.Setup.exe",
+              "url": "https://github.com/dyad-sh/dyad/releases/download/v1.27.0/dyad-1.27.0.Setup.exe",
               "format": "EXE"
             }
           }
@@ -1636,13 +1636,13 @@
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/dyad-sh/dyad/releases/download/v1.26.0/dyad-darwin-arm64-1.26.0.zip",
+              "url": "https://github.com/dyad-sh/dyad/releases/download/v1.27.0/dyad-darwin-arm64-1.27.0.zip",
               "format": "ZIP"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/dyad-sh/dyad/releases/download/v1.26.0/dyad-darwin-x64-1.26.0.zip",
+              "url": "https://github.com/dyad-sh/dyad/releases/download/v1.27.0/dyad-darwin-x64-1.27.0.zip",
               "format": "ZIP"
             }
           }
@@ -1650,13 +1650,19 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/dyad-sh/dyad/releases/download/v1.26.0/dyad_1.26.0_x86_64.AppImage",
+              "url": "https://github.com/dyad-sh/dyad/releases/download/v1.27.0/dyad_1.27.0_x86_64.AppImage",
               "format": "APPIMAGE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v1.27.0",
+          "name": "v1.27.0",
+          "published_at": "2026-12-28T22:17:07Z",
+          "url": "https://github.com/dyad-sh/dyad/releases/tag/v1.27.0"
+        },
         {
           "tag": "v1.27.0-beta.2",
           "name": "v1.27.0-beta.2",
@@ -1710,12 +1716,6 @@
           "name": "v1.24.0-beta.2",
           "published_at": "2026-11-20T00:01:15Z",
           "url": "https://github.com/dyad-sh/dyad/releases/tag/v1.24.0-beta.2"
-        },
-        {
-          "tag": "v1.24.0-beta.1",
-          "name": "v1.24.0-beta.1",
-          "published_at": "2026-11-13T18:48:09Z",
-          "url": "https://github.com/dyad-sh/dyad/releases/tag/v1.24.0-beta.1"
         }
       ]
     },
@@ -3922,6 +3922,12 @@
       },
       "history": [
         {
+          "tag": "v0.25.0",
+          "name": "PhotoCraft v0.25.0",
+          "published_at": "2026-12-28T19:49:04Z",
+          "url": "https://github.com/storytold/photocraft/releases/tag/v0.25.0"
+        },
+        {
           "tag": "v0.24.6-nightly.20261228.52228525315.1.g364af956a07d",
           "name": "photocraft Nightly v0.24.6-nightly.20261228.52228525315.1.g364af956a07d",
           "published_at": "2026-12-28T08:52:11Z",
@@ -3974,12 +3980,6 @@
           "name": "PhotoCraft v0.24.4",
           "published_at": "2026-12-09T00:24:16Z",
           "url": "https://github.com/storytold/photocraft/releases/tag/v0.24.4"
-        },
-        {
-          "tag": "v0.24.3",
-          "name": "PhotoCraft v0.24.3",
-          "published_at": "2026-12-07T17:09:48Z",
-          "url": "https://github.com/storytold/photocraft/releases/tag/v0.24.3"
         }
       ]
     },
@@ -4346,19 +4346,25 @@
       ]
     },
     "purge-app": {
-      "tag": "v1.22.0",
-      "published_at": "2026-12-18T22:07:54Z",
+      "tag": "v1.23.0",
+      "published_at": "2026-12-28T12:05:22Z",
       "downloads": {
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/jithin-sabu/purge-app/releases/download/v1.22.0/Purgev1.22.0.dmg",
+              "url": "https://github.com/jithin-sabu/purge-app/releases/download/v1.23.0/Purgev1.23.0.dmg",
               "format": "DMG"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v1.23.0",
+          "name": "Purge v1.23.0",
+          "published_at": "2026-12-28T12:05:22Z",
+          "url": "https://github.com/jithin-sabu/purge-app/releases/tag/v1.23.0"
+        },
         {
           "tag": "v1.22.0",
           "name": "Purge v1.22.0",
@@ -4412,12 +4418,6 @@
           "name": "Purge v1.16.1",
           "published_at": "2026-11-16T09:47:03Z",
           "url": "https://github.com/jithin-sabu/purge-app/releases/tag/v1.16.1"
-        },
-        {
-          "tag": "v1.15.0",
-          "name": "Purge v1.15.0",
-          "published_at": "2026-11-12T01:03:12Z",
-          "url": "https://github.com/jithin-sabu/purge-app/releases/tag/v1.15.0"
         }
       ]
     },
