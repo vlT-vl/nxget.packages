@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T22:31:42.078Z",
+  "generated_at": "2026-12-29T07:13:36.068Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -1380,6 +1380,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.0-nightly.20261229.52422558183.1.g4daa5f9d6bdd",
+          "name": "deckcraft Nightly v0.21.0-nightly.20261229.52422558183.1.g4daa5f9d6bdd",
+          "published_at": "2026-12-29T02:57:59Z",
+          "url": "https://github.com/storytold/deckcraft/releases/tag/v0.21.0-nightly.20261229.52422558183.1.g4daa5f9d6bdd"
+        },
+        {
           "tag": "v0.21.0-nightly.20261228.52199333586.1.g4a677dae1687",
           "name": "deckcraft Nightly v0.21.0-nightly.20261228.52199333586.1.g4a677dae1687",
           "published_at": "2026-12-28T03:01:40Z",
@@ -1432,12 +1438,6 @@
           "name": "deckcraft Nightly v0.20.0-nightly.20261221.50705357076.1.g3551bfe16af9",
           "published_at": "2026-12-21T02:40:08Z",
           "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261221.50705357076.1.g3551bfe16af9"
-        },
-        {
-          "tag": "v0.20.0-nightly.20261220.50562688753.1.g68caaba78566",
-          "name": "deckcraft Nightly v0.20.0-nightly.20261220.50562688753.1.g68caaba78566",
-          "published_at": "2026-12-20T02:23:14Z",
-          "url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0-nightly.20261220.50562688753.1.g68caaba78566"
         }
       ]
     },
@@ -1762,6 +1762,12 @@
       },
       "history": [
         {
+          "tag": "v0.27.0-nightly.20261229.52429848556.1.g1fd4d057f999",
+          "name": "effectcraft Nightly v0.27.0-nightly.20261229.52429848556.1.g1fd4d057f999",
+          "published_at": "2026-12-29T03:53:14Z",
+          "url": "https://github.com/storytold/effectcraft/releases/tag/v0.27.0-nightly.20261229.52429848556.1.g1fd4d057f999"
+        },
+        {
           "tag": "v0.27.0-nightly.20261228.52219119362.1.gb2af70654a77",
           "name": "effectcraft Nightly v0.27.0-nightly.20261228.52219119362.1.gb2af70654a77",
           "published_at": "2026-12-28T05:30:44Z",
@@ -1814,12 +1820,6 @@
           "name": "effectcraft Nightly v0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea",
           "published_at": "2026-12-18T03:36:48Z",
           "url": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea"
-        },
-        {
-          "tag": "v0.26.0-nightly.20261217.49955712304.1.g4f9764be527c",
-          "name": "effectcraft Nightly v0.26.0-nightly.20261217.49955712304.1.g4f9764be527c",
-          "published_at": "2026-12-17T04:14:43Z",
-          "url": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0-nightly.20261217.49955712304.1.g4f9764be527c"
         }
       ]
     },
@@ -2172,6 +2172,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.1-nightly.20261229.52438385487.1.gc0ef006f6477",
+          "name": "filmcraft Nightly v0.21.1-nightly.20261229.52438385487.1.gc0ef006f6477",
+          "published_at": "2026-12-29T05:15:20Z",
+          "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1-nightly.20261229.52438385487.1.gc0ef006f6477"
+        },
+        {
           "tag": "v0.21.1-nightly.20261228.52214306584.1.gaaa70ec8a1fd",
           "name": "filmcraft Nightly v0.21.1-nightly.20261228.52214306584.1.gaaa70ec8a1fd",
           "published_at": "2026-12-28T05:18:18Z",
@@ -2224,12 +2230,6 @@
           "name": "filmcraft Nightly v0.21.1-nightly.20261217.49964665365.1.g7e11b76f2d68",
           "published_at": "2026-12-17T04:49:18Z",
           "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1-nightly.20261217.49964665365.1.g7e11b76f2d68"
-        },
-        {
-          "tag": "v0.21.1-nightly.20261215.49452385128.1.g65a0315353e6",
-          "name": "filmcraft Nightly v0.21.1-nightly.20261215.49452385128.1.g65a0315353e6",
-          "published_at": "2026-12-15T04:48:14Z",
-          "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1-nightly.20261215.49452385128.1.g65a0315353e6"
         }
       ]
     },
@@ -2622,6 +2622,12 @@
       },
       "history": [
         {
+          "tag": "v0.20.0-nightly.20261229.52442841470.1.g0b81913c105f",
+          "name": "gridcraft Nightly v0.20.0-nightly.20261229.52442841470.1.g0b81913c105f",
+          "published_at": "2026-12-29T04:52:46Z",
+          "url": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0-nightly.20261229.52442841470.1.g0b81913c105f"
+        },
+        {
           "tag": "v0.20.0-nightly.20261228.52217949342.1.ge406936802d1",
           "name": "gridcraft Nightly v0.20.0-nightly.20261228.52217949342.1.ge406936802d1",
           "published_at": "2026-12-28T04:41:25Z",
@@ -2674,12 +2680,6 @@
           "name": "gridcraft Nightly v0.20.0-nightly.20261215.49456736392.1.g0a7149122223",
           "published_at": "2026-12-15T04:46:54Z",
           "url": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0-nightly.20261215.49456736392.1.g0a7149122223"
-        },
-        {
-          "tag": "v0.20.0-nightly.20261214.49207040348.1.g4e8fe95d3d3b",
-          "name": "gridcraft Nightly v0.20.0-nightly.20261214.49207040348.1.g4e8fe95d3d3b",
-          "published_at": "2026-12-14T04:54:33Z",
-          "url": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0-nightly.20261214.49207040348.1.g4e8fe95d3d3b"
         }
       ]
     },
@@ -3266,19 +3266,25 @@
       ]
     },
     "muelle": {
-      "tag": "v0.1.55",
-      "published_at": "2026-12-27T14:25:23Z",
+      "tag": "v0.1.56",
+      "published_at": "2026-12-29T05:12:45Z",
       "downloads": {
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.55/Muelle_0.1.55_x64-setup.exe",
+              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.56/Muelle_0.1.56_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.1.56",
+          "name": "Muelle v0.1.56",
+          "published_at": "2026-12-29T05:12:45Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.56"
+        },
         {
           "tag": "v0.1.55",
           "name": "Muelle v0.1.55",
@@ -3332,12 +3338,6 @@
           "name": "Muelle v0.1.47",
           "published_at": "2026-12-21T00:48:13Z",
           "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.47"
-        },
-        {
-          "tag": "v0.1.46",
-          "name": "Muelle v0.1.46",
-          "published_at": "2026-12-20T00:28:39Z",
-          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.46"
         }
       ]
     },
@@ -3562,6 +3562,12 @@
       },
       "history": [
         {
+          "tag": "desktop-next-v1.0.0-beta.5",
+          "name": "OpenDesign 1.0.0-beta.5",
+          "published_at": "2026-12-29T03:42:35Z",
+          "url": "https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.5"
+        },
+        {
           "tag": "desktop-next-v1.0.0-beta.4",
           "name": "OpenDesign 1.0.0-beta.4",
           "published_at": "2026-12-27T04:26:17Z",
@@ -3614,12 +3620,6 @@
           "name": "OpenDesign 0.27.1 — Invite Friends, Earn Reset",
           "published_at": "2026-11-10T03:03:29Z",
           "url": "https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.1"
-        },
-        {
-          "tag": "open-design-v0.27.0",
-          "name": "Open Design 0.27.0 — CoRouter for Teams",
-          "published_at": "2026-11-04T04:02:06Z",
-          "url": "https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.0"
         }
       ]
     },
