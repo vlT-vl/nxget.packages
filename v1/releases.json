@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T07:13:36.068Z",
+  "generated_at": "2026-12-29T17:18:28.363Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -1262,19 +1262,25 @@
       ]
     },
     "coucou": {
-      "tag": "v0.10.0",
-      "published_at": "2026-12-04T05:46:55Z",
+      "tag": "v0.11.0",
+      "published_at": "2026-12-29T13:29:50Z",
       "downloads": {
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/Louis-CFM/coucou/releases/download/v0.10.0/Coucou.zip",
+              "url": "https://github.com/Louis-CFM/coucou/releases/download/v0.11.0/Coucou.zip",
               "format": "ZIP"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.11.0",
+          "name": "Coucou 0.11.0",
+          "published_at": "2026-12-29T13:29:50Z",
+          "url": "https://github.com/Louis-CFM/coucou/releases/tag/v0.11.0"
+        },
         {
           "tag": "v0.10.0",
           "name": "Coucou 0.10.0",
@@ -1328,12 +1334,6 @@
           "name": "Coucou 0.5.8",
           "published_at": "2026-10-31T03:09:31Z",
           "url": "https://github.com/Louis-CFM/coucou/releases/tag/v0.5.8"
-        },
-        {
-          "tag": "v0.5.7",
-          "name": "Coucou 0.5.7",
-          "published_at": "2026-10-31T01:17:44Z",
-          "url": "https://github.com/Louis-CFM/coucou/releases/tag/v0.5.7"
         }
       ]
     },
@@ -3562,6 +3562,12 @@
       },
       "history": [
         {
+          "tag": "desktop-next-v1.0.0-beta.6",
+          "name": "OpenDesign 1.0.0-beta.6",
+          "published_at": "2026-12-29T08:14:51Z",
+          "url": "https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.6"
+        },
+        {
           "tag": "desktop-next-v1.0.0-beta.5",
           "name": "OpenDesign 1.0.0-beta.5",
           "published_at": "2026-12-29T03:42:35Z",
@@ -3614,12 +3620,6 @@
           "name": "Open Design 0.27.2 — Clearer Quotas, Sharper Displays",
           "published_at": "2026-11-19T10:59:48Z",
           "url": "https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.2"
-        },
-        {
-          "tag": "open-design-v0.27.1",
-          "name": "OpenDesign 0.27.1 — Invite Friends, Earn Reset",
-          "published_at": "2026-11-10T03:03:29Z",
-          "url": "https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.1"
         }
       ]
     },
@@ -3742,6 +3742,12 @@
       },
       "history": [
         {
+          "tag": "v0.23.2-nightly.20261229.52478674793.1.g82d2a9414b99",
+          "name": "pdfcraft Nightly v0.23.2-nightly.20261229.52478674793.1.g82d2a9414b99",
+          "published_at": "2026-12-29T12:18:31Z",
+          "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.2-nightly.20261229.52478674793.1.g82d2a9414b99"
+        },
+        {
           "tag": "v0.23.2-nightly.20261225.51752527494.1.g5843caa8a976",
           "name": "pdfcraft Nightly v0.23.2-nightly.20261225.51752527494.1.g5843caa8a976",
           "published_at": "2026-12-25T10:06:03Z",
@@ -3794,12 +3800,6 @@
           "name": "pdfcraft Nightly v0.23.2-nightly.20261206.47626237758.1.g3e815ce09d5a",
           "published_at": "2026-12-06T09:29:05Z",
           "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.2-nightly.20261206.47626237758.1.g3e815ce09d5a"
-        },
-        {
-          "tag": "v0.23.2-nightly.20261204.47294886849.1.gd5bdac7b2151",
-          "name": "pdfcraft Nightly v0.23.2-nightly.20261204.47294886849.1.gd5bdac7b2151",
-          "published_at": "2026-12-04T09:32:25Z",
-          "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.2-nightly.20261204.47294886849.1.gd5bdac7b2151"
         }
       ]
     },
@@ -3880,19 +3880,19 @@
       ]
     },
     "photocraft": {
-      "tag": "v0.24.6",
-      "published_at": "2026-12-10T22:33:27Z",
+      "tag": "v0.25.0",
+      "published_at": "2026-12-28T19:49:04Z",
       "downloads": {
         "linux": {
           "arm64": {
             "default": {
-              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.AppImage",
+              "url": "https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-linux-aarch64.AppImage",
               "format": "APPIMAGE"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-x86_64.AppImage",
+              "url": "https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-linux-x86_64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -3900,7 +3900,7 @@
         "macos": {
           "universal": {
             "default": {
-              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-macos-universal.dmg",
+              "url": "https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-macos-universal.dmg",
               "format": "DMG"
             }
           }
@@ -3908,13 +3908,13 @@
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-arm64.msi",
+              "url": "https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-windows-arm64.msi",
               "format": "MSI"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64.msi",
+              "url": "https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-windows-x64.msi",
               "format": "MSI"
             }
           }
@@ -4026,6 +4026,12 @@
       },
       "history": [
         {
+          "tag": "v0.26.0-beta.1",
+          "name": "v0.26.0-beta.1",
+          "published_at": "2026-12-29T13:22:57Z",
+          "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.26.0-beta.1"
+        },
+        {
           "tag": "v0.25.2",
           "name": "v0.25.2",
           "published_at": "2026-12-27T11:37:13Z",
@@ -4078,12 +4084,6 @@
           "name": "v0.25.1",
           "published_at": "2026-12-21T17:48:53Z",
           "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.1"
-        },
-        {
-          "tag": "v0.25.1-beta.3",
-          "name": "v0.25.1-beta.3",
-          "published_at": "2026-12-21T17:22:39Z",
-          "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.1-beta.3"
         }
       ]
     },
@@ -4144,19 +4144,19 @@
       ]
     },
     "prism": {
-      "tag": "v1.4.4",
-      "published_at": "2026-12-24T11:33:11Z",
+      "tag": "v1.4.5",
+      "published_at": "2026-12-29T11:36:09Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.4/Prism_1.4.4_aarch64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.5/Prism_1.4.5_aarch64.dmg",
               "format": "DMG"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.4/Prism_1.4.4_x64.dmg",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.5/Prism_1.4.5_x64.dmg",
               "format": "DMG"
             }
           }
@@ -4164,7 +4164,7 @@
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.4/Prism_1.4.4_amd64.AppImage",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.5/Prism_1.4.5_amd64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -4172,13 +4172,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.4/Prism_1.4.4_x64-setup.exe",
+              "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.5/Prism_1.4.5_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v1.4.5",
+          "name": "v1.4.5",
+          "published_at": "2026-12-29T11:36:09Z",
+          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.4.5"
+        },
         {
           "tag": "v1.4.4",
           "name": "v1.4.4",
@@ -4232,12 +4238,6 @@
           "name": "v1.3.2",
           "published_at": "2026-12-07T14:38:06Z",
           "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.3.2"
-        },
-        {
-          "tag": "v1.3.1",
-          "name": "v1.3.1",
-          "published_at": "2026-12-04T14:51:37Z",
-          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.3.1"
         }
       ]
     },
@@ -4360,6 +4360,12 @@
       },
       "history": [
         {
+          "tag": "v1.24.0-beta.1",
+          "name": "Purge v1.24.0-beta.1 (Japanese test build)",
+          "published_at": "2026-12-29T12:33:09Z",
+          "url": "https://github.com/jithin-sabu/purge-app/releases/tag/v1.24.0-beta.1"
+        },
+        {
           "tag": "v1.23.0",
           "name": "Purge v1.23.0",
           "published_at": "2026-12-28T12:05:22Z",
@@ -4412,12 +4418,6 @@
           "name": "Purge v1.16.2",
           "published_at": "2026-11-16T23:01:28Z",
           "url": "https://github.com/jithin-sabu/purge-app/releases/tag/v1.16.2"
-        },
-        {
-          "tag": "v1.16.1",
-          "name": "Purge v1.16.1",
-          "published_at": "2026-11-16T09:47:03Z",
-          "url": "https://github.com/jithin-sabu/purge-app/releases/tag/v1.16.1"
         }
       ]
     },
@@ -4970,6 +4970,12 @@
       },
       "history": [
         {
+          "tag": "v0.13.0-nightly.202612290945",
+          "name": "v0.13.0-nightly.202612290945",
+          "published_at": "2026-12-29T10:25:47Z",
+          "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.13.0-nightly.202612290945"
+        },
+        {
           "tag": "v0.13.0-nightly.202612280958",
           "name": "v0.13.0-nightly.202612280958",
           "published_at": "2026-12-28T10:30:15Z",
@@ -5010,12 +5016,6 @@
           "name": "v0.12.0-nightly.202612230854",
           "published_at": "2026-12-23T09:26:43Z",
           "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.12.0-nightly.202612230854"
-        },
-        {
-          "tag": "v0.12.0-nightly.202612222000",
-          "name": "v0.12.0-nightly.202612222000",
-          "published_at": "2026-12-22T21:19:33Z",
-          "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.12.0-nightly.202612222000"
         },
         {
           "tag": "v0.11.0",
@@ -5406,6 +5406,12 @@
       },
       "history": [
         {
+          "tag": "3.1.0-rc",
+          "name": "3.1.0-rc",
+          "published_at": "2026-12-29T14:51:54Z",
+          "url": "https://github.com/thaw-app/Thaw/releases/tag/3.1.0-rc"
+        },
+        {
           "tag": "3.1.0-beta.2",
           "name": "3.1.0-beta.2",
           "published_at": "2026-12-26T08:28:09Z",
@@ -5458,12 +5464,6 @@
           "name": "2.2.0-rc",
           "published_at": "2026-12-06T03:45:04Z",
           "url": "https://github.com/thaw-app/Thaw/releases/tag/2.2.0-rc"
-        },
-        {
-          "tag": "3.0.0-rc.2",
-          "name": "3.0.0-rc.2",
-          "published_at": "2026-12-05T14:36:29Z",
-          "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.0-rc.2"
         }
       ]
     },
@@ -6018,13 +6018,13 @@
       ]
     },
     "yogurt": {
-      "tag": "v0.3.127",
-      "published_at": "2026-12-28T01:45:17Z",
+      "tag": "v0.3.128",
+      "published_at": "2026-12-29T15:10:17Z",
       "downloads": {
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.127/Yogurt-linux-x86_64-setup.AppImage",
+              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.128/Yogurt-linux-x86_64-setup.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -6032,7 +6032,7 @@
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.127/Yogurt-mac-arm64.dmg",
+              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.128/Yogurt-mac-arm64.dmg",
               "format": "DMG"
             }
           }
@@ -6040,13 +6040,19 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.127/Yogurt-windows-x64-setup.exe",
+              "url": "https://github.com/FrigadeHQ/yogurt/releases/download/v0.3.128/Yogurt-windows-x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.3.128",
+          "name": "Yogurt 0.3.128",
+          "published_at": "2026-12-29T15:10:17Z",
+          "url": "https://github.com/FrigadeHQ/yogurt/releases/tag/v0.3.128"
+        },
         {
           "tag": "v0.3.127",
           "name": "Yogurt 0.3.127",
@@ -6100,12 +6106,6 @@
           "name": "Yogurt 0.3.119",
           "published_at": "2026-12-14T06:50:27Z",
           "url": "https://github.com/FrigadeHQ/yogurt/releases/tag/v0.3.119"
-        },
-        {
-          "tag": "v0.3.117",
-          "name": "Yogurt 0.3.117",
-          "published_at": "2026-12-11T06:04:45Z",
-          "url": "https://github.com/FrigadeHQ/yogurt/releases/tag/v0.3.117"
         }
       ]
     },
