@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T17:18:28.363Z",
+  "generated_at": "2026-12-29T23:41:49.806Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -3342,19 +3342,19 @@
       ]
     },
     "obs": {
-      "tag": "33.0.3",
-      "published_at": "2026-11-22T02:06:35Z",
+      "tag": "33.1.0",
+      "published_at": "2026-12-29T23:13:14Z",
       "downloads": {
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Apple.dmg",
+              "url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-macOS-Apple.dmg",
               "format": "DMG"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Intel.dmg",
+              "url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-macOS-Intel.dmg",
               "format": "DMG"
             }
           }
@@ -3362,19 +3362,25 @@
         "windows": {
           "arm64": {
             "default": {
-              "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64.zip",
+              "url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-arm64.zip",
               "format": "ZIP"
             }
           },
           "x64": {
             "default": {
-              "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe",
+              "url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-x64-Installer.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "33.1.0",
+          "name": "OBS Studio 33.1.0",
+          "published_at": "2026-12-29T23:13:14Z",
+          "url": "https://github.com/obsproject/obs-studio/releases/tag/33.1.0"
+        },
         {
           "tag": "33.1.0-beta1",
           "name": "OBS Studio 33.1.0-beta1",
@@ -3428,12 +3434,6 @@
           "name": "OBS Studio 33.0.0 Beta 6",
           "published_at": "2026-10-02T23:27:06Z",
           "url": "https://github.com/obsproject/obs-studio/releases/tag/33.0.0-beta6"
-        },
-        {
-          "tag": "33.0.0-beta5",
-          "name": "OBS Studio 33.0.0 Beta 5",
-          "published_at": "2026-10-01T00:09:26Z",
-          "url": "https://github.com/obsproject/obs-studio/releases/tag/33.0.0-beta5"
         }
       ]
     },
