@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T06:35:21.676Z",
+  "generated_at": "2026-12-30T17:02:52.362Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -3266,19 +3266,25 @@
       ]
     },
     "muelle": {
-      "tag": "v0.1.58",
-      "published_at": "2026-12-30T06:02:35Z",
+      "tag": "v0.1.59",
+      "published_at": "2026-12-30T15:12:44Z",
       "downloads": {
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.58/Muelle_0.1.58_x64-setup.exe",
+              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.59/Muelle_0.1.59_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.1.59",
+          "name": "Muelle v0.1.59",
+          "published_at": "2026-12-30T15:12:44Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.59"
+        },
         {
           "tag": "v0.1.58",
           "name": "Muelle v0.1.58",
@@ -3332,12 +3338,6 @@
           "name": "Muelle v0.1.50",
           "published_at": "2026-12-24T12:07:15Z",
           "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.50"
-        },
-        {
-          "tag": "v0.1.49",
-          "name": "Muelle v0.1.49",
-          "published_at": "2026-12-23T00:38:49Z",
-          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.49"
         }
       ]
     },
@@ -3562,6 +3562,12 @@
       },
       "history": [
         {
+          "tag": "desktop-next-v1.0.0-beta.7",
+          "name": "OpenDesign 1.0.0-beta.7",
+          "published_at": "2026-12-30T09:59:28Z",
+          "url": "https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.7"
+        },
+        {
           "tag": "desktop-next-v1.0.0-beta.6",
           "name": "OpenDesign 1.0.0-beta.6",
           "published_at": "2026-12-29T08:14:51Z",
@@ -3614,12 +3620,6 @@
           "name": "Open Design 0.27.3 — More Cloud Models, Smoother Desktop",
           "published_at": "2026-12-02T12:51:03Z",
           "url": "https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.3"
-        },
-        {
-          "tag": "open-design-v0.27.2",
-          "name": "Open Design 0.27.2 — Clearer Quotas, Sharper Displays",
-          "published_at": "2026-11-19T10:59:48Z",
-          "url": "https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.2"
         }
       ]
     },
@@ -4934,13 +4934,13 @@
       ]
     },
     "rusty-teams": {
-      "tag": "v0.12.0",
-      "published_at": "2026-12-23T15:15:48Z",
+      "tag": "v0.13.0",
+      "published_at": "2026-12-30T13:28:43Z",
       "downloads": {
         "linux": {
           "x64": {
             "default": {
-              "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.12.0/rusty-teams-0.12.0-linux-x86_64.AppImage",
+              "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.13.0/rusty-teams-0.13.0-linux-x86_64.AppImage",
               "format": "APPIMAGE"
             }
           }
@@ -4948,7 +4948,7 @@
         "macos": {
           "arm64": {
             "default": {
-              "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.12.0/rusty-teams-0.12.0-macos-arm64.zip",
+              "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.13.0/rusty-teams-0.13.0-macos-arm64.zip",
               "format": "ZIP"
             }
           }
@@ -4956,19 +4956,31 @@
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.12.0/rusty-teams-0.12.0-windows-amd64.exe",
+              "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.13.0/rusty-teams-0.13.0-windows-amd64.exe",
               "format": "EXE"
             }
           },
           "arm64": {
             "default": {
-              "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.12.0/rusty-teams-0.12.0-windows-arm64.exe",
+              "url": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.13.0/rusty-teams-0.13.0-windows-arm64.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.13.0",
+          "name": "v0.13.0",
+          "published_at": "2026-12-30T13:28:43Z",
+          "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.13.0"
+        },
+        {
+          "tag": "v0.13.0-nightly.202612300935",
+          "name": "v0.13.0-nightly.202612300935",
+          "published_at": "2026-12-30T10:10:01Z",
+          "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.13.0-nightly.202612300935"
+        },
         {
           "tag": "v0.13.0-nightly.202612290945",
           "name": "v0.13.0-nightly.202612290945",
@@ -5012,22 +5024,10 @@
           "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.12.0"
         },
         {
-          "tag": "v0.12.0-nightly.202612230854",
-          "name": "v0.12.0-nightly.202612230854",
-          "published_at": "2026-12-23T09:26:43Z",
-          "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.12.0-nightly.202612230854"
-        },
-        {
           "tag": "v0.11.0",
           "name": "v0.11.0",
           "published_at": "2026-12-18T22:43:47Z",
           "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.11.0"
-        },
-        {
-          "tag": "v0.10.1",
-          "name": "v0.10.1",
-          "published_at": "2026-12-16T08:28:43Z",
-          "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.10.1"
         }
       ]
     },
