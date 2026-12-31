@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T17:15:06.417Z",
+  "generated_at": "2026-12-31T23:39:02.644Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -4760,19 +4760,25 @@
       ]
     },
     "roomy": {
-      "tag": "v0.1.9",
-      "published_at": "2026-12-16T11:23:45Z",
+      "tag": "v0.1.10",
+      "published_at": "2026-12-31T18:16:34Z",
       "downloads": {
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/krezio/roomy/releases/download/v0.1.9/Roomy-Setup.exe",
+              "url": "https://github.com/krezio/roomy/releases/download/v0.1.10/Roomy-Setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.1.10",
+          "name": "Roomy v0.1.10",
+          "published_at": "2026-12-31T18:16:34Z",
+          "url": "https://github.com/krezio/roomy/releases/tag/v0.1.10"
+        },
         {
           "tag": "v0.1.9",
           "name": "Roomy v0.1.9",
@@ -4826,12 +4832,6 @@
           "name": "Roomy v0.1.1",
           "published_at": "2026-11-12T10:06:41Z",
           "url": "https://github.com/krezio/roomy/releases/tag/v0.1.1"
-        },
-        {
-          "tag": "v0.1.0",
-          "name": "Roomy v0.1.0",
-          "published_at": "2026-11-12T09:47:46Z",
-          "url": "https://github.com/krezio/roomy/releases/tag/v0.1.0"
         }
       ]
     },
