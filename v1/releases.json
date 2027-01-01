@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T06:59:30.702Z",
+  "generated_at": "2027-01-01T17:28:51.013Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -4032,6 +4032,18 @@
       },
       "history": [
         {
+          "tag": "v0.26.0-beta.7",
+          "name": "v0.26.0-beta.7",
+          "published_at": "2027-01-01T17:02:18Z",
+          "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.26.0-beta.7"
+        },
+        {
+          "tag": "v0.26.0-beta.6",
+          "name": "v0.26.0-beta.6",
+          "published_at": "2027-01-01T14:37:14Z",
+          "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.26.0-beta.6"
+        },
+        {
           "tag": "v0.26.0-beta.2",
           "name": "v0.26.0-beta.2",
           "published_at": "2026-12-31T05:15:01Z",
@@ -4078,18 +4090,6 @@
           "name": "v0.25.2-beta.4",
           "published_at": "2026-12-24T02:11:57Z",
           "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.4"
-        },
-        {
-          "tag": "v0.25.2-beta.3",
-          "name": "v0.25.2-beta.3",
-          "published_at": "2026-12-23T06:07:57Z",
-          "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.3"
-        },
-        {
-          "tag": "v0.25.2-beta.2",
-          "name": "v0.25.2-beta.2",
-          "published_at": "2026-12-22T10:05:58Z",
-          "url": "https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.2"
         }
       ]
     },
@@ -4186,6 +4186,12 @@
       },
       "history": [
         {
+          "tag": "mobile-v0.1.0-beta.1",
+          "name": "Prism for phones 0.1.0 beta 1",
+          "published_at": "2027-01-01T12:38:12Z",
+          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/mobile-v0.1.0-beta.1"
+        },
+        {
           "tag": "v1.4.6",
           "name": "v1.4.6",
           "published_at": "2026-12-31T16:24:19Z",
@@ -4238,12 +4244,6 @@
           "name": "v1.3.4",
           "published_at": "2026-12-14T16:43:46Z",
           "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.3.4"
-        },
-        {
-          "tag": "v1.3.3",
-          "name": "v1.3.3",
-          "published_at": "2026-12-10T16:53:39Z",
-          "url": "https://github.com/FortoGraphy/prism-download-manager/releases/tag/v1.3.3"
         }
       ]
     },
@@ -4976,6 +4976,12 @@
       },
       "history": [
         {
+          "tag": "v0.14.0-nightly.202701010955",
+          "name": "v0.14.0-nightly.202701010955",
+          "published_at": "2027-01-01T10:26:18Z",
+          "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.14.0-nightly.202701010955"
+        },
+        {
           "tag": "v0.14.0-nightly.202612310937",
           "name": "v0.14.0-nightly.202612310937",
           "published_at": "2026-12-31T10:22:10Z",
@@ -5016,12 +5022,6 @@
           "name": "v0.13.0-nightly.202612260848",
           "published_at": "2026-12-26T09:26:49Z",
           "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.13.0-nightly.202612260848"
-        },
-        {
-          "tag": "v0.13.0-nightly.202612250913",
-          "name": "v0.13.0-nightly.202612250913",
-          "published_at": "2026-12-25T09:47:52Z",
-          "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.13.0-nightly.202612250913"
         },
         {
           "tag": "v0.12.0",
@@ -5962,6 +5962,12 @@
       },
       "history": [
         {
+          "tag": "v0.22.0-nightly.20270101.53104191538.1.gfe0abc2444c1",
+          "name": "wordcraft Nightly v0.22.0-nightly.20270101.53104191538.1.gfe0abc2444c1",
+          "published_at": "2027-01-01T08:47:16Z",
+          "url": "https://github.com/storytold/wordcraft/releases/tag/v0.22.0-nightly.20270101.53104191538.1.gfe0abc2444c1"
+        },
+        {
           "tag": "v0.22.0-nightly.20261231.52920231797.1.g698928a48271",
           "name": "wordcraft Nightly v0.22.0-nightly.20261231.52920231797.1.g698928a48271",
           "published_at": "2026-12-31T08:49:58Z",
@@ -6014,12 +6020,6 @@
           "name": "wordcraft Nightly v0.21.0-nightly.20261222.50995977910.1.gaaae1ea34204",
           "published_at": "2026-12-22T09:15:29Z",
           "url": "https://github.com/storytold/wordcraft/releases/tag/v0.21.0-nightly.20261222.50995977910.1.gaaae1ea34204"
-        },
-        {
-          "tag": "v0.21.0-nightly.20261221.50747801072.1.g8edd3f0ab674",
-          "name": "wordcraft Nightly v0.21.0-nightly.20261221.50747801072.1.g8edd3f0ab674",
-          "published_at": "2026-12-21T08:47:14Z",
-          "url": "https://github.com/storytold/wordcraft/releases/tag/v0.21.0-nightly.20261221.50747801072.1.g8edd3f0ab674"
         }
       ]
     },
