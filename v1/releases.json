@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T23:39:02.644Z",
+  "generated_at": "2027-01-01T06:59:30.702Z",
   "apps": {
     "anyscp": {
       "tag": "v0.11.1",
@@ -896,6 +896,12 @@
       },
       "history": [
         {
+          "tag": "v0.22.1-nightly.20270101.53064511028.1.g24bb8448f15d",
+          "name": "cadcraft Nightly v0.22.1-nightly.20270101.53064511028.1.g24bb8448f15d",
+          "published_at": "2027-01-01T02:11:52Z",
+          "url": "https://github.com/storytold/cadcraft/releases/tag/v0.22.1-nightly.20270101.53064511028.1.g24bb8448f15d"
+        },
+        {
           "tag": "v0.22.1-nightly.20261231.52872495078.1.g7db6e1cccb30",
           "name": "cadcraft Nightly v0.22.1-nightly.20261231.52872495078.1.g7db6e1cccb30",
           "published_at": "2026-12-31T01:51:56Z",
@@ -948,12 +954,6 @@
           "name": "cadcraft Nightly v0.22.1-nightly.20261222.50937563797.1.g77c3a2e4a4b3",
           "published_at": "2026-12-22T01:43:16Z",
           "url": "https://github.com/storytold/cadcraft/releases/tag/v0.22.1-nightly.20261222.50937563797.1.g77c3a2e4a4b3"
-        },
-        {
-          "tag": "v0.22.1-nightly.20261218.50194627600.1.g4a6cf5f5250d",
-          "name": "cadcraft Nightly v0.22.1-nightly.20261218.50194627600.1.g4a6cf5f5250d",
-          "published_at": "2026-12-18T01:52:52Z",
-          "url": "https://github.com/storytold/cadcraft/releases/tag/v0.22.1-nightly.20261218.50194627600.1.g4a6cf5f5250d"
         }
       ]
     },
@@ -1762,6 +1762,12 @@
       },
       "history": [
         {
+          "tag": "v0.27.0-nightly.20270101.53072945180.1.gf04a5c405404",
+          "name": "effectcraft Nightly v0.27.0-nightly.20270101.53072945180.1.gf04a5c405404",
+          "published_at": "2027-01-01T03:27:40Z",
+          "url": "https://github.com/storytold/effectcraft/releases/tag/v0.27.0-nightly.20270101.53072945180.1.gf04a5c405404"
+        },
+        {
           "tag": "v0.27.0-nightly.20261231.52883071336.1.gc2edff5987e9",
           "name": "effectcraft Nightly v0.27.0-nightly.20261231.52883071336.1.gc2edff5987e9",
           "published_at": "2026-12-31T03:25:58Z",
@@ -1814,12 +1820,6 @@
           "name": "effectcraft Nightly v0.27.0-nightly.20261222.50950008347.1.gcacb6c8a3560",
           "published_at": "2026-12-22T04:19:23Z",
           "url": "https://github.com/storytold/effectcraft/releases/tag/v0.27.0-nightly.20261222.50950008347.1.gcacb6c8a3560"
-        },
-        {
-          "tag": "v0.27.0",
-          "name": "EffectCraft v0.27.0",
-          "published_at": "2026-12-20T14:17:33Z",
-          "url": "https://github.com/storytold/effectcraft/releases/tag/v0.27.0"
         }
       ]
     },
@@ -1964,6 +1964,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.0-nightly.20270101.53076743110.1.gef4bc8ec0715",
+          "name": "figcraft Nightly v0.21.0-nightly.20270101.53076743110.1.gef4bc8ec0715",
+          "published_at": "2027-01-01T04:01:33Z",
+          "url": "https://github.com/storytold/figcraft/releases/tag/v0.21.0-nightly.20270101.53076743110.1.gef4bc8ec0715"
+        },
+        {
           "tag": "v0.21.0-nightly.20261230.52664077498.1.g5b6d121fe943",
           "name": "figcraft Nightly v0.21.0-nightly.20261230.52664077498.1.g5b6d121fe943",
           "published_at": "2026-12-30T03:49:38Z",
@@ -2016,12 +2022,6 @@
           "name": "figcraft Nightly v0.20.0-nightly.20261210.48458593591.1.gc54a0b446f2f",
           "published_at": "2026-12-10T04:00:59Z",
           "url": "https://github.com/storytold/figcraft/releases/tag/v0.20.0-nightly.20261210.48458593591.1.gc54a0b446f2f"
-        },
-        {
-          "tag": "v0.20.0-nightly.20261208.47972192695.1.ga4085b3bd462",
-          "name": "figcraft Nightly v0.20.0-nightly.20261208.47972192695.1.ga4085b3bd462",
-          "published_at": "2026-12-08T03:21:26Z",
-          "url": "https://github.com/storytold/figcraft/releases/tag/v0.20.0-nightly.20261208.47972192695.1.ga4085b3bd462"
         }
       ]
     },
@@ -2172,6 +2172,12 @@
       },
       "history": [
         {
+          "tag": "v0.21.1-nightly.20270101.53079930815.1.gcd4a2fbdfbf4",
+          "name": "filmcraft Nightly v0.21.1-nightly.20270101.53079930815.1.gcd4a2fbdfbf4",
+          "published_at": "2027-01-01T04:46:49Z",
+          "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1-nightly.20270101.53079930815.1.gcd4a2fbdfbf4"
+        },
+        {
           "tag": "v0.21.1-nightly.20261230.52668089048.1.gdf6f86f4bbce",
           "name": "filmcraft Nightly v0.21.1-nightly.20261230.52668089048.1.gdf6f86f4bbce",
           "published_at": "2026-12-30T04:35:13Z",
@@ -2224,12 +2230,6 @@
           "name": "filmcraft Nightly v0.21.1-nightly.20261219.50435432980.1.g202fd7dbe1f4",
           "published_at": "2026-12-19T06:21:25Z",
           "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1-nightly.20261219.50435432980.1.g202fd7dbe1f4"
-        },
-        {
-          "tag": "v0.21.1-nightly.20261218.50214411083.1.gcc68f986edf7",
-          "name": "filmcraft Nightly v0.21.1-nightly.20261218.50214411083.1.gcc68f986edf7",
-          "published_at": "2026-12-18T04:43:45Z",
-          "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1-nightly.20261218.50214411083.1.gcc68f986edf7"
         }
       ]
     },
@@ -2622,6 +2622,12 @@
       },
       "history": [
         {
+          "tag": "v0.20.0-nightly.20270101.53082898657.1.gd57f5d50406f",
+          "name": "gridcraft Nightly v0.20.0-nightly.20270101.53082898657.1.gd57f5d50406f",
+          "published_at": "2027-01-01T04:27:43Z",
+          "url": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0-nightly.20270101.53082898657.1.gd57f5d50406f"
+        },
+        {
           "tag": "v0.20.0-nightly.20261230.52671788598.1.ga1cb89cd1808",
           "name": "gridcraft Nightly v0.20.0-nightly.20261230.52671788598.1.ga1cb89cd1808",
           "published_at": "2026-12-30T04:31:08Z",
@@ -2674,12 +2680,6 @@
           "name": "gridcraft Nightly v0.20.0-nightly.20261217.49968391393.1.g8011cdda74a8",
           "published_at": "2026-12-17T04:29:39Z",
           "url": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0-nightly.20261217.49968391393.1.g8011cdda74a8"
-        },
-        {
-          "tag": "v0.20.0-nightly.20261216.49710771765.1.g9409474bd830",
-          "name": "gridcraft Nightly v0.20.0-nightly.20261216.49710771765.1.g9409474bd830",
-          "published_at": "2026-12-16T04:29:30Z",
-          "url": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0-nightly.20261216.49710771765.1.g9409474bd830"
         }
       ]
     },
@@ -3272,19 +3272,31 @@
       ]
     },
     "muelle": {
-      "tag": "v0.1.60",
-      "published_at": "2026-12-31T01:16:08Z",
+      "tag": "v0.1.62",
+      "published_at": "2027-01-01T03:49:34Z",
       "downloads": {
         "windows": {
           "x64": {
             "default": {
-              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.60/Muelle_0.1.60_x64-setup.exe",
+              "url": "https://github.com/crafter-station/Muelle/releases/download/v0.1.62/Muelle_0.1.62_x64-setup.exe",
               "format": "EXE"
             }
           }
         }
       },
       "history": [
+        {
+          "tag": "v0.1.62",
+          "name": "Muelle v0.1.62",
+          "published_at": "2027-01-01T03:49:34Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.62"
+        },
+        {
+          "tag": "v0.1.61",
+          "name": "Muelle v0.1.61",
+          "published_at": "2027-01-01T02:27:37Z",
+          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.61"
+        },
         {
           "tag": "v0.1.60",
           "name": "Muelle v0.1.60",
@@ -3332,18 +3344,6 @@
           "name": "Muelle v0.1.53",
           "published_at": "2026-12-26T05:25:59Z",
           "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.53"
-        },
-        {
-          "tag": "v0.1.52",
-          "name": "Muelle v0.1.52",
-          "published_at": "2026-12-25T17:57:07Z",
-          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.52"
-        },
-        {
-          "tag": "v0.1.51",
-          "name": "Muelle v0.1.51",
-          "published_at": "2026-12-25T03:48:27Z",
-          "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.51"
         }
       ]
     },
@@ -5412,6 +5412,12 @@
       },
       "history": [
         {
+          "tag": "3.1.0-rc.4",
+          "name": "3.1.0-rc.4",
+          "published_at": "2027-01-01T05:22:59Z",
+          "url": "https://github.com/thaw-app/Thaw/releases/tag/3.1.0-rc.4"
+        },
+        {
           "tag": "3.1.0-rc.3",
           "name": "3.1.0-rc.3",
           "published_at": "2026-12-31T16:28:52Z",
@@ -5464,12 +5470,6 @@
           "name": "3.1.0-alpha.1",
           "published_at": "2026-12-20T12:45:44Z",
           "url": "https://github.com/thaw-app/Thaw/releases/tag/3.1.0-alpha.1"
-        },
-        {
-          "tag": "3.0.2-beta",
-          "name": "3.0.2-beta",
-          "published_at": "2026-12-17T12:58:06Z",
-          "url": "https://github.com/thaw-app/Thaw/releases/tag/3.0.2-beta"
         }
       ]
     },
